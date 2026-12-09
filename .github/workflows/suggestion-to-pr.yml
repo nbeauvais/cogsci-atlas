@@ -1,0 +1,62 @@
+# Turns "Suggest a researcher" / "Suggest a correction" issues into pull requests.
+# The issue text is read by a Python script as data; it is never run as code.
+name: Suggestion to pull request
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: suggestion-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  propose:
+    if: >-
+      github.event.issue.state == 'open' &&
+      (startsWith(github.event.issue.title, 'New researcher:') || startsWith(github.event.issue.title, 'Correction:'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Apply the suggestion to the data file
+        id: apply
+        run: python .github/scripts/apply_suggestion.py
+
+      - name: Open or update the pull request
+        if: steps.apply.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          BR="suggestion/issue-$N"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BR"
+          git add data/researchers.json
+          git commit -F "$RUNNER_TEMP/commit.txt"
+          git push --force origin "$BR"
+          URL=$(gh pr list --head "$BR" --state open --json url -q '.[0].url')
+          if [ -n "$URL" ]; then
+            gh pr edit "$URL" --body-file "$RUNNER_TEMP/pr.md"
+            gh issue comment "$N" --body "Thanks, the proposed change now includes your edits: $URL"
+          else
+            URL=$(gh pr create --head "$BR" --title "$(cat "$RUNNER_TEMP/title.txt")" --body-file "$RUNNER_TEMP/pr.md")
+            gh issue comment "$N" --body "Thanks! Your suggestion is ready for the maintainer to review: $URL"
+          fi
+
+      - name: Explain what could not be applied
+        if: steps.apply.outputs.ok == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: gh issue comment "$N" --body-file "$RUNNER_TEMP/problem.md"
