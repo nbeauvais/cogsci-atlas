@@ -22866,5 +22866,41 @@
   "via": "oecs",
   "check": "Current position to confirm: Professor (Tsinghua); Deputy Minister of Higher Education, Science and Technology of Indonesia.",
   "wikipedia": "https://en.wikipedia.org/wiki/Stella_Christie"
+ },
+ {
+  "name": "Amy Orben",
+  "affiliation": "University of Cambridge",
+  "institute": "",
+  "country": "United Kingdom",
+  "city": "Cambridge",
+  "lat": null,
+  "lng": null,
+  "topics": [
+   "learning",
+   "decision-making",
+   "emotion",
+   "social cognition",
+   "misinformation",
+   "cognitive development",
+   "neurodevelopmental conditions",
+   "mental health & psychiatry"
+  ],
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "mental health",
+   "development",
+   "social media",
+   "digital"
+  ],
+  "bio": "",
+  "known_for": "",
+  "website": "https://amyorben.com/",
+  "scholar": "https://scholar.google.com/citations?user=QQBbWokAAAAJ&hl=fr&oi=ao",
+  "deceased": false,
+  "source": "pending",
+  "via": "suggestion",
+  "coauthors": []
  }
 ]
