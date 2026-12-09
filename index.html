@@ -14,7 +14,7 @@
 :root{
   --bg:#f3f5f2; --surface:#ffffff; --sunk:#e9ece7; --ink:#18211e; --ink-2:#4b5752; --ink-3:#77827d;
   --line:#d7ddd8; --accent:#0e6b61; --accent-ink:#ffffff; --accent-soft:#dcefeb; --warn:#9a5b00;
-  --f1:#2a78d6; --f2:#eb6834; --f3:#1baf7a; --f4:#4a3aa7; --f5:#e87ba4; --f6:#e34948; --f7:#008300; --f8:#b07800; --f9:#0e8a9e; --canvas:#eaf0ec; --dot:#cfd9d2; --land:#fafbf9;
+  --f1:#2a78d6; --f2:#eb6834; --f3:#1baf7a; --f4:#4a3aa7; --f5:#e87ba4; --f6:#e34948; --f7:#008300; --f8:#b07800; --f9:#0e8a9e; --canvas:#eaf0ec; --dot:#cfd9d2; --land:#fafbf9; --card:#ffffff;
   --display:'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
   --body:'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif;
   --mono:'IBM Plex Mono', ui-monospace, Menlo, monospace;
@@ -23,11 +23,11 @@
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --bg:#101513; --surface:#171d1b; --sunk:#1f2724; --ink:#e5ebe8; --ink-2:#b2bdb8; --ink-3:#86918c;
   --line:#2c3632; --accent:#4cc0ae; --accent-ink:#0b1513; --accent-soft:#16332e; --warn:#e6a94a;
-  --f1:#3987e5; --f2:#d95926; --f3:#199e70; --f4:#9085e9; --f5:#d55181; --f6:#e66767; --f7:#2f9e2f; --f8:#d9a21b; --f9:#2bb3c9; --canvas:#131a17; --dot:#25302c; --land:#222b28; color-scheme:dark }}
+  --f1:#3987e5; --f2:#d95926; --f3:#199e70; --f4:#9085e9; --f5:#d55181; --f6:#e66767; --f7:#2f9e2f; --f8:#d9a21b; --f9:#2bb3c9; --canvas:#131a17; --dot:#25302c; --land:#222b28; --card:#171d1b; color-scheme:dark }}
 :root[data-theme="dark"]{
   --bg:#101513; --surface:#171d1b; --sunk:#1f2724; --ink:#e5ebe8; --ink-2:#b2bdb8; --ink-3:#86918c;
   --line:#2c3632; --accent:#4cc0ae; --accent-ink:#0b1513; --accent-soft:#16332e; --warn:#e6a94a;
-  --f1:#3987e5; --f2:#d95926; --f3:#199e70; --f4:#9085e9; --f5:#d55181; --f6:#e66767; --f7:#2f9e2f; --f8:#d9a21b; --f9:#2bb3c9; --canvas:#131a17; --dot:#25302c; --land:#222b28; color-scheme:dark }
+  --f1:#3987e5; --f2:#d95926; --f3:#199e70; --f4:#9085e9; --f5:#d55181; --f6:#e66767; --f7:#2f9e2f; --f8:#d9a21b; --f9:#2bb3c9; --canvas:#131a17; --dot:#25302c; --land:#222b28; --card:#171d1b; color-scheme:dark }
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.5;margin:0}
@@ -310,6 +310,29 @@ button.lk{cursor:pointer;font:inherit;font-size:13px}
 .mapbox,.hg-open{--surface:var(--canvas);background-color:var(--canvas);background-image:radial-gradient(var(--dot) 1px,transparent 1.3px);background-size:20px 20px}
 #view-world .mapbox{--sunk:var(--land)}
 .mapctl{background:color-mix(in srgb,var(--canvas) 70%,var(--bg));}
+:root{--cmp-a:var(--f1);--cmp-b:var(--f2)}
+.npanel{--surface:var(--card);position:absolute;right:10px;bottom:10px;width:300px;max-width:calc(100% - 20px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:0 8px 24px rgba(0,0,0,.08);font-size:13px;z-index:3}
+@media (max-width:760px){.npanel{position:static;width:auto;max-width:none;margin:10px}.mapbox:has(.npanel:not([hidden])) .maphint{display:none}}
+.np-x{position:absolute;top:8px;right:8px;border:1px solid var(--line);background:var(--card);border-radius:var(--r);width:28px;height:28px;cursor:pointer;font-size:16px;line-height:1;color:var(--ink)}
+.np-t{font-family:var(--display);font-size:19px;margin:0 34px 2px 0;display:flex;align-items:center;gap:8px;letter-spacing:-.01em;line-height:1.2}
+.np-t .swatch{width:11px;height:11px;flex:none}
+.np-m{margin:0 0 4px;color:var(--ink-3)}
+.np-btns{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.np-btns .ghost{padding:5px 10px;font-size:12.5px}
+.np-btns .ghost[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.npanel h4{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:14px 0 4px;font-weight:600}
+.np-l{list-style:none;margin:0;padding:0}
+.np-l li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2px 8px;padding:4px 0;border-bottom:1px solid var(--line)}
+.np-l li:last-child{border-bottom:0}
+.np-l li > span:first-child{min-width:0}
+.np-l button,.np-all button{background:none;border:0;padding:0;cursor:pointer;color:var(--ink);text-align:left;display:inline-flex;align-items:center;gap:6px;font:inherit}
+.np-l button:hover,.np-all button:hover{color:var(--accent);text-decoration:underline}
+.np-l small{color:var(--ink-3);font-family:var(--mono);font-size:11.5px;white-space:nowrap}
+.np-bar{flex-basis:100%;height:3px;background:var(--sunk);border-radius:2px;overflow:hidden}
+.np-bar i{display:block;height:100%}
+.np-all{margin:0;line-height:1.75}
+.np-venn{display:flex;height:14px;border-radius:4px;overflow:hidden;margin:10px 0 6px}
+.np-venn i{display:block}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--ink-3);font-size:12.5px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
 footer button{border:1px solid var(--line);background:var(--surface);border-radius:var(--r);padding:6px 12px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -406,6 +429,7 @@ footer button{border:1px solid var(--line);background:var(--surface);border-radi
           </div>
           <svg id="graph" role="img" aria-label="Network of researchers"></svg>
           <div class="tip" id="tip"></div>
+          <aside class="npanel" id="npanel" hidden aria-label="Topic details"></aside>
           <div class="maphint" id="maphint"></div>
         </div>
       </section>
@@ -678,6 +702,7 @@ function buildLineage(){
 }
 function buildMap(){
   $('#lineAllWrap').hidden = state.netmode!=='lineage';
+  netReset();
   if(state.netmode==='lineage') return buildLineage();
   const svg = d3.select('#graph'); svg.selectAll('*').remove();
   if(sim) sim.stop();
@@ -697,16 +722,20 @@ function buildMap(){
   const root = svg.append('g');
   const zoom = d3.zoom().scaleExtent([0.3,5]).on('zoom',e=>root.attr('transform',e.transform));
   svg.call(zoom);
+  svg.on('click', e=>{ if(e.target===svg.node()) netClear(); });
+  net.svg=svg; net.zoom=zoom;
   const fit = () => { const xs=nodes.map(n=>n.x), ys=nodes.map(n=>n.y); const x0=Math.min(...xs)-40, x1=Math.max(...xs)+40, y0=Math.min(...ys)-30, y1=Math.max(...ys)+30;
     const k=Math.min(1.6, W/(x1-x0), H/(y1-y0)); svg.transition().duration(400).call(zoom.transform, d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-(x0+x1)/2,-(y0+y1)/2)); };
   gLinks = root.append('g').selectAll('line').data(links).join('line').attr('stroke','var(--line)').attr('stroke-width',co?1.4:1);
   const rad = d => d.kind==='topic' ? 7+Math.sqrt(d.n)*3.2 : (co ? 4+Math.sqrt(d.r.coauthors.length)*1.6 : 4.5);
+  nodes.forEach(n=>n.rad=rad(n));
+  net.nodes=nodes; net.W=W; net.H=H; net.base={link:co?.6:.25, x:co?.035:.05, y:co?.05:.07};
   const fill = d => d.kind==='topic' ? col(d.t) : (co ? col(primaryTopic(d.r)) : 'var(--ink-2)');
   gNodes = root.append('g').selectAll('circle').data(nodes).join('circle')
     .attr('r',rad).attr('fill',fill)
     .attr('stroke','var(--surface)').attr('stroke-width',2)
     .style('cursor','pointer')
-    .on('click',(e,d)=>{ if(d.kind==='topic') toggleTopic(d.t); else openProfile(d.r.id); })
+    .on('click',(e,d)=>{ if(d.kind==='topic') netTopicClick(d.t, e); else openProfile(d.r.id); })
     .on('mousemove',(e,d)=>{
       const tip=$('#tip'), mb=document.querySelector('#view-map .mapbox').getBoundingClientRect();
       tip.innerHTML = d.kind==='topic' ? `<b>${esc(d.t)}</b><br>${d.n} researchers`
@@ -732,13 +761,13 @@ function buildMap(){
       gNodes.attr('cx',d=>d.x).attr('cy',d=>d.y);
       gLabels.attr('x',d=>d.x).attr('y',d=>d.kind==='topic'? d.y-rad(d)-5 : d.y+rad(d)+11);
     });
-  sim.on('end', fit);
+  sim.on('end', ()=>{ if(!net.focus) fit(); });
   if(matchMedia('(prefers-reduced-motion: reduce)').matches){ sim.stop(); for(let i=0;i<300;i++) sim.tick(); sim.on('tick')(); fit(); }
   const famLegend = FAMILIES.map(f=>`<span><span class="swatch" style="background:var(--${f.key});border-radius:50%"></span>${f.name}</span>`).join('');
   $('#legend').innerHTML = co ? famLegend + `<span>Colour: first-listed topic · size: number of co-authors</span>`
                               : famLegend + `<span><span class="swatch" style="background:var(--ink-2);border-radius:50%"></span>Researcher</span>`;
   $('#maphint').textContent = co ? `${links.length} co-authorship links between ${people.length} researchers. Click anyone to open their profile.`
-                                 : 'Drag to pan, scroll to zoom. Click a topic to filter, a researcher to open their profile.';
+                                 : 'Drag to pan, scroll to zoom. Click a topic to explore it (shift-click a second one to compare), a researcher to open their profile.';
   built=true; styleMap();
 }
 function styleMap(){
@@ -754,6 +783,7 @@ function styleMap(){
     gLabels.attr('opacity',d=> on(d) ? 1 : .1);
     return;
   }
+  if(net.focus && state.netmode==='topics'){ netStyle(); return; }
   const co = state.netmode==='coauthors';
   const ids = new Set(filtered().map(r=>r.id));
   const anyFilter = state.q||state.topics.size||state.country||state.source;
@@ -773,6 +803,125 @@ function styleMap(){
           .attr('stroke-opacity',l=> !anyFilter ? .9 : ids.has(l.a) ? .7 : .15);
     gLabels.attr('opacity',d=> d.kind==='topic' ? (showT(d)?1:.15) : (anyFilter && showP(d) && ids.size<=40 ? 1 : 0));
   }
+}
+
+
+/* ---------- network: exploring a topic ---------- */
+const PT = {}; DATA.forEach(r=>r.topics.forEach(t=>(PT[t]||(PT[t]=new Set())).add(r.id)));
+const tallyOf = arr => { const m={}; arr.forEach(x=>{ if(x) m[x]=(m[x]||0)+1; }); return Object.entries(m).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])); };
+const sharesOf = t => tallyOf([...PT[t]].flatMap(i=>DATA[i].topics.filter(u=>u!==t)));
+const net = {focus:null, cmp:null, picking:false, forces:false, nodes:[], W:900, H:600, base:{}};
+const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function netReset(){ net.focus=null; net.cmp=null; net.picking=false; net.forces=false; const p=$('#npanel'); if(p) p.hidden=true; }
+function netKick(a){ if(reduceMotion()){ sim.stop(); for(let i=0;i<220;i++) sim.tick(); sim.on('tick')(); } else sim.alpha(a).restart(); }
+function netPull(t){
+  const c = net.nodes.find(n=>n.kind==='topic'&&n.t===t); if(!c) return;
+  net.nodes.forEach(n=>{ n.fx=null; n.fy=null; }); sim.force('cx',null); sim.force('cy',null);
+  c.fx=c.x; c.fy=c.y;
+  const ps=PT[t], ring=c.rad+22+Math.sqrt(ps.size)*6, far=Math.max(net.W,net.H)*.62;
+  const mem = d => d.kind==='person' && ps.has(d.r.id);
+  const sh = Object.fromEntries(sharesOf(t)), near = d => d.kind==='topic' && sh[d.t];
+  const orbit = d => ring + 90 + (1-Math.min(1, sh[d.t]/ps.size*2.2))*230;
+  sim.force('focus', d3.forceRadial(d=>mem(d) ? ring*(.55+.45*((d.r.id*7)%10)/10) : near(d) ? orbit(d) : far, c.x, c.y)
+    .strength(d=>d===c?0:(mem(d)?.35:near(d)?.14:.05)));
+  sim.force('link').strength(.01); sim.force('x').strength(.008); sim.force('y').strength(.01);
+  net.forces=true; netKick(.9);
+  netFrame([c], ring+300);
+}
+function netFrame(pts, pad){
+  if(!net.svg) return;
+  const wide = matchMedia('(min-width:761px)').matches, aw = net.W - (wide?330:0), ah = net.H;
+  const xs = pts.map(p=>p.x), ys = pts.map(p=>p.y);
+  const cx = (Math.min(...xs)+Math.max(...xs))/2, cy = (Math.min(...ys)+Math.max(...ys))/2;
+  const sw = Math.max(...xs)-Math.min(...xs)+2*pad, sh = Math.max(...ys)-Math.min(...ys)+2*pad;
+  const k = Math.max(.3, Math.min(1.2, aw/sw, ah/sh));
+  net.svg.transition().duration(reduceMotion()?0:700).call(net.zoom.transform, d3.zoomIdentity.translate(aw/2, ah/2).scale(k).translate(-cx,-cy));
+}
+
+
+function netCompareForces(){
+  const A = net.nodes.find(n=>n.kind==='topic'&&n.t===net.focus), B = net.nodes.find(n=>n.kind==='topic'&&n.t===net.cmp);
+  if(!A||!B) return;
+  net.nodes.forEach(n=>{ n.fx=null; n.fy=null; });
+  const gap = 170 + A.rad + B.rad;
+  A.fx=A.x; A.fy=A.y; B.fx=A.x+gap; B.fy=A.y;
+  const mx = A.x+gap/2, my = A.y, pa=PT[net.focus], pb=PT[net.cmp];
+  const grp = d => d.kind!=='person' ? null : pa.has(d.r.id)&&pb.has(d.r.id) ? 'both' : pa.has(d.r.id) ? 'a' : pb.has(d.r.id) ? 'b' : null;
+  sim.force('focus', d3.forceRadial(Math.max(net.W,net.H)*.7, mx, my).strength(d=>d===A||d===B||grp(d)?0:.06));
+  sim.force('cx', d3.forceX(d=>({both:mx, a:A.x-70, b:B.fx+70}[grp(d)]??d.x)).strength(d=>grp(d)?.18:0));
+  sim.force('cy', d3.forceY(my).strength(d=>grp(d)?.11:0));
+  sim.force('link').strength(.004); sim.force('x').strength(0); sim.force('y').strength(0);
+  net.forces=true; netKick(.9);
+  netFrame([{x:A.x-160,y:my-60},{x:B.fx+160,y:my+60}], 250);
+}
+function netRelease(){
+  if(!net.forces) return;
+  net.nodes.forEach(n=>{ n.fx=null; n.fy=null; });
+  ['focus','cx','cy'].forEach(k=>sim.force(k,null)); sim.force('link').strength(net.base.link); sim.force('x').strength(net.base.x); sim.force('y').strength(net.base.y);
+  net.forces=false; netKick(.7);
+}
+function netTopicClick(t, e){
+  if(net.focus && t!==net.focus && (net.picking || (e && e.shiftKey))){ net.cmp=t; net.picking=false; netCompareForces(); netStyle(); netPanel(); return; }
+  if(net.focus===t && !net.cmp){ netClear(); return; }
+  net.focus=t; net.cmp=null; net.picking=false; netPull(t); netStyle(); netPanel();
+}
+function netClear(){
+  if(!net.focus) return;
+  netRelease(); net.focus=null; net.cmp=null; net.picking=false; $('#npanel').hidden=true;
+  gNodes.attr('r',d=>d.rad).attr('fill',d=>d.kind==='topic'?col(d.t):'var(--ink-2)');
+  gLabels.text(d=>d.kind==='topic'?d.t:surname(d.r.name));
+  styleMap();
+}
+function netStyle(){
+  const t=net.focus, ps=PT[t], sel=state.open;
+  if(net.cmp){
+    const B=PT[net.cmp], u=net.cmp;
+    const g = i => ps.has(i)&&B.has(i)?'both':ps.has(i)?'a':B.has(i)?'b':null;
+    const isAB = d => d.kind==='topic' && (d.t===t||d.t===u);
+    gNodes.attr('opacity',d=>d.kind==='topic'?(isAB(d)?1:.12):(g(d.r.id)?1:.07))
+      .attr('fill',d=>d.kind==='topic'?(d.t===t?'var(--cmp-a)':d.t===u?'var(--cmp-b)':col(d.t)):({both:'var(--ink)',a:'var(--cmp-a)',b:'var(--cmp-b)'}[g(d.r.id)]||'var(--ink-2)'))
+      .attr('r',d=>d.kind==='person'&&g(d.r.id)==='both'?7:d.rad)
+      .attr('stroke',d=>isAB(d)||(d.kind==='person'&&d.r.id===sel)?'var(--ink)':'var(--surface)').attr('stroke-width',d=>isAB(d)||(d.kind==='person'&&d.r.id===sel)?3:2);
+    gLinks.attr('stroke',l=>l.t===t?'var(--cmp-a)':l.t===u?'var(--cmp-b)':'var(--line)').attr('stroke-opacity',l=>l.t===t||l.t===u?.55:.04);
+    const nb=[...ps].filter(i=>B.has(i)).length;
+    gLabels.text(d=>d.kind==='topic'?d.t:surname(d.r.name)).attr('opacity',d=>d.kind==='topic'?(isAB(d)?1:.15):(g(d.r.id)==='both'&&nb<=25?1:0));
+    return;
+  }
+  const sh=Object.fromEntries(sharesOf(t)), n=ps.size;
+  gNodes.attr('r',d=>d.rad).attr('fill',d=>d.kind==='topic'?col(d.t):'var(--ink-2)')
+    .attr('opacity',d=>d.kind==='topic'?(d.t===t?1:sh[d.t]?.25+.75*Math.min(1,sh[d.t]/n*2.2):.08):(ps.has(d.r.id)?1:.07))
+    .attr('stroke',d=>(d.kind==='topic'&&d.t===t)||(d.kind==='person'&&d.r.id===sel)?'var(--ink)':'var(--surface)')
+    .attr('stroke-width',d=>(d.kind==='topic'&&d.t===t)||(d.kind==='person'&&d.r.id===sel)?3:2);
+  gLinks.attr('stroke',l=>ps.has(l.a)?col(l.t):'var(--line)').attr('stroke-opacity',l=>!ps.has(l.a)?.03:(l.t===t?.6:.3));
+  gLabels.text(d=>d.kind==='topic'?(d.t===t||!sh[d.t]?d.t:`${d.t} · ${Math.round(100*sh[d.t]/n)}%`):surname(d.r.name))
+    .attr('opacity',d=>d.kind==='topic'?(d.t===t||sh[d.t]?1:.12):(ps.has(d.r.id)&&n<=40?1:0));
+}
+function netPanel(){
+  const p=$('#npanel'), t=net.focus, ps=[...PT[t]], n=ps.length;
+  const sw = c => `<span class="swatch" style="background:${c};border-radius:50%"></span>`;
+  const byName = (a,b)=>DATA[a].name.localeCompare(DATA[b].name);
+  let h = `<button class="np-x" data-nclose aria-label="Close topic panel">×</button>`;
+  if(net.cmp){
+    const u=net.cmp, B=PT[u], both=ps.filter(i=>B.has(i)).sort(byName), aO=n-both.length, bO=B.size-both.length, tot=Math.max(1,aO+bO+both.length);
+    h += `<h3 class="np-t">${sw('var(--cmp-a)')}${esc(t)}</h3><h3 class="np-t">${sw('var(--cmp-b)')}${esc(u)}</h3>
+      <div class="np-venn"><i style="width:${100*aO/tot}%;background:var(--cmp-a)"></i><i style="width:${100*both.length/tot}%;background:var(--ink)"></i><i style="width:${100*bO/tot}%;background:var(--cmp-b)"></i></div>
+      <p class="np-m">${aO} only ${esc(t)} · <b style="color:var(--ink)">${both.length} on both</b> · ${bO} only ${esc(u)}</p>
+      <div class="np-btns">${both.length?`<button class="ghost" data-nshow="${esc(t)}|${esc(u)}">Show them in the list</button>`:''}<button class="ghost" data-nback>Back to ${esc(t)}</button></div>
+      <h4>Working on both (${both.length})</h4>${both.length?`<ul class="np-l">${both.map(i=>`<li><button data-open="${i}">${esc(DATA[i].name)}</button><small>${esc(DATA[i].institute||DATA[i].country)}</small></li>`).join('')}</ul>`:'<p class="np-m">Nobody in the atlas yet.</p>'}`;
+  } else {
+    const nb = sharesOf(t).slice(0,8);
+    const inst = tallyOf(ps.map(i=>DATA[i].institute)).slice(0,5), ctry = tallyOf(ps.map(i=>DATA[i].country)).slice(0,5);
+    const conn = ps.map(i=>[i, DATA[i].coauthors.filter(j=>PT[t].has(j)).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]||byName(a[0],b[0])).slice(0,5);
+    h += `<h3 class="np-t">${sw(col(t))}${esc(t)}</h3><p class="np-m">${n} researcher${n>1?'s':''} · ${esc(famOf[t].name)}</p>
+      <div class="np-btns"><button class="ghost" data-nshow="${esc(t)}">Show in the list</button><button class="ghost" data-ncmp aria-pressed="${net.picking}">${net.picking?'Now click a second topic':'Compare with another topic'}</button></div>
+      ${nb.length?`<h4>Its researchers also work on</h4><ul class="np-l">${nb.map(([u,k])=>`<li><button data-nfocus="${esc(u)}">${sw(col(u))}${esc(u)}</button><small>${Math.round(100*k/n)}%</small><span class="np-bar"><i style="width:${100*k/nb[0][1]}%;background:${col(u)}"></i></span></li>`).join('')}</ul>`:''}
+      ${inst.length?`<h4>Top institutes</h4><ul class="np-l">${inst.map(([x,k])=>`<li><span>${esc(x)}</span><small>${k}</small></li>`).join('')}</ul>`:''}
+      <h4>Countries</h4><ul class="np-l">${ctry.map(([x,k])=>`<li><span>${esc(x)}</span><small>${k}</small></li>`).join('')}</ul>
+      ${conn.length?`<h4>Most connected in this topic</h4><ul class="np-l">${conn.map(([i,k])=>`<li><button data-open="${i}">${esc(DATA[i].name)}</button><small>${k} co-author${k>1?'s':''} here</small></li>`).join('')}</ul>`:''}
+      <h4>Everyone (${n})</h4><p class="np-all">${ps.sort(byName).map(i=>`<button data-open="${i}">${esc(DATA[i].name)}</button>`).join(', ')}</p>`;
+  }
+  p.innerHTML = h; p.hidden = false; p.scrollTop = 0;
+  const c = document.querySelector('#view-map .mapctl'); p.style.top = (c.offsetHeight+10)+'px';
 }
 
 /* ---------- world view ---------- */
@@ -1095,6 +1244,11 @@ function render(){
 function clearAll(){ state.q=''; state.country=''; state.source=''; state.institute=''; state.topics.clear(); state.methods.clear(); $('#q').value=''; $('#country').value=''; render(); }
 
 document.addEventListener('click',e=>{
+  const nf=e.target.closest('[data-nfocus]'); if(nf){ netTopicClick(nf.dataset.nfocus); return; }
+  if(e.target.closest('[data-nclose]')){ netClear(); return; }
+  if(e.target.closest('[data-nback]')){ net.cmp=null; netPull(net.focus); netStyle(); netPanel(); return; }
+  if(e.target.closest('[data-ncmp]')){ net.picking=!net.picking; netPanel(); return; }
+  const ns=e.target.closest('[data-nshow]'); if(ns){ state.topics=new Set(ns.dataset.nshow.split('|')); setView('people'); render(); window.scrollTo({top:0}); return; }
   const t=e.target.closest('[data-topic]'); if(t){ toggleTopic(t.dataset.topic); return; }
   const mt=e.target.closest('[data-method]'); if(mt){ const m=mt.dataset.method; state.methods.has(m)?state.methods.delete(m):state.methods.add(m); if(state.view==='home'){ state.methods.clear(); state.methods.add(m); setView('people'); window.scrollTo({top:0}); } render(); return; }
   const o=e.target.closest('[data-open]'); if(o){ openProfile(+o.dataset.open); return; }
@@ -1121,7 +1275,7 @@ document.addEventListener('click',e=>{
   if(e.target.id==='scrim') closeProfile();
   if(e.target.closest('#closeSheet')) closeProfile();
 });
-document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ closeProfile(); closeSuggest(); } });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('#sheet').hidden && $('#suggest').hidden && state.view==='map') netClear(); closeProfile(); closeSuggest(); } });
 document.addEventListener('pointerdown',e=>{ if(!e.target.closest('.hsw')) $('#hresults').hidden=true; });
 document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
 let qt; $('#q').addEventListener('input',e=>{ clearTimeout(qt); qt=setTimeout(()=>{ state.q=e.target.value.trim(); render(); },120); });
