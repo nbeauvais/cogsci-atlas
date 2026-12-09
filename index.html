@@ -955,7 +955,7 @@ function buildWorld(){
     .on('click',(e,f)=>{ if(e.defaultPrevented) return; const c=dataCountry(f.properties.name); if(c){ state.country = state.country===c?'':c; $('#country').value=state.country; render(); } })
     .on('mousemove',(e,f)=>{ const c=dataCountry(f.properties.name); const n=c?filtered().filter(r=>r.country===c).length:0; showTip(e,`<b>${esc(f.properties.name)}</b><br>${n} researcher${n===1?'':'s'}${c?'':' in the atlas'}`); })
     .on('mouseleave',()=>tip.style.opacity=0);
-  const cities = d3.rollups(DATA, v=>({n:v.length, lat:v[0].lat, lng:v[0].lng, country:v[0].country}), r=>r.city).map(([city,o])=>({city,...o}));
+  const cities = d3.rollups(DATA, v=>({n:v.length, lat:v[0].lat, lng:v[0].lng, country:v[0].country}), r=>r.city).map(([city,o])=>({city,...o})).filter(c=>c.lat!=null&&c.lng!=null);
   wScale = d3.scaleSqrt().domain([1, d3.max(cities,c=>c.n)]).range([2.5,13]);
   wDots = root.append('g').selectAll('circle').data(cities).join('circle')
     .attr('r',d=>wScale(d.n)).attr('fill','var(--ink)').attr('fill-opacity',.85).attr('stroke','var(--surface)').attr('stroke-width',1.2)
