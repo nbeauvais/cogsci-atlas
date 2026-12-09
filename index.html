@@ -14,7 +14,7 @@
 :root{
   --bg:#f3f5f2; --surface:#ffffff; --sunk:#e9ece7; --ink:#18211e; --ink-2:#4b5752; --ink-3:#77827d;
   --line:#d7ddd8; --accent:#0e6b61; --accent-ink:#ffffff; --accent-soft:#dcefeb; --warn:#9a5b00;
-  --f1:#2a78d6; --f2:#eb6834; --f3:#1baf7a; --f4:#4a3aa7; --f5:#e87ba4; --f6:#008300; --f7:#b07800;
+  --f1:#2a78d6; --f2:#eb6834; --f3:#1baf7a; --f4:#4a3aa7; --f5:#e87ba4; --f6:#e34948; --f7:#008300; --f8:#b07800; --f9:#0e8a9e;
   --display:'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
   --body:'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif;
   --mono:'IBM Plex Mono', ui-monospace, Menlo, monospace;
@@ -23,11 +23,11 @@
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --bg:#101513; --surface:#171d1b; --sunk:#1f2724; --ink:#e5ebe8; --ink-2:#b2bdb8; --ink-3:#86918c;
   --line:#2c3632; --accent:#4cc0ae; --accent-ink:#0b1513; --accent-soft:#16332e; --warn:#e6a94a;
-  --f1:#3987e5; --f2:#d95926; --f3:#199e70; --f4:#9085e9; --f5:#d55181; --f6:#2f9e2f; --f7:#d9a21b; color-scheme:dark }}
+  --f1:#3987e5; --f2:#d95926; --f3:#199e70; --f4:#9085e9; --f5:#d55181; --f6:#e66767; --f7:#2f9e2f; --f8:#d9a21b; --f9:#2bb3c9; color-scheme:dark }}
 :root[data-theme="dark"]{
   --bg:#101513; --surface:#171d1b; --sunk:#1f2724; --ink:#e5ebe8; --ink-2:#b2bdb8; --ink-3:#86918c;
   --line:#2c3632; --accent:#4cc0ae; --accent-ink:#0b1513; --accent-soft:#16332e; --warn:#e6a94a;
-  --f1:#3987e5; --f2:#d95926; --f3:#199e70; --f4:#9085e9; --f5:#d55181; --f6:#2f9e2f; --f7:#d9a21b; color-scheme:dark }
+  --f1:#3987e5; --f2:#d95926; --f3:#199e70; --f4:#9085e9; --f5:#d55181; --f6:#e66767; --f7:#2f9e2f; --f8:#d9a21b; --f9:#2bb3c9; color-scheme:dark }
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.5;margin:0}
@@ -91,6 +91,7 @@ header.nav .tabs{margin-left:auto}
 .hsec-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px}
 .hsec-head h2{font-family:var(--display);font-size:clamp(22px,2.6vw,28px);letter-spacing:-.02em;margin:0;font-weight:700}
 .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+@media (min-width:900px){.fields{grid-template-columns:repeat(3,minmax(0,1fr))}.fields .field-m{grid-column:1/-1}}
 .field{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .field-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .field-h button{display:inline-flex;align-items:center;gap:9px;background:none;border:0;padding:0;cursor:pointer;font-family:var(--display);font-weight:700;font-size:17px;color:var(--ink);text-align:left;letter-spacing:-.01em}
@@ -240,6 +241,7 @@ aside.facets{display:flex;flex-direction:column;gap:18px}
 .seg{display:flex;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .seg button{border:0;background:var(--surface);padding:5px 10px;font-size:12.5px;cursor:pointer;color:var(--ink-2)}
 .seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.chkline{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-2);cursor:pointer}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--ink-2);align-items:center}
 .ramp{display:inline-flex;height:10px;border-radius:2px;overflow:hidden;border:1px solid var(--line)}
 .ramp i{width:22px;height:10px;display:block;flex:none}
@@ -259,6 +261,10 @@ aside.facets{display:flex;flex-direction:column;gap:18px}
 .more{background:none;border:0;color:var(--accent);cursor:pointer;font-size:12.5px;padding:4px 6px;text-align:left}
 .inl{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;font:inherit;text-decoration:underline;text-underline-offset:2px}
 .tag.kw{border-style:dashed}
+.tag.method{background:var(--sunk);color:var(--ink-2)}
+.tag.method i{width:7px;height:7px;border-radius:2px;background:var(--ink-3)}
+.tag.method.on{border-color:var(--ink);color:var(--ink)}
+.fam-sub{font-family:var(--body);font-size:13px;font-weight:400;color:var(--ink-3);margin-left:6px}
 .ghost{border:1px solid var(--line);background:var(--surface);border-radius:var(--r);padding:7px 12px;cursor:pointer;color:var(--ink)}
 .ghost:hover{border-color:var(--accent);color:var(--accent)}
 .fbtns{display:flex;gap:8px;flex-wrap:wrap}
@@ -369,11 +375,6 @@ footer button{border:1px solid var(--line);background:var(--surface);border-radi
       <div class="hsec-head"><h2 id="h-spot">Researchers to discover</h2><button class="inl" id="shuffle">Show others</button></div>
       <div class="spot" id="spot"></div>
     </section>
-
-    <aside class="banner">
-      <div><b>New: neuroscience in Paris.</b> Over forty labs from ENS, the Paris Brain Institute, NeuroSpin, Institut Pasteur and others, drawn from the ParisNeuro directory.</div>
-      <button class="ghost" data-goparis>Browse Paris researchers</button>
-    </aside>
   </section>
 
   <div id="app">
@@ -395,7 +396,9 @@ footer button{border:1px solid var(--line);background:var(--surface);border-radi
             <div class="seg" id="netmode" role="radiogroup" aria-label="What the network links">
               <button data-mode="topics" aria-pressed="true">Researchers ↔ topics</button>
               <button data-mode="coauthors" aria-pressed="false">Co-authorship</button>
+              <button data-mode="lineage" aria-pressed="false">PhD supervision</button>
             </div>
+            <label class="chkline" id="lineAllWrap" hidden><input type="checkbox" id="lineAll"> Include single advisor–student pairs</label>
             <div class="legend" id="legend"></div>
           </div>
           <svg id="graph" role="img" aria-label="Network of researchers"></svg>
@@ -427,7 +430,7 @@ footer button{border:1px solid var(--line);background:var(--surface);border-radi
 
   <footer>
     <span id="foot"></span>
-    <span class="fbtns"><button data-suggest="">Suggest a researcher</button><button id="copy">Copy data as JSON</button></span>
+    <span class="fbtns"><button data-suggest="">Suggest a researcher</button></span>
   </footer>
 </div>
 
@@ -441,28 +444,35 @@ function start(DATA, GEO){
 { const byName = {}; DATA.forEach((r,i)=>byName[r.name]=i);
   const sets = DATA.map(()=>new Set());
   DATA.forEach((r,i)=>(r.coauthors||[]).forEach(n=>{ const j = typeof n==='number' ? n : byName[n]; if(j!==undefined && j!==i){ sets[i].add(j); sets[j].add(i); } }));
+  DATA.forEach(r=>{ r.advisors=(r.advisors||[]).map(a=>typeof a==='string'?{name:a}:a); r.students=[]; });
+  DATA.forEach((r,i)=>r.advisors.forEach(a=>{ const j=byName[a.name]; a.id = j; if(j!==undefined && j!==i) DATA[j].students.push(i); }));
   DATA.forEach((r,i)=>{ r.coauthors=[...sets[i]]; r.source=(r.source||'verified')==='verified'?'verified':'coauthor'; r.city=r.city||''; r.institute=r.institute||''; r.keywords=r.keywords||[]; }); }
-const UPDATED = "October 2026";
+const UPDATED = "November 2026";
 
 const FAMILIES = [
-  {key:'f1', name:'Reasoning & inference', topics:['reasoning','dual-process','argumentation','causal reasoning','bayesian cognition']},
-  {key:'f2', name:'Decision & control', topics:['decision-making','judgment & heuristics','risk','reinforcement learning','cognitive control']},
-  {key:'f3', name:'Mind & awareness', topics:['consciousness','metacognition','perception','attention','philosophy of mind']},
-  {key:'f4', name:'Social & moral', topics:['social cognition','moral cognition','evolution & culture','emotion','misinformation']},
-  {key:'f5', name:'Learning & language', topics:['learning','memory','language','cognitive development']},
-  {key:'f6', name:'Methods & AI', topics:['computational modeling','AI & LLMs','cognitive neuroscience','neuroimaging methods']},
-  {key:'f7', name:'Brain & circuits', topics:['neural coding & dynamics','sleep','motor control']},
+  {key:'f1', name:'Perception & action', topics:['perception','attention','motor control','embodied cognition']},
+  {key:'f7', name:'Memory & learning', topics:['memory','learning','reinforcement learning','sleep']},
+  {key:'f5', name:'Language & communication', topics:['language','communication & pragmatics','argumentation']},
+  {key:'f2', name:'Thinking & reasoning', topics:['reasoning','dual-process','causal reasoning','judgment & heuristics','concepts & categories','numerical cognition','creativity & imagination']},
+  {key:'f8', name:'Decision, emotion & control', topics:['decision-making','risk','emotion','cognitive control']},
+  {key:'f4', name:'Social & cultural minds', topics:['social cognition','moral cognition','evolution & culture','animal cognition','misinformation']},
+  {key:'f3', name:'Consciousness & self', topics:['consciousness','metacognition','philosophy of mind']},
+  {key:'f9', name:'Development & clinical', topics:['cognitive development','neurodevelopmental conditions','mental health & psychiatry']},
+  {key:'f6', name:'AI & LLMs', topics:['AI & LLMs']},
 ];
+// How people study these questions: cross-cutting approaches, kept apart from the topics above
+const METHODS = ['cognitive neuroscience','neural circuits & recordings','computational modeling','Bayesian models'];
 const surname = n => { const t=n.split(' ').filter(x=>!/^(III|Jr\.?)$/.test(x)); let k=t.length-1; while(k>1 && /^(de|De|van|von|Van|Von|la|Le|le)$/.test(t[k-1])) k--; return t.slice(k).join(' '); };
 const famOf = {}; FAMILIES.forEach(f=>f.topics.forEach(t=>famOf[t]=f));
 const col = t => `var(--${(famOf[t]||FAMILIES[0]).key})`;
 
-DATA.forEach((r,i)=>{ r.id=i; r.topics=r.topics.filter(t=>famOf[t]); });
+DATA.forEach((r,i)=>{ r.id=i; r.topics=r.topics.filter(t=>famOf[t]); r.methods=(r.methods||[]).filter(m=>METHODS.includes(m)); });
+const methodCount = {}; DATA.forEach(r=>r.methods.forEach(m=>methodCount[m]=(methodCount[m]||0)+1));
 const topicCount = {}; DATA.forEach(r=>r.topics.forEach(t=>topicCount[t]=(topicCount[t]||0)+1));
 
 const MAPNAME = {'United States':'United States of America'};
 const REPO = "nbeauvais/cogsci-atlas"; // GitHub repository that receives suggestions
-const state = { q:'', topics:new Set(), country:'', source:'', institute:'', instAll:false, view:'people', open:null, netmode:'topics' };
+const state = { q:'', topics:new Set(), methods:new Set(), country:'', source:'', institute:'', instAll:false, view:'people', open:null, netmode:'topics' };
 const $ = s => document.querySelector(s);
 const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
@@ -472,8 +482,9 @@ function matches(r){
   if(state.source && r.source!==state.source) return false;
   if(state.institute && r.institute!==state.institute) return false;
   for(const t of state.topics) if(!r.topics.includes(t)) return false;
+  for(const m of state.methods) if(!r.methods.includes(m)) return false;
   if(state.q){
-    const hay = norm([r.name,r.affiliation,r.institute,r.country,r.city,r.topics.join(' '),r.keywords.join(' '),r.bio,r.known_for].join(' '));
+    const hay = norm([r.name,r.affiliation,r.institute,r.country,r.city,r.topics.join(' '),r.methods.join(' '),r.keywords.join(' '),r.bio,r.known_for].join(' '));
     if(!norm(state.q).split(/\s+/).filter(Boolean).every(w=>hay.includes(w))) return false;
   }
   return true;
@@ -491,6 +502,7 @@ function linkBtns(r){
   const g = r.scholar ? `<a class="lk" href="${esc(r.scholar)}" target="_blank" rel="noopener">${ICON_GS}Scholar profile</a>` : miss(ICON_GS,'Scholar','Google Scholar profile');
   return w+g;
 }
+const methodHtml = m => `<button class="tag method${state.methods.has(m)?' on':''}" data-method="${esc(m)}"><i></i>${esc(m)}</button>`;
 const tagHtml = t => `<button class="tag${state.topics.has(t)?' on':''}" data-topic="${esc(t)}"><i style="background:${col(t)}"></i>${esc(t)}</button>`;
 
 /* ---------- facets & toolbar ---------- */
@@ -517,10 +529,13 @@ function renderFacets(){
     ${f.topics.slice().sort((a,b)=>(topicCount[b]||0)-(topicCount[a]||0)).map(t=>{
       const n = base.filter(r=>r.topics.includes(t)).length;
       return `<li><button data-topic="${esc(t)}" aria-pressed="${state.topics.has(t)}"><span>${esc(t)}</span><span class="n">${n}</span></button></li>`}).join('')}
-    </ul></div>`).join('') + countryFacet + instFacet + srcFacet;
+    </ul></div>`).join('') + `<div class="facet"><h3><span class="swatch" style="background:var(--ink-3)"></span>Approach</h3><ul>${METHODS.map(m=>{
+      const n = base.filter(r=>r.methods.includes(m)).length;
+      return `<li><button data-method="${esc(m)}" aria-pressed="${state.methods.has(m)}"><span>${esc(m)}</span><span class="n">${n}</span></button></li>`}).join('')}</ul></div>` + countryFacet + instFacet + srcFacet;
 }
 function renderActive(){
-  const chips = [...state.topics].map(t=>`<button class="af" data-topic="${esc(t)}">${esc(t)} <span>×</span></button>`);
+  const chips = [...state.topics].map(t=>`<button class="af" data-topic="${esc(t)}">${esc(t)} <span>×</span></button>`)
+    .concat([...state.methods].map(m=>`<button class="af" data-method="${esc(m)}">${esc(m)} <span>×</span></button>`));
   if(state.country) chips.push(`<button class="af" data-country="1">${esc(state.country)} <span>×</span></button>`);
   if(state.institute) chips.push(`<button class="af" data-inst="${esc(state.institute)}">${esc(state.institute)} <span>×</span></button>`);
   if(state.source) chips.push(`<button class="af" data-src="${state.source}">${state.source==='verified'?'Links verified':'Links pending'} <span>×</span></button>`);
@@ -532,7 +547,7 @@ function renderStats(){
   const sch = DATA.filter(r=>r.scholar).length;
   const links = DATA.reduce((s,r)=>s+r.coauthors.length,0)/2;
   $('#stats').innerHTML = `<div><b>${DATA.length}</b>researchers</div><div><b>${Object.keys(topicCount).length}</b>topics</div><div><b>${new Set(DATA.map(r=>r.institute).filter(Boolean)).size}</b>institutes</div><div><b>${countries.size}</b>countries</div><div><b>${links}</b>co-author links</div>`;
-  $('#foot').innerHTML = `Links checked ${UPDATED}. Entries partly drawn from <a href="https://parisneuro.fr/" target="_blank" rel="noopener">ParisNeuro</a>, ResearchGate co-author lists and Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_cognitive_scientists" target="_blank" rel="noopener">list of cognitive scientists</a>. Affiliations change; open a profile to see where each link points.`;
+  $('#foot').innerHTML = `CogSci Researcher Atlas · made by Nicolas Beauvais · updated ${UPDATED} · code <a href="https://github.com/nbeauvais/cogsci-atlas/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a>, data <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://github.com/nbeauvais/cogsci-atlas#license-and-credits" target="_blank" rel="noopener">Sources and credits</a>`;
 }
 
 /* ---------- people view ---------- */
@@ -543,7 +558,7 @@ function renderPeople(){
   $('#view-people').innerHTML = head + `<div class="list">${rows.map(r=>`
     <div class="row">
       <div class="who"><button class="name" data-open="${r.id}">${esc(r.name)}${r.deceased?' <span class="flag">†</span>':''}</button><div class="aff">${esc(r.affiliation)}</div></div>
-      <div class="tags">${r.topics.map(tagHtml).join('')}</div>
+      <div class="tags">${r.topics.map(tagHtml).join('')}${r.methods.map(methodHtml).join('')}</div>
       <div class="links">${linkBtns(r)}</div>
     </div>`).join('')}</div>`;
 }
@@ -560,13 +575,107 @@ function renderTopics(){
         <div class="bar"><span style="width:${ppl.length/max*100}%;background:var(--${f.key})"></span></div>
         <ul>${ppl.map(r=>`<li><button data-open="${r.id}">${esc(r.name)}</button></li>`).join('')}</ul></div>`}).join('');
     return cards ? `<div class="fam" id="fam-${f.key}"><h2><span class="swatch" style="background:var(--${f.key});width:12px;height:12px"></span>${f.name}</h2><div class="tgrid">${cards}</div></div>` : '';
-  }).join('') || `<div class="empty">No topics match these filters.</div>`;
+  }).join('') + (()=>{ const mx2=Math.max(1,...Object.values(methodCount)); const cards = METHODS.map(m=>{ const ppl=rows.filter(r=>r.methods.includes(m)).sort((a,b)=>a.name.localeCompare(b.name)); if(!ppl.length) return '';
+      return `<div class="tcard"><header><button data-method="${esc(m)}">${esc(m)}</button><span class="n">${ppl.length}</span></header><div class="bar"><span style="width:${ppl.length/mx2*100}%;background:var(--ink-3)"></span></div><ul>${ppl.map(r=>`<li><button data-open="${r.id}">${esc(r.name)}</button></li>`).join('')}</ul></div>`; }).join('');
+      return cards ? `<div class="fam" id="fam-methods"><h2><span class="swatch" style="background:var(--ink-3);width:12px;height:12px"></span>Approaches <small class="fam-sub">how the questions are studied, across all fields</small></h2><div class="tgrid">${cards}</div></div>` : ''; })()
+    || `<div class="empty">No topics match these filters.</div>`;
 }
 
 /* ---------- network view ---------- */
 let sim, gNodes, gLinks, gLabels, built=false;
 const primaryTopic = r => r.topics[0];
+function buildLineage(){
+  const svg = d3.select('#graph'); svg.selectAll('*').remove();
+  if(sim) sim.stop();
+  const box = document.getElementById('graph').getBoundingClientRect();
+  const W = box.width||900, H = box.height||600;
+  svg.attr('viewBox',[0,0,W,H]);
+  // nodes: atlas people in any supervision link, plus outside advisors of atlas people
+  const nodes = new Map(), links = [];
+  const nodeFor = (a) => {
+    const key = a.id!==undefined ? 'r:'+a.id : 'x:'+a.name;
+    if(!nodes.has(key)) nodes.set(key, a.id!==undefined ? {id:key, kind:'person', r:DATA[a.id]} : {id:key, kind:'ext', name:a.name, n:0});
+    return nodes.get(key);
+  };
+  DATA.forEach(r=>r.advisors.forEach(a=>{
+    const adv = nodeFor(a), stu = nodeFor({id:r.id});
+    if(adv.kind==='ext') adv.n++;
+    links.push({source:adv.id, target:stu.id, src:a.source||''});
+  }));
+  let ns = [...nodes.values()];
+  // connected components ("academic families"); by default hide lone advisor-student pairs
+  const par = new Map(ns.map(n=>[n.id,n.id])); const find = x => par.get(x)===x ? x : (par.set(x, find(par.get(x))), par.get(x));
+  links.forEach(l=>par.set(find(l.source), find(l.target)));
+  const comp = new Map(); ns.forEach(n=>{ const c=find(n.id); n.comp=c; comp.set(c,(comp.get(c)||0)+1); });
+  const showAll = $('#lineAll').checked;
+  if(!showAll){ ns = ns.filter(n=>comp.get(n.comp)>=3); const keep=new Set(ns.map(n=>n.id)); for(let i=links.length-1;i>=0;i--) if(!keep.has(links[i].source)) links.splice(i,1); }
+  // generation depth: longest chain of advisors above a node
+  const parents = new Map(ns.map(n=>[n.id,[]])); links.forEach(l=>parents.get(l.target).push(l.source));
+  const memo = new Map();
+  const depth = (id, seen=new Set()) => { if(memo.has(id)) return memo.get(id); if(seen.has(id)) return 0; seen.add(id);
+    const ps = parents.get(id)||[]; const d = ps.length ? 1+Math.max(...ps.map(p=>depth(p,seen))) : 0; memo.set(id,d); return d; };
+  ns.forEach(n=>n.depth=depth(n.id));
+  const gap = 62;
+  // pack families into rows: each family gets a cell; generations stack downwards inside it
+  const fams = [...new Set(ns.map(n=>n.comp))].map(c=>{ const m=ns.filter(n=>n.comp===c); const d0=Math.min(...m.map(n=>n.depth));
+    const levels=d3.rollup(m,v=>v.length,n=>n.depth-d0); return {c, m, d0, w: Math.max(...levels.values())*52+30, h:(Math.max(...levels.keys())+1)*gap+34}; })
+    .sort((a,b)=>b.m.length-a.m.length);
+  const rowW = Math.max(900, Math.sqrt(fams.reduce((s,f)=>s+f.w*f.h,0))*1.7);
+  let x=0, y=0, rowH=0;
+  fams.forEach(f=>{ if(x+f.w>rowW && x>0){ x=0; y+=rowH; rowH=0; } f.x=x+f.w/2; f.y=y+20; x+=f.w; rowH=Math.max(rowH,f.h); });
+  const famOf = new Map(fams.map(f=>[f.c,f]));
+  ns.forEach(n=>{ const f=famOf.get(n.comp); n.tx=f.x; n.ty=f.y+(n.depth-f.d0)*gap; n.x=n.tx+(Math.random()-.5)*20; n.y=n.ty; });
+  const nkids = id => links.filter(l=>l.source===id).length;
+  ns.forEach(n=>n.kids=nkids(n.id));
+  const root = svg.append('g');
+  const zoom = d3.zoom().scaleExtent([0.25,5]).on('zoom',e=>root.attr('transform',e.transform)); svg.call(zoom);
+  svg.append('defs').append('marker').attr('id','arr').attr('viewBox','0 0 10 10').attr('refX',9).attr('refY',5).attr('markerWidth',6).attr('markerHeight',6).attr('orient','auto-start-reverse')
+     .append('path').attr('d','M0,0L10,5L0,10z').attr('fill','var(--ink-3)');
+  const rad = d => 4 + Math.sqrt(d.kids)*2.2;
+  gLinks = root.append('g').selectAll('line').data(links).join('line').attr('stroke','var(--ink-3)').attr('stroke-width',1.2).attr('marker-end','url(#arr)');
+  gNodes = root.append('g').selectAll('circle').data(ns).join('circle')
+    .attr('r',rad).attr('fill',d=>d.kind==='ext'?'var(--surface)':col(d.r.topics[0]))
+    .attr('stroke',d=>d.kind==='ext'?'var(--ink-3)':'var(--surface)').attr('stroke-width',d=>d.kind==='ext'?1.4:2)
+    .style('cursor',d=>d.kind==='ext'?'default':'pointer')
+    .on('click',(e,d)=>{ if(d.kind==='person') openProfile(d.r.id); })
+    .on('mousemove',(e,d)=>{ const tip=$('#tip'), mb=document.querySelector('#view-map .mapbox').getBoundingClientRect();
+      const nm = d.kind==='ext'?d.name:d.r.name;
+      const ad = d.kind==='person' && d.r.advisors.length ? `<br>PhD with ${d.r.advisors.map(a=>esc(a.name)).join(', ')}` : '';
+      const st = d.kids ? `<br>${d.kids} PhD student${d.kids>1?'s':''} in the atlas` : '';
+      tip.innerHTML = `<b>${esc(nm)}</b>${d.kind==='ext'?'<br><i>not in the atlas</i>':''}${ad}${st}`;
+      tip.style.left=Math.max(4,Math.min(e.clientX-mb.left+12, mb.width-250))+'px'; tip.style.top=(e.clientY-mb.top+12)+'px'; tip.style.opacity=1; })
+    .on('mouseleave',()=>$('#tip').style.opacity=0)
+    .call(d3.drag().on('start',(e,d)=>{ if(!e.active) sim.alphaTarget(.2).restart(); d.fx=d.x; d.fy=d.y; })
+      .on('drag',(e,d)=>{ d.fx=e.x; d.fy=e.y; }).on('end',(e,d)=>{ if(!e.active) sim.alphaTarget(0); d.fx=null; d.fy=null; }));
+  gLabels = root.append('g').selectAll('text').data(ns).join('text').attr('class','node-label').attr('text-anchor','middle')
+    .attr('font-size',d=>d.kids>=2?11.5:10).attr('font-weight',d=>d.kids>=2?600:400)
+    .attr('fill',d=>d.kind==='ext'?'var(--ink-3)':'var(--ink)')
+    .text(d=>surname(d.kind==='ext'?d.name:d.r.name));
+  sim = d3.forceSimulation(ns)
+    .force('link',d3.forceLink(links).id(d=>d.id).distance(gap*0.8).strength(.35))
+    .force('charge',d3.forceManyBody().strength(-35).distanceMax(120))
+    .force('collide',d3.forceCollide().radius(d=>rad(d)+14))
+    .force('x',d3.forceX(d=>d.tx).strength(.12))
+    .force('y',d3.forceY(d=>d.ty).strength(.9))
+    .on('tick',()=>{
+      gLinks.each(function(l){ const dx=l.target.x-l.source.x, dy=l.target.y-l.source.y, L=Math.hypot(dx,dy)||1, rt=rad(l.target)+3;
+        d3.select(this).attr('x1',l.source.x).attr('y1',l.source.y).attr('x2',l.target.x-dx/L*rt).attr('y2',l.target.y-dy/L*rt); });
+      gNodes.attr('cx',d=>d.x).attr('cy',d=>d.y);
+      gLabels.attr('x',d=>d.x).attr('y',d=>d.y+rad(d)+11);
+    });
+  const fit = () => { const xs=ns.map(n=>n.x), ys=ns.map(n=>n.y); const x0=Math.min(...xs)-40, x1=Math.max(...xs)+40, y0=Math.min(...ys)-30, y1=Math.max(...ys)+30;
+    const k=Math.min(1.6, W/(x1-x0), H/(y1-y0)); svg.transition().duration(400).call(zoom.transform, d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-(x0+x1)/2,-(y0+y1)/2)); };
+  sim.on('end', fit);
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){ sim.stop(); for(let i=0;i<300;i++) sim.tick(); sim.on('tick')(); fit(); }
+  const nIn = ns.filter(n=>n.kind==='person').length, nExt = ns.length-nIn;
+  $('#legend').innerHTML = FAMILIES.map(f=>`<span><span class="swatch" style="background:var(--${f.key});border-radius:50%"></span>${f.name}</span>`).join('')
+    + `<span><span class="swatch" style="background:var(--surface);border:1.4px solid var(--ink-3);border-radius:50%"></span>Advisor outside the atlas</span><span>Arrows point from advisor to student; older generations sit higher</span>`;
+  $('#maphint').textContent = `${fams.length} academic families, ${links.length} PhD supervision links: ${nIn} researchers in the atlas, ${nExt} advisors outside it${showAll?'':' (lone advisor–student pairs hidden)'}. Sources: Wikipedia and theses.fr. Click anyone to open their profile.`;
+  built=true; styleMap();
+}
 function buildMap(){
+  $('#lineAllWrap').hidden = state.netmode!=='lineage';
+  if(state.netmode==='lineage') return buildLineage();
   const svg = d3.select('#graph'); svg.selectAll('*').remove();
   if(sim) sim.stop();
   const box = document.getElementById('graph').getBoundingClientRect();
@@ -631,6 +740,17 @@ function buildMap(){
 }
 function styleMap(){
   if(!built) return;
+  if(state.netmode==='lineage'){
+    const ids = new Set(filtered().map(r=>r.id)), sel=state.open;
+    const anyFilter = state.q||state.topics.size||state.country||state.source||state.institute;
+    const pid = d => d.kind==='person' ? d.r.id : null;
+    const on = d => d.kind==='ext' ? !anyFilter : ids.has(d.r.id);
+    gNodes.attr('opacity',d=>on(d)?1:.15).attr('stroke',d=>pid(d)===sel&&sel!==null?'var(--ink)':(d.kind==='ext'?'var(--ink-3)':'var(--surface)')).attr('stroke-width',d=>pid(d)===sel&&sel!==null?3:(d.kind==='ext'?1.4:2));
+    gLinks.attr('stroke',l=> sel!==null && (pid(l.source)===sel||pid(l.target)===sel) ? 'var(--accent)' : 'var(--ink-3)')
+          .attr('stroke-opacity',l=> (on(l.source)&&on(l.target)) ? .7 : .1).attr('stroke-width',l=> sel!==null && (pid(l.source)===sel||pid(l.target)===sel) ? 2.4 : 1.2);
+    gLabels.attr('opacity',d=> on(d) ? 1 : .1);
+    return;
+  }
   const co = state.netmode==='coauthors';
   const ids = new Set(filtered().map(r=>r.id));
   const anyFilter = state.q||state.topics.size||state.country||state.source;
@@ -760,12 +880,15 @@ function openProfile(id){
     ${r.scholar?`<div class="url">${esc(r.scholar)}</div>`:''}
     ${r.check?`<div class="note">${esc(r.check)}</div>`:''}
     <div class="sec"><h4>Topics</h4><div class="tags">${r.topics.map(tagHtml).join('')}</div></div>
+    ${r.methods.length?`<div class="sec"><h4>Approach</h4><div class="tags">${r.methods.map(methodHtml).join('')}</div></div>`:''}
     ${r.bio?`<div class="sec"><h4>About</h4><p>${esc(r.bio)}</p></div>`:''}
     ${r.keywords.length?`<div class="sec"><h4>Keywords</h4><div class="tags">${r.keywords.map(k=>`<button class="tag kw" data-kw="${esc(k)}">${esc(k)}</button>`).join('')}</div></div>`:''}
     ${r.known_for?`<div class="sec"><h4>Known for</h4><p>${esc(r.known_for)}</p></div>`:''}
+    ${r.advisors.length?`<div class="sec"><h4>PhD advisor${r.advisors.length>1?'s':''}</h4><ul class="near">${r.advisors.map(a=>`<li>${a.id!==undefined?`<button data-open="${a.id}">${esc(a.name)}</button>`:`<span>${esc(a.name)}</span>`}<small>${a.id!==undefined?'in the atlas':'not in the atlas'}${a.source?' · '+esc(a.source):''}</small></li>`).join('')}</ul></div>`:''}
+    ${r.students.length?`<div class="sec"><h4>PhD students in the atlas</h4><ul class="near">${r.students.map(i=>DATA[i]).sort((a,b)=>a.name.localeCompare(b.name)).map(o=>`<li><button data-open="${o.id}">${esc(o.name)}</button><small>${esc(o.institute||o.city)}</small></li>`).join('')}</ul></div>`:''}
     ${cos.length?`<div class="sec"><h4>Co-authors in the atlas</h4><ul class="near">${cos.map(o=>`<li><button data-open="${o.id}">${esc(o.name)}</button><small>${esc(o.city)}</small></li>`).join('')}</ul></div>`:''}
     ${near.length?`<div class="sec"><h4>Closest by shared topics</h4><ul class="near">${near.map(x=>`<li><button data-open="${x.o.id}">${esc(x.o.name)}</button><small>${x.shared.map(esc).join(', ')}</small></li>`).join('')}</ul></div>`:''}`;
-  $('#sheet').insertAdjacentHTML('beforeend', `<div class="sec">${r.via==='parisneuro'?`<p class="src">Listed in the <a href="https://parisneuro.fr/" target="_blank" rel="noopener">ParisNeuro</a> directory; keywords and lab link from there.</p>`:''}${r.via==='wikipedia'&&r.wikipedia?`<p class="src">From Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_cognitive_scientists" target="_blank" rel="noopener">list of cognitive scientists</a>. <a href="${esc(r.wikipedia)}" target="_blank" rel="noopener">Read the Wikipedia article</a>.</p>`:''}<button class="ghost" data-suggest="${r.id}">Suggest a correction</button></div>`);
+  $('#sheet').insertAdjacentHTML('beforeend', `<div class="sec">${r.via==='parisneuro'?`<p class="src">Listed in the <a href="https://parisneuro.fr/" target="_blank" rel="noopener">ParisNeuro</a> directory; keywords and lab link from there.</p>`:''}${r.via!=='wikipedia'&&r.wikipedia?`<p class="src"><a href="${esc(r.wikipedia)}" target="_blank" rel="noopener">Wikipedia article</a></p>`:''}${r.via==='wikipedia'&&r.wikipedia?`<p class="src">From Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_cognitive_scientists" target="_blank" rel="noopener">list of cognitive scientists</a>. <a href="${esc(r.wikipedia)}" target="_blank" rel="noopener">Read the Wikipedia article</a>.</p>`:''}<button class="ghost" data-suggest="${r.id}">Suggest a correction</button></div>`);
   $('#sheet').hidden=false; $('#scrim').hidden=false; $('#sheet').scrollTop=0;
   $('#closeSheet').focus({preventScroll:true});
   styleMap();
@@ -790,7 +913,8 @@ function renderHome(){
     const tops = f.topics.filter(t=>topicCount[t]).sort((a,b)=>topicCount[b]-topicCount[a]);
     return `<div class="field"><div class="field-h"><button data-fam="${f.key}"><span class="dot" style="background:var(--${f.key})"></span>${f.name}</button><span class="field-n">${n} researchers</span></div>
       <div class="tags">${tops.map(t=>`<button class="tag" data-topic="${esc(t)}">${esc(t)} <span>${topicCount[t]}</span></button>`).join('')}</div></div>`;
-  }).join('');
+  }).join('') + `<div class="field field-m"><div class="field-h"><button data-fam="methods"><span class="dot" style="background:var(--ink-3)"></span>Approaches</button><span class="field-n">across all fields</span></div>
+      <div class="tags">${METHODS.filter(m=>methodCount[m]).map(m=>`<button class="tag method" data-method="${esc(m)}">${esc(m)} <span>${methodCount[m]}</span></button>`).join('')}</div></div>`;
   // explore: topics bars
   const top = Object.entries(topicCount).sort((a,b)=>b[1]-a[1]).slice(0,6), mx = top[0][1];
   $('#exTopics').innerHTML = `<span class="bars">${top.map(([t,n])=>`<div><span>${esc(t)}</span><i style="width:${(n/mx*100).toFixed(1)}%;background:${col(t)}"></i><b>${n}</b></div>`).join('')}</span>`;
@@ -883,7 +1007,7 @@ function homeSearch(){
   const v = $('#hq').value.trim(); const box = $('#hresults');
   if(!v){ box.hidden=true; return; }
   const w = norm(v).split(/\s+/).filter(Boolean);
-  const hits = DATA.filter(r=>{ const hay=norm([r.name,r.affiliation,r.institute,r.country,r.city,r.topics.join(' '),r.keywords.join(' ')].join(' ')); return w.every(x=>hay.includes(x)); });
+  const hits = DATA.filter(r=>{ const hay=norm([r.name,r.affiliation,r.institute,r.country,r.city,r.topics.join(' '),r.methods.join(' '),r.keywords.join(' ')].join(' ')); return w.every(x=>hay.includes(x)); });
   hits.sort((a,b)=>(norm(b.name).includes(w[0])?1:0)-(norm(a.name).includes(w[0])?1:0));
   box.innerHTML = hits.slice(0,5).map(r=>`<button data-open="${r.id}"><span>${esc(r.name)}</span><small>${esc(r.institute||r.city)}</small></button>`).join('')
     + `<button class="all" data-homeall>${hits.length?`See all ${hits.length} result${hits.length===1?'':'s'}`:'No match. Search the full list'}</button>`;
@@ -905,6 +1029,7 @@ function openSuggest(idStr){
       <label>Affiliation<input id="sg-affiliation" value="${v('affiliation')}"></label>
       <div class="sg2"><label>City<input id="sg-city" value="${v('city')}"></label><label>Country<input id="sg-country" value="${v('country')}"></label></div>
       <fieldset><legend>Topics</legend><div class="sgt">${ALLTOPICS.map((tp,i)=>`<label class="chk"><input type="checkbox" id="sg-t${i}" value="${esc(tp)}" ${r&&r.topics.includes(tp)?'checked':''}><span>${esc(tp)}</span></label>`).join('')}</div></fieldset>
+      <fieldset><legend>Approach</legend><div class="sgt sgm">${METHODS.map((m,i)=>`<label class="chk"><input type="checkbox" id="sg-m${i}" value="${esc(m)}" ${r&&r.methods.includes(m)?'checked':''}><span>${esc(m)}</span></label>`).join('')}</div></fieldset>
       <label>Keywords <small>separated by semicolons</small><input id="sg-keywords" value="${v('keywords')}"></label>
       <label>Website<input id="sg-website" type="url" value="${v('website')}" placeholder="https://"></label>
       <label>Google Scholar profile<input id="sg-scholar" type="url" value="${v('scholar')}" placeholder="https://scholar.google.com/citations?user=…"></label>
@@ -924,7 +1049,8 @@ function openSuggest(idStr){
 function suggestion(){
   const g = id => ($('#sg-'+id)?.value||'').trim();
   const o = { name:g('name'), affiliation:g('affiliation'), city:g('city'), country:g('country'),
-    topics:[...document.querySelectorAll('#sgForm .sgt input:checked')].map(i=>i.value),
+    topics:[...document.querySelectorAll('#sgForm .sgt:not(.sgm) input:checked')].map(i=>i.value),
+    methods:[...document.querySelectorAll('#sgForm .sgm input:checked')].map(i=>i.value),
     keywords:g('keywords').split(';').map(s=>s.trim()).filter(Boolean), website:g('website')||null, scholar:g('scholar')||null };
   const of = $('#suggest').dataset.of; if(of) o.correction_of = of;
   const note = g('note'); if(note) o.note = note;
@@ -963,10 +1089,11 @@ function render(){
   renderFacets(); renderActive(); renderPeople(); renderTopics(); styleMap(); styleWorld();
   if(state.open!==null && !$('#sheet').hidden) openProfile(state.open);
 }
-function clearAll(){ state.q=''; state.country=''; state.source=''; state.institute=''; state.topics.clear(); $('#q').value=''; $('#country').value=''; render(); }
+function clearAll(){ state.q=''; state.country=''; state.source=''; state.institute=''; state.topics.clear(); state.methods.clear(); $('#q').value=''; $('#country').value=''; render(); }
 
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-topic]'); if(t){ toggleTopic(t.dataset.topic); return; }
+  const mt=e.target.closest('[data-method]'); if(mt){ const m=mt.dataset.method; state.methods.has(m)?state.methods.delete(m):state.methods.add(m); if(state.view==='home'){ state.methods.clear(); state.methods.add(m); setView('people'); window.scrollTo({top:0}); } render(); return; }
   const o=e.target.closest('[data-open]'); if(o){ openProfile(+o.dataset.open); return; }
   const c=e.target.closest('[data-cty]'); if(c){ state.country = state.country===c.dataset.cty?'':c.dataset.cty; $('#country').value=state.country; render(); return; }
   const ins=e.target.closest('[data-inst]'); if(ins){ state.institute = state.institute===ins.dataset.inst?'':ins.dataset.inst; if(state.view==='home'){ state.institute=ins.dataset.inst; setView('people'); window.scrollTo({top:0}); } render(); return; }
@@ -998,12 +1125,7 @@ let qt; $('#q').addEventListener('input',e=>{ clearTimeout(qt); qt=setTimeout(()
 const countries=[...new Set(DATA.map(r=>r.country))].sort();
 $('#country').innerHTML = `<option value="">All countries</option>`+countries.map(c=>`<option>${esc(c)}</option>`).join('');
 $('#country').addEventListener('change',e=>{ state.country=e.target.value; render(); });
-$('#copy').addEventListener('click',async e=>{
-  const out = JSON.stringify(DATA.map(({id,lat,lng,coauthors,...r})=>({...r, coauthors:coauthors.map(i=>DATA[i].name)})),null,2);
-  try{ await navigator.clipboard.writeText(out); e.target.textContent='Copied'; }
-  catch(err){ e.target.textContent='Copy blocked by browser'; }
-  setTimeout(()=>e.target.textContent='Copy data as JSON',1800);
-});
+
 let rz; window.addEventListener('resize',()=>{ if(state.view==='map'){ clearTimeout(rz); rz=setTimeout(buildMap,250); } else built=false; });
 
 const themeNow = () => document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
@@ -1016,6 +1138,7 @@ new MutationObserver(syncThemeBtn).observe(document.documentElement,{attributes:
 renderStats(); render(); renderHome();
 $('#hform').addEventListener('submit',e=>{ e.preventDefault(); goPeopleWithQuery($('#hq').value.trim()); });
 $('#hq').addEventListener('input', homeSearch);
+$('#lineAll').addEventListener('change', ()=>buildMap());
 if(!REDUCED){
   const ex = ['metacognition','Stanislas Dehaene','Paris Brain Institute','moral cognition','reinforcement learning','Princeton','dual-process','language models'];
   let wi=0, ci=0, back=false;
