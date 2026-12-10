@@ -711,7 +711,7 @@ function buildMap(){
   svg.attr('viewBox',[0,0,W,H]);
   const co = state.netmode==='coauthors';
   const topics = Object.keys(topicCount);
-  const people = co ? DATA.filter(r=>r.coauthors.length) : DATA;
+  const people = co ? DATA.filter(r=>r.coauthors.length) : DATA.filter(r=>r.topics.length);
   const nodes = [
     ...(co ? [] : topics.map(t=>({id:'t:'+t, kind:'topic', t, n:topicCount[t]}))),
     ...people.map(r=>({id:'r:'+r.id, kind:'person', r}))
@@ -724,7 +724,7 @@ function buildMap(){
   svg.call(zoom);
   svg.on('click', e=>{ if(e.target===svg.node()) netClear(); });
   net.svg=svg; net.zoom=zoom;
-  const fit = () => { const xs=nodes.map(n=>n.x), ys=nodes.map(n=>n.y); const x0=Math.min(...xs)-40, x1=Math.max(...xs)+40, y0=Math.min(...ys)-30, y1=Math.max(...ys)+30;
+  const fit = () => { const xs=nodes.map(n=>n.x), ys=nodes.map(n=>n.y); const x0=qtl(xs,.01)-30, x1=qtl(xs,.99)+30, y0=qtl(ys,.01)-24, y1=qtl(ys,.99)+24;
     const k=Math.min(1.6, W/(x1-x0), H/(y1-y0)); svg.transition().duration(400).call(zoom.transform, d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-(x0+x1)/2,-(y0+y1)/2)); };
   gLinks = root.append('g').selectAll('line').data(links).join('line').attr('stroke','var(--line)').attr('stroke-width',co?1.4:1);
   const rad = d => d.kind==='topic' ? 7+Math.sqrt(d.n)*3.2 : (co ? 4+Math.sqrt(d.r.coauthors.length)*1.6 : 4.5);
@@ -1101,12 +1101,13 @@ function renderSpot(){
 }
 let heroSim=null;
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const qtl = (a,p) => { const s=[...a].sort((x,y)=>x-y); return s[Math.min(s.length-1, Math.max(0, Math.round(p*(s.length-1))))]; }; // robust bounds: a few outliers don't shrink the picture
 function buildHeroGraph(){
   const W=560, H=475;
   const svg = d3.select('#heroGraph').attr('viewBox',[0,0,W,H]);
   const topics = Object.keys(topicCount);
   const tn = topics.map(tp=>({id:'t:'+tp, kind:'topic', t:tp, n:topicCount[tp]}));
-  const pn = DATA.map(r=>({id:'r:'+r.id, kind:'person', r}));
+  const pn = DATA.filter(r=>r.topics.length).map(r=>({id:'r:'+r.id, kind:'person', r}));
   const nodes = [...tn, ...pn];
   const links = []; DATA.forEach(r=>r.topics.forEach(tp=>links.push({source:'r:'+r.id, target:'t:'+tp, t:tp, rid:r.id})));
   const rad = d => d.kind==='topic' ? 4+Math.sqrt(d.n)*1.7 : 2.2;
@@ -1118,7 +1119,7 @@ function buildHeroGraph(){
   for(let i=0;i<360;i++) sim.tick();
   // fit the settled layout into the frame once; later motion happens inside that frame
   const xs=nodes.map(n=>n.x), ys=nodes.map(n=>n.y);
-  const x0=Math.min(...xs)-26, x1=Math.max(...xs)+26, y0=Math.min(...ys)-22, y1=Math.max(...ys)+22;
+  const x0=qtl(xs,.01)-18, x1=qtl(xs,.99)+18, y0=qtl(ys,.01)-16, y1=qtl(ys,.99)+16;
   const k=Math.min(W/(x1-x0), H/(y1-y0));
   const g = svg.append('g').attr('transform',`translate(${(W-(x1-x0)*k)/2-x0*k},${(H-(y1-y0)*k)/2-y0*k}) scale(${k})`);
   const L = g.append('g').selectAll('line').data(links).join('line').attr('class','hl-link').attr('stroke-width',.7/k);
