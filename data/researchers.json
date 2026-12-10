@@ -22868,39 +22868,1471 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Stella_Christie"
  },
  {
-  "name": "Amy Orben",
-  "affiliation": "University of Cambridge",
-  "institute": "",
-  "country": "United Kingdom",
-  "city": "Cambridge",
-  "lat": null,
-  "lng": null,
+  "name": "Daniel Ansari",
+  "affiliation": "Western University, London ON",
+  "country": "Canada",
   "topics": [
-   "learning",
-   "decision-making",
-   "emotion",
-   "social cognition",
-   "misinformation",
-   "cognitive development",
-   "neurodevelopmental conditions",
-   "mental health & psychiatry"
+   "numerical cognition",
+   "cognitive development"
   ],
+  "bio": "Daniel Ansari works on numerical cognition, math learning and educational neuroscience at Western University.",
+  "known_for": "",
+  "website": "https://psychology.uwo.ca/people/faculty/Ansari.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Brain and Mind Institute (Western University)",
+  "city": "London, ON",
+  "lat": 42.984,
+  "lng": -81.245,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "numerical cognition",
+   "math learning",
+   "educational neuroscience"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Manuela Piazza",
+  "affiliation": "CIMeC, University of Trento, Rovereto",
+  "country": "Italy",
+  "topics": [
+   "numerical cognition"
+  ],
+  "bio": "Manuela Piazza works on number sense, dyscalculia and symbols at CIMeC.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "CIMeC (University of Trento)",
+  "city": "Rovereto",
+  "lat": 45.89,
+  "lng": 11.04,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "number sense",
+   "dyscalculia",
+   "symbols"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Stanislas Dehaene"
+  ]
+ },
+ {
+  "name": "Justin Halberda",
+  "affiliation": "Johns Hopkins University, Baltimore",
+  "country": "United States",
+  "topics": [
+   "numerical cognition",
+   "cognitive development"
+  ],
+  "bio": "Justin Halberda works on approximate number system and working memory at Johns Hopkins University.",
+  "known_for": "",
+  "website": "https://pbs.jhu.edu/directory/justin-halberda",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Johns Hopkins University",
+  "city": "Baltimore",
+  "lat": 39.329,
+  "lng": -76.62,
+  "methods": [],
+  "keywords": [
+   "approximate number system",
+   "working memory"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Lisa Feigenson"
+  ]
+ },
+ {
+  "name": "Lisa Feigenson",
+  "affiliation": "Johns Hopkins University, Baltimore",
+  "country": "United States",
+  "topics": [
+   "numerical cognition",
+   "cognitive development"
+  ],
+  "bio": "Lisa Feigenson works on infant cognition and surprise and learning at Johns Hopkins University.",
+  "known_for": "",
+  "website": "https://pbs.jhu.edu/directory/lisa-feigenson",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Johns Hopkins University",
+  "city": "Baltimore",
+  "lat": 39.329,
+  "lng": -76.62,
+  "methods": [],
+  "keywords": [
+   "infant cognition",
+   "surprise and learning"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Andreas Nieder",
+  "affiliation": "University of Tübingen",
+  "country": "Germany",
+  "topics": [
+   "numerical cognition",
+   "animal cognition"
+  ],
+  "bio": "Andreas Nieder works on number neurons, corvids and prefrontal cortex at University of Tübingen.",
+  "known_for": "",
+  "website": "https://homepages.uni-tuebingen.de/andreas.nieder/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Tübingen",
+  "city": "Tübingen",
+  "lat": 48.52,
+  "lng": 9.057,
+  "methods": [
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "number neurons",
+   "corvids",
+   "prefrontal cortex"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Jessica Cantlon",
+  "affiliation": "Carnegie Mellon University, Pittsburgh",
+  "country": "United States",
+  "topics": [
+   "numerical cognition",
+   "cognitive development",
+   "animal cognition"
+  ],
+  "bio": "Jessica Cantlon works on math development and primate cognition at Carnegie Mellon University.",
+  "known_for": "",
+  "website": "https://www.cmu.edu/dietrich/psychology/kidneurolab",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Carnegie Mellon University",
+  "city": "Pittsburgh",
+  "lat": 40.441,
+  "lng": -79.996,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "math development",
+   "primate cognition"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Elizabeth Brannon",
+  "affiliation": "University of Pennsylvania, Philadelphia",
+  "country": "United States",
+  "topics": [
+   "numerical cognition",
+   "cognitive development",
+   "animal cognition"
+  ],
+  "bio": "Elizabeth Brannon works on approximate number system and primate cognition at University of Pennsylvania.",
+  "known_for": "",
+  "website": "https://web.sas.upenn.edu/developing-minds/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Pennsylvania",
+  "city": "Philadelphia",
+  "lat": 39.952,
+  "lng": -75.193,
+  "methods": [],
+  "keywords": [
+   "approximate number system",
+   "primate cognition"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Jessica Cantlon"
+  ]
+ },
+ {
+  "name": "Edward Hubbard",
+  "affiliation": "University of Wisconsin–Madison",
+  "country": "United States",
+  "topics": [
+   "numerical cognition",
+   "learning"
+  ],
+  "bio": "Edward Hubbard works on fractions, educational neuroscience and synesthesia at University of Wisconsin–Madison.",
+  "known_for": "",
+  "website": "https://edpsych.education.wisc.edu/staff/hubbard-ed/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Wisconsin–Madison",
+  "city": "Madison",
+  "lat": 43.073,
+  "lng": -89.401,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "fractions",
+   "educational neuroscience",
+   "synesthesia"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Stanislas Dehaene",
+   "Manuela Piazza"
+  ]
+ },
+ {
+  "name": "Matthew Walker",
+  "affiliation": "University of California, Berkeley",
+  "country": "United States",
+  "topics": [
+   "sleep",
+   "memory",
+   "emotion"
+  ],
+  "bio": "Matthew Walker works on sleep and memory and Center for Human Sleep Science at University of California.",
+  "known_for": "",
+  "website": "https://psychology.berkeley.edu/people/matthew-p-walker",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "UC Berkeley",
+  "city": "Berkeley",
+  "lat": 37.872,
+  "lng": -122.273,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "sleep and memory",
+   "Center for Human Sleep Science"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Jan Born",
+  "affiliation": "University of Tübingen",
+  "country": "Germany",
+  "topics": [
+   "sleep",
+   "memory"
+  ],
+  "bio": "Jan Born works on memory consolidation and slow oscillations at University of Tübingen.",
+  "known_for": "",
+  "website": "https://www.medizin.uni-tuebingen.de/en-de/das-klinikum/einrichtungen/institute/medizinische-psychologie",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institute of Medical Psychology (University of Tübingen)",
+  "city": "Tübingen",
+  "lat": 48.52,
+  "lng": 9.057,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "memory consolidation",
+   "slow oscillations"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Ken A. Paller",
+  "affiliation": "Northwestern University, Evanston",
+  "country": "United States",
+  "topics": [
+   "sleep",
+   "memory",
+   "consciousness"
+  ],
+  "bio": "Ken A. Paller works on targeted memory reactivation and lucid dreaming at Northwestern University.",
+  "known_for": "",
+  "website": "https://news.northwestern.edu/for-journalists/faculty-experts/expert/ken-a-paller",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Northwestern University",
+  "city": "Evanston",
+  "lat": 42.056,
+  "lng": -87.675,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "targeted memory reactivation",
+   "lucid dreaming"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Penelope Lewis",
+  "affiliation": "Cardiff University",
+  "country": "United Kingdom",
+  "topics": [
+   "sleep",
+   "memory"
+  ],
+  "bio": "Penelope Lewis works on sleep and memory and targeted memory reactivation at Cardiff University.",
+  "known_for": "",
+  "website": "https://cardiff.ac.uk/research/explore/research-units/neuroscience-and-psychology-of-sleep-lab-naps",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "CUBRIC (Cardiff University)",
+  "city": "Cardiff",
+  "lat": 51.481,
+  "lng": -3.179,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "sleep and memory",
+   "targeted memory reactivation"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Bernhard Staresina",
+  "affiliation": "University of Oxford",
+  "country": "United Kingdom",
+  "topics": [
+   "sleep",
+   "memory"
+  ],
+  "bio": "Bernhard Staresina works on episodic memory, sleep spindles and intracranial EEG at University of Oxford.",
+  "known_for": "",
+  "website": "https://www.psy.ox.ac.uk/people/bernhard-staresina",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Oxford",
+  "city": "Oxford",
+  "lat": 51.752,
+  "lng": -1.258,
+  "methods": [
+   "cognitive neuroscience",
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "episodic memory",
+   "sleep spindles",
+   "intracranial EEG"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Robert Stickgold",
+  "affiliation": "Harvard Medical School / Beth Israel Deaconess, Boston",
+  "country": "United States",
+  "topics": [
+   "sleep",
+   "memory"
+  ],
+  "bio": "Robert Stickgold works on sleep and memory and dreaming at Harvard Medical School / Beth Israel Deaconess.",
+  "known_for": "",
+  "website": "https://sleep.hms.harvard.edu/faculty-staff/robert-stickgold",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Harvard Medical School",
+  "city": "Boston",
+  "lat": 42.336,
+  "lng": -71.169,
+  "methods": [],
+  "keywords": [
+   "sleep and memory",
+   "dreaming"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Daniel M. Wolpert",
+  "affiliation": "Columbia University, New York",
+  "country": "United States",
+  "topics": [
+   "motor control",
+   "learning"
+  ],
+  "bio": "Daniel M. Wolpert works on sensorimotor control and motor learning at Columbia University.",
+  "known_for": "",
+  "website": "https://wolpertlab.neuroscience.columbia.edu/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Zuckerman Institute (Columbia University)",
+  "city": "New York",
+  "lat": 40.713,
+  "lng": -74.006,
+  "methods": [
+   "computational modeling",
+   "Bayesian models"
+  ],
+  "keywords": [
+   "sensorimotor control",
+   "motor learning"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Konrad Kording"
+  ]
+ },
+ {
+  "name": "Reza Shadmehr",
+  "affiliation": "Johns Hopkins University, Baltimore",
+  "country": "United States",
+  "topics": [
+   "motor control",
+   "learning",
+   "decision-making"
+  ],
+  "bio": "Reza Shadmehr works on motor adaptation, vigor and cerebellum at Johns Hopkins University.",
+  "known_for": "",
+  "website": "https://engineering.jhu.edu/faculty/reza-shadmehr",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Johns Hopkins University",
+  "city": "Baltimore",
+  "lat": 39.329,
+  "lng": -76.62,
   "methods": [
    "computational modeling"
   ],
   "keywords": [
-   "mental health",
-   "development",
-   "social media",
-   "digital"
+   "motor adaptation",
+   "vigor",
+   "cerebellum"
   ],
-  "bio": "",
+  "via": "websearch",
+  "coauthors": [
+   "John W. Krakauer"
+  ]
+ },
+ {
+  "name": "John W. Krakauer",
+  "affiliation": "Johns Hopkins University, Baltimore",
+  "country": "United States",
+  "topics": [
+   "motor control",
+   "learning",
+   "philosophy of mind"
+  ],
+  "bio": "John W. Krakauer works on motor learning and stroke recovery at Johns Hopkins University.",
   "known_for": "",
-  "website": "https://amyorben.com/",
-  "scholar": "https://scholar.google.com/citations?user=QQBbWokAAAAJ&hl=fr&oi=ao",
+  "website": "https://neuroscience.jhu.edu/research/faculty/45",
+  "scholar": null,
   "deceased": false,
   "source": "pending",
-  "via": "suggestion",
+  "institute": "Johns Hopkins University",
+  "city": "Baltimore",
+  "lat": 39.329,
+  "lng": -76.62,
+  "methods": [],
+  "keywords": [
+   "motor learning",
+   "stroke recovery"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Jörn Diedrichsen",
+  "affiliation": "Western University, London ON",
+  "country": "Canada",
+  "topics": [
+   "motor control",
+   "learning"
+  ],
+  "bio": "Jörn Diedrichsen works on motor skill, cerebellum and representational analysis at Western University.",
+  "known_for": "",
+  "website": "https://www.uwo.ca/bmi/investigators/joern-diedrichsen.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Brain and Mind Institute (Western University)",
+  "city": "London, ON",
+  "lat": 42.984,
+  "lng": -81.245,
+  "methods": [
+   "cognitive neuroscience",
+   "computational modeling"
+  ],
+  "keywords": [
+   "motor skill",
+   "cerebellum",
+   "representational analysis"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Konrad Kording",
+  "affiliation": "University of Pennsylvania, Philadelphia",
+  "country": "United States",
+  "topics": [
+   "motor control",
+   "AI & LLMs"
+  ],
+  "bio": "Konrad Kording works on Bayesian motor control and causality in neuroscience at University of Pennsylvania.",
+  "known_for": "",
+  "website": "https://ldi.upenn.edu/expert/konrad-kording-phd",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Pennsylvania",
+  "city": "Philadelphia",
+  "lat": 39.952,
+  "lng": -75.193,
+  "methods": [
+   "computational modeling",
+   "Bayesian models"
+  ],
+  "keywords": [
+   "Bayesian motor control",
+   "causality in neuroscience"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Steven Sloman",
+  "affiliation": "Brown University, Providence",
+  "country": "United States",
+  "topics": [
+   "causal reasoning",
+   "reasoning",
+   "dual-process"
+  ],
+  "bio": "Steven Sloman works on causal models, knowledge illusion and two systems at Brown University.",
+  "known_for": "",
+  "website": "https://copsy.brown.edu/people/steven-sloman",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Brown University",
+  "city": "Providence",
+  "lat": 41.824,
+  "lng": -71.413,
+  "methods": [],
+  "keywords": [
+   "causal models",
+   "knowledge illusion",
+   "two systems"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "David Lagnado"
+  ]
+ },
+ {
+  "name": "Patricia Cheng",
+  "affiliation": "University of California, Los Angeles",
+  "country": "United States",
+  "topics": [
+   "causal reasoning",
+   "learning"
+  ],
+  "bio": "Patricia Cheng works on causal power theory and causal induction at University of California.",
+  "known_for": "",
+  "website": "https://reasoninglab.psych.ucla.edu/patricia-cheng",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "UCLA",
+  "city": "Los Angeles",
+  "lat": 34.069,
+  "lng": -118.445,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "causal power theory",
+   "causal induction"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Marc J. Buehner",
+   "Hongjing Lu"
+  ]
+ },
+ {
+  "name": "Michael R. Waldmann",
+  "affiliation": "University of Göttingen",
+  "country": "Germany",
+  "topics": [
+   "causal reasoning",
+   "moral cognition"
+  ],
+  "bio": "Michael R. Waldmann works on causal model theory and moral judgment at University of Göttingen.",
+  "known_for": "",
+  "website": "https://www.psych.uni-goettingen.de/waldmann",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Göttingen",
+  "city": "Göttingen",
+  "lat": 51.541,
+  "lng": 9.935,
+  "methods": [],
+  "keywords": [
+   "causal model theory",
+   "moral judgment"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Keith Holyoak"
+  ]
+ },
+ {
+  "name": "Hongjing Lu",
+  "affiliation": "University of California, Los Angeles",
+  "country": "United States",
+  "topics": [
+   "causal reasoning",
+   "perception",
+   "concepts & categories"
+  ],
+  "bio": "Hongjing Lu works on analogy and biological motion at University of California.",
+  "known_for": "",
+  "website": "https://www.psych.ucla.edu/faculty/page/hongjing",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "UCLA",
+  "city": "Los Angeles",
+  "lat": 34.069,
+  "lng": -118.445,
+  "methods": [
+   "computational modeling",
+   "Bayesian models"
+  ],
+  "keywords": [
+   "analogy",
+   "biological motion"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Keith Holyoak"
+  ]
+ },
+ {
+  "name": "Marc J. Buehner",
+  "affiliation": "Cardiff University",
+  "country": "United Kingdom",
+  "topics": [
+   "causal reasoning",
+   "perception"
+  ],
+  "bio": "Marc J. Buehner works on causal learning and temporal binding at Cardiff University.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Cardiff University",
+  "city": "Cardiff",
+  "lat": 51.481,
+  "lng": -3.179,
+  "methods": [],
+  "keywords": [
+   "causal learning",
+   "temporal binding"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Sander van der Linden",
+  "affiliation": "University of Cambridge",
+  "country": "United Kingdom",
+  "topics": [
+   "misinformation",
+   "social cognition"
+  ],
+  "bio": "Sander van der Linden works on inoculation theory and prebunking at University of Cambridge.",
+  "known_for": "",
+  "website": "https://www.psychol.cam.ac.uk/people/sander-van-der-linden",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Cambridge",
+  "city": "Cambridge, UK",
+  "lat": 52.205,
+  "lng": 0.119,
+  "methods": [],
+  "keywords": [
+   "inoculation theory",
+   "prebunking"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Jon Roozenbeek",
+   "Stephan Lewandowsky"
+  ]
+ },
+ {
+  "name": "Ullrich K. H. Ecker",
+  "affiliation": "University of Western Australia, Perth",
+  "country": "Australia",
+  "topics": [
+   "misinformation",
+   "memory"
+  ],
+  "bio": "Ullrich K. H. Ecker works on continued influence effect and debunking at University of Western Australia.",
+  "known_for": "",
+  "website": "https://research-repository.uwa.edu.au/en/persons/ullrich-ecker/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Western Australia",
+  "city": "Perth",
+  "lat": -31.98,
+  "lng": 115.818,
+  "methods": [],
+  "keywords": [
+   "continued influence effect",
+   "debunking"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Stephan Lewandowsky"
+  ]
+ },
+ {
+  "name": "Lisa K. Fazio",
+  "affiliation": "Vanderbilt University, Nashville",
+  "country": "United States",
+  "topics": [
+   "misinformation",
+   "memory",
+   "learning"
+  ],
+  "bio": "Lisa K. Fazio works on illusory truth effect and knowledge neglect at Vanderbilt University.",
+  "known_for": "",
+  "website": "https://my.vanderbilt.edu/lisafazio/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Vanderbilt University",
+  "city": "Nashville",
+  "lat": 36.145,
+  "lng": -86.803,
+  "methods": [],
+  "keywords": [
+   "illusory truth effect",
+   "knowledge neglect"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "David G. Rand",
+   "Gordon Pennycook"
+  ]
+ },
+ {
+  "name": "Briony Swire-Thompson",
+  "affiliation": "Northeastern University, Boston",
+  "country": "United States",
+  "topics": [
+   "misinformation",
+   "memory"
+  ],
+  "bio": "Briony Swire-Thompson works on health misinformation and correcting misinformation at Northeastern University.",
+  "known_for": "",
+  "website": "https://cos.northeastern.edu/people/briony-swire-thompson",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Northeastern University",
+  "city": "Boston",
+  "lat": 42.336,
+  "lng": -71.169,
+  "methods": [],
+  "keywords": [
+   "health misinformation",
+   "correcting misinformation"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Ullrich K. H. Ecker",
+   "Stephan Lewandowsky"
+  ]
+ },
+ {
+  "name": "Jon Roozenbeek",
+  "affiliation": "King's College London",
+  "country": "United Kingdom",
+  "topics": [
+   "misinformation",
+   "social cognition"
+  ],
+  "bio": "Jon Roozenbeek works on prebunking games and inoculation at King's College London.",
+  "known_for": "",
+  "website": "https://www.kcl.ac.uk/people/jon-roozenbeek",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "King's College London",
+  "city": "London",
+  "lat": 51.507,
+  "lng": -0.128,
+  "methods": [],
+  "keywords": [
+   "prebunking games",
+   "inoculation"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Stephan Lewandowsky"
+  ]
+ },
+ {
+  "name": "Catherine A. Hartley",
+  "affiliation": "New York University",
+  "country": "United States",
+  "topics": [
+   "reinforcement learning",
+   "cognitive development",
+   "decision-making"
+  ],
+  "bio": "Catherine A. Hartley works on adolescence and learning across development at New York University.",
+  "known_for": "",
+  "website": "https://hartleylab.org/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "New York University",
+  "city": "New York",
+  "lat": 40.713,
+  "lng": -74.006,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "adolescence",
+   "learning across development"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Daphna Shohamy",
+  "affiliation": "Columbia University, New York",
+  "country": "United States",
+  "topics": [
+   "reinforcement learning",
+   "memory",
+   "decision-making"
+  ],
+  "bio": "Daphna Shohamy works on memory and decisions, hippocampus and dopamine at Columbia University.",
+  "known_for": "",
+  "website": "https://shohamylab.zuckermaninstitute.columbia.edu/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Zuckerman Institute (Columbia University)",
+  "city": "New York",
+  "lat": 40.713,
+  "lng": -74.006,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "memory and decisions",
+   "hippocampus",
+   "dopamine"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Nathaniel Daw"
+  ]
+ },
+ {
+  "name": "Timothy Behrens",
+  "affiliation": "University of Oxford / UCL",
+  "country": "United Kingdom",
+  "topics": [
+   "reinforcement learning",
+   "learning",
+   "decision-making"
+  ],
+  "bio": "Timothy Behrens works on cognitive maps and hippocampal–entorhinal at University of Oxford / UCL.",
+  "known_for": "",
+  "website": "https://www.ndcn.ox.ac.uk/team/timothy-behrens",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Oxford",
+  "city": "Oxford",
+  "lat": 51.752,
+  "lng": -1.258,
+  "methods": [
+   "cognitive neuroscience",
+   "computational modeling"
+  ],
+  "keywords": [
+   "cognitive maps",
+   "hippocampal–entorhinal"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "A. Ross Otto",
+  "affiliation": "McGill University, Montreal",
+  "country": "Canada",
+  "topics": [
+   "reinforcement learning",
+   "cognitive control",
+   "decision-making"
+  ],
+  "bio": "A. Ross Otto works on cognitive effort and model-based control at McGill University.",
+  "known_for": "",
+  "website": "https://www.mcgill.ca/psychology/ross-otto",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "McGill University",
+  "city": "Montreal",
+  "lat": 45.504,
+  "lng": -73.577,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "cognitive effort",
+   "model-based control"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Nathaniel Daw",
+   "Samuel J. Gershman"
+  ]
+ },
+ {
+  "name": "Usha Goswami",
+  "affiliation": "University of Cambridge",
+  "country": "United Kingdom",
+  "topics": [
+   "neurodevelopmental conditions",
+   "language",
+   "cognitive development"
+  ],
+  "bio": "Usha Goswami works on dyslexia and rhythm and reading at University of Cambridge.",
+  "known_for": "",
+  "website": "https://www.cne.psychol.cam.ac.uk/staff/usha-goswami",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Centre for Neuroscience in Education (Cambridge)",
+  "city": "Cambridge, UK",
+  "lat": 52.205,
+  "lng": 0.119,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "dyslexia",
+   "rhythm and reading"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Mark H. Johnson",
+  "affiliation": "University of Cambridge",
+  "country": "United Kingdom",
+  "topics": [
+   "cognitive development",
+   "neurodevelopmental conditions",
+   "perception"
+  ],
+  "bio": "Mark H. Johnson works on infant face perception, interactive specialization and autism at University of Cambridge.",
+  "known_for": "",
+  "website": "https://www.psychol.cam.ac.uk/staff/professor-mark-johnson",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Cambridge",
+  "city": "Cambridge, UK",
+  "lat": 52.205,
+  "lng": 0.119,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "infant face perception",
+   "interactive specialization",
+   "autism"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Sue Fletcher-Watson",
+  "affiliation": "University of Edinburgh",
+  "country": "United Kingdom",
+  "topics": [
+   "neurodevelopmental conditions",
+   "cognitive development"
+  ],
+  "bio": "Sue Fletcher-Watson works on autism and neurodiversity at University of Edinburgh.",
+  "known_for": "",
+  "website": "https://salvesen-research.ed.ac.uk/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Salvesen Mindroom Research Centre (Edinburgh)",
+  "city": "Edinburgh",
+  "lat": 55.944,
+  "lng": -3.188,
+  "methods": [],
+  "keywords": [
+   "autism",
+   "neurodiversity"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Elizabeth Pellicano",
+  "affiliation": "University College London",
+  "country": "United Kingdom",
+  "topics": [
+   "neurodevelopmental conditions",
+   "perception"
+  ],
+  "bio": "Elizabeth Pellicano works on autism and participatory research at University College London.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "UCL",
+  "city": "London",
+  "lat": 51.507,
+  "lng": -0.128,
+  "methods": [],
+  "keywords": [
+   "autism",
+   "participatory research"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Dorothy V. M. Bishop",
+  "affiliation": "University of Oxford (emeritus)",
+  "country": "United Kingdom",
+  "topics": [
+   "neurodevelopmental conditions",
+   "language"
+  ],
+  "bio": "Dorothy V. M. Bishop works on developmental language disorder and research reproducibility at University of Oxford (emeritus).",
+  "known_for": "",
+  "website": "https://www.psy.ox.ac.uk/people/dorothy-bishop",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Oxford",
+  "city": "Oxford",
+  "lat": 51.752,
+  "lng": -1.258,
+  "methods": [],
+  "keywords": [
+   "developmental language disorder",
+   "research reproducibility"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Maggie Snowling"
+  ]
+ },
+ {
+  "name": "Nicola S. Clayton",
+  "affiliation": "University of Cambridge",
+  "country": "United Kingdom",
+  "topics": [
+   "animal cognition",
+   "memory"
+  ],
+  "bio": "Nicola S. Clayton works on corvid cognition and episodic-like memory at University of Cambridge.",
+  "known_for": "",
+  "website": "https://www.psychol.cam.ac.uk/ccl",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Cambridge",
+  "city": "Cambridge, UK",
+  "lat": 52.205,
+  "lng": 0.119,
+  "methods": [],
+  "keywords": [
+   "corvid cognition",
+   "episodic-like memory"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Klaus Zuberbühler",
+  "affiliation": "University of Neuchâtel",
+  "country": "Switzerland",
+  "topics": [
+   "animal cognition",
+   "language",
+   "communication & pragmatics"
+  ],
+  "bio": "Klaus Zuberbühler works on primate vocal communication and evolution of language at University of Neuchâtel.",
+  "known_for": "",
+  "website": "https://unine.ch/biologie/home/collaborators/laboratoire-de-cognition-compare/klaus-zuberbuhler.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Neuchâtel",
+  "city": "Neuchâtel",
+  "lat": 46.99,
+  "lng": 6.931,
+  "methods": [],
+  "keywords": [
+   "primate vocal communication",
+   "evolution of language"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Laurie R. Santos",
+  "affiliation": "Yale University, New Haven",
+  "country": "United States",
+  "topics": [
+   "animal cognition",
+   "social cognition",
+   "emotion"
+  ],
+  "bio": "Laurie R. Santos works on primate cognition and well-being at Yale University.",
+  "known_for": "",
+  "website": "https://medicine.yale.edu/profile/laurie-santos",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Yale University",
+  "city": "New Haven",
+  "lat": 41.308,
+  "lng": -72.928,
+  "methods": [],
+  "keywords": [
+   "primate cognition",
+   "well-being"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Amanda Seed",
+  "affiliation": "University of St Andrews",
+  "country": "United Kingdom",
+  "topics": [
+   "animal cognition",
+   "reasoning",
+   "cognitive development"
+  ],
+  "bio": "Amanda Seed works on physical reasoning and comparative cognition at University of St Andrews.",
+  "known_for": "",
+  "website": "https://seedlab.wp.st-andrews.ac.uk",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of St Andrews",
+  "city": "St Andrews",
+  "lat": 56.34,
+  "lng": -2.796,
+  "methods": [],
+  "keywords": [
+   "physical reasoning",
+   "comparative cognition"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Nicola S. Clayton"
+  ]
+ },
+ {
+  "name": "Chris Reed",
+  "affiliation": "University of Dundee",
+  "country": "United Kingdom",
+  "topics": [
+   "argumentation",
+   "AI & LLMs"
+  ],
+  "bio": "Chris Reed works on argument technology and argument mining at University of Dundee.",
+  "known_for": "",
+  "website": "https://arg.tech/~chris/summary.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Centre for Argument Technology (Dundee)",
+  "city": "Dundee",
+  "lat": 56.462,
+  "lng": -2.971,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "argument technology",
+   "argument mining"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Jos Hornikx",
+  "affiliation": "Radboud University, Nijmegen",
+  "country": "Netherlands",
+  "topics": [
+   "argumentation",
+   "communication & pragmatics"
+  ],
+  "bio": "Jos Hornikx works on argument quality and persuasion at Radboud University.",
+  "known_for": "",
+  "website": "https://www.ru.nl/en/people/hornikx-j",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Radboud University",
+  "city": "Nijmegen",
+  "lat": 51.823,
+  "lng": 5.868,
+  "methods": [],
+  "keywords": [
+   "argument quality",
+   "persuasion"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Lance J. Rips",
+  "affiliation": "Northwestern University, Evanston",
+  "country": "United States",
+  "topics": [
+   "reasoning",
+   "argumentation",
+   "concepts & categories"
+  ],
+  "bio": "Lance J. Rips works on deductive reasoning and mental proofs at Northwestern University.",
+  "known_for": "",
+  "website": "https://www.psychology.northwestern.edu/people/faculty/core/profiles/lance-rips.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Northwestern University",
+  "city": "Evanston",
+  "lat": 42.056,
+  "lng": -87.675,
+  "methods": [],
+  "keywords": [
+   "deductive reasoning",
+   "mental proofs"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Rui Mata",
+  "affiliation": "University of Basel",
+  "country": "Switzerland",
+  "topics": [
+   "risk",
+   "decision-making"
+  ],
+  "bio": "Rui Mata works on risk preference and aging and decisions at University of Basel.",
+  "known_for": "",
+  "website": "https://psychologie.unibas.ch/en/persons/rui-mata/about-me/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Basel",
+  "city": "Basel",
+  "lat": 47.559,
+  "lng": 7.588,
+  "methods": [],
+  "keywords": [
+   "risk preference",
+   "aging and decisions"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Ralph Hertwig"
+  ]
+ },
+ {
+  "name": "Timothy J. Pleskac",
+  "affiliation": "Indiana University, Bloomington",
+  "country": "United States",
+  "topics": [
+   "risk",
+   "decision-making"
+  ],
+  "bio": "Timothy J. Pleskac works on decision under risk and confidence at Indiana University.",
+  "known_for": "",
+  "website": "https://psych.indiana.edu/directory/faculty/pleskac-tim.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Indiana University",
+  "city": "Bloomington",
+  "lat": 39.165,
+  "lng": -86.526,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "decision under risk",
+   "confidence"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Ralph Hertwig"
+  ]
+ },
+ {
+  "name": "Benedetto De Martino",
+  "affiliation": "University College London",
+  "country": "United Kingdom",
+  "topics": [
+   "decision-making",
+   "metacognition",
+   "risk"
+  ],
+  "bio": "Benedetto De Martino works on confidence, value-based choice and framing at University College London.",
+  "known_for": "",
+  "website": "https://www.ucl.ac.uk/brain-sciences/icn/research/research-groups/decision-making/benedetto-de-martino",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institute of Cognitive Neuroscience (UCL)",
+  "city": "London",
+  "lat": 51.507,
+  "lng": -0.128,
+  "methods": [
+   "cognitive neuroscience",
+   "computational modeling"
+  ],
+  "keywords": [
+   "confidence",
+   "value-based choice",
+   "framing"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Raymond J. Dolan"
+  ]
+ },
+ {
+  "name": "Valerie F. Reyna",
+  "affiliation": "Cornell University, Ithaca",
+  "country": "United States",
+  "topics": [
+   "dual-process",
+   "risk",
+   "judgment & heuristics",
+   "memory"
+  ],
+  "bio": "Valerie F. Reyna works on fuzzy-trace theory, gist and risky decisions at Cornell University.",
+  "known_for": "",
+  "website": "https://www.human.cornell.edu/people/vr53",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Cornell University",
+  "city": "Ithaca",
+  "lat": 42.444,
+  "lng": -76.502,
+  "methods": [],
+  "keywords": [
+   "fuzzy-trace theory",
+   "gist",
+   "risky decisions"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Keith Frankish",
+  "affiliation": "University of Sheffield",
+  "country": "United Kingdom",
+  "topics": [
+   "dual-process",
+   "consciousness",
+   "philosophy of mind"
+  ],
+  "bio": "Keith Frankish works on illusionism and two minds at University of Sheffield.",
+  "known_for": "",
+  "website": "https://sheffield.ac.uk/philosophy/staff/profiles/frankish",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Sheffield",
+  "city": "Sheffield",
+  "lat": 53.381,
+  "lng": -1.47,
+  "methods": [],
+  "keywords": [
+   "illusionism",
+   "two minds"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "André Mata",
+  "affiliation": "University of Lisbon",
+  "country": "Portugal",
+  "topics": [
+   "dual-process",
+   "reasoning",
+   "metacognition"
+  ],
+  "bio": "André Mata works on metacognitive advantage and reasoning at University of Lisbon.",
+  "known_for": "",
+  "website": "https://www.psicologia.ulisboa.pt/sobre/rh/docentes/andre-mata/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Lisbon",
+  "city": "Lisbon",
+  "lat": 38.722,
+  "lng": -9.139,
+  "methods": [],
+  "keywords": [
+   "metacognitive advantage",
+   "reasoning"
+  ],
+  "via": "websearch",
   "coauthors": []
  }
 ]
