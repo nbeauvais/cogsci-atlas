@@ -24334,5 +24334,1776 @@
   ],
   "via": "websearch",
   "coauthors": []
+ },
+ {
+  "name": "Kenji Doya",
+  "affiliation": "Okinawa Institute of Science and Technology",
+  "country": "Japan",
+  "topics": [
+   "reinforcement learning",
+   "learning"
+  ],
+  "bio": "Kenji Doya works on reinforcement learning, serotonin and Bayesian brain at Okinawa Institute of Science and Technology.",
+  "known_for": "",
+  "website": "https://groups.oist.jp/ncu",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "OIST",
+  "city": "Okinawa",
+  "lat": 26.46,
+  "lng": 127.8,
+  "methods": [
+   "computational modeling",
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "reinforcement learning",
+   "serotonin",
+   "Bayesian brain"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Shihui Han",
+  "affiliation": "Peking University, Beijing",
+  "country": "China",
+  "topics": [
+   "social cognition",
+   "evolution & culture",
+   "emotion"
+  ],
+  "bio": "Shihui Han works on cultural neuroscience, empathy and self at Peking University.",
+  "known_for": "",
+  "website": "https://www.psy.pku.edu.cn/cscn_lab",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Peking University",
+  "city": "Beijing",
+  "lat": 40.0,
+  "lng": 116.326,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "cultural neuroscience",
+   "empathy",
+   "self"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Fang Fang",
+  "affiliation": "Peking University, Beijing",
+  "country": "China",
+  "topics": [
+   "perception",
+   "attention",
+   "learning"
+  ],
+  "bio": "Fang Fang works on visual perceptual learning and awareness at Peking University.",
+  "known_for": "",
+  "website": "https://cheds.pku.edu.cn/english/people/faculty/professor/fangfang/index.htm",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Peking University",
+  "city": "Beijing",
+  "lat": 40.0,
+  "lng": 116.326,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "visual perceptual learning",
+   "awareness"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Sang Wan Lee",
+  "affiliation": "KAIST, Daejeon",
+  "country": "South Korea",
+  "topics": [
+   "reinforcement learning",
+   "decision-making",
+   "AI & LLMs"
+  ],
+  "bio": "Sang Wan Lee works on model-based arbitration and brain-inspired AI at KAIST.",
+  "known_for": "",
+  "website": "https://aibrain.kaist.ac.kr/sang-wan-lee",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "KAIST",
+  "city": "Daejeon",
+  "lat": 36.35,
+  "lng": 127.38,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "model-based arbitration",
+   "brain-inspired AI"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Shinji Nishimoto",
+  "affiliation": "Osaka University / NICT CiNet",
+  "country": "Japan",
+  "topics": [
+   "perception",
+   "language",
+   "AI & LLMs"
+  ],
+  "bio": "Shinji Nishimoto works on brain decoding and encoding models at Osaka University / NICT CiNet.",
+  "known_for": "",
+  "website": "https://cinet.jp/english/people/20141086/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "CiNet (NICT / Osaka University)",
+  "city": "Osaka",
+  "lat": 34.69,
+  "lng": 135.5,
+  "methods": [
+   "cognitive neuroscience",
+   "computational modeling"
+  ],
+  "keywords": [
+   "brain decoding",
+   "encoding models"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Narayanan Srinivasan",
+  "affiliation": "Indian Institute of Technology Kanpur",
+  "country": "India",
+  "topics": [
+   "attention",
+   "consciousness",
+   "emotion"
+  ],
+  "bio": "Narayanan Srinivasan works on attention and emotion and meditation at Indian Institute of Technology Kanpur.",
+  "known_for": "",
+  "website": "https://iitk.ac.in/narayanan-srinivasan",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "IIT Kanpur",
+  "city": "Kanpur",
+  "lat": 26.449,
+  "lng": 80.331,
+  "methods": [],
+  "keywords": [
+   "attention and emotion",
+   "meditation"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Sidarta Ribeiro",
+  "affiliation": "Federal University of Rio Grande do Norte, Natal",
+  "country": "Brazil",
+  "topics": [
+   "sleep",
+   "memory",
+   "consciousness"
+  ],
+  "bio": "Sidarta Ribeiro works on dreams, sleep and memory and psychedelics at Federal University of Rio Grande do Norte.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Brain Institute (UFRN)",
+  "city": "Natal",
+  "lat": -5.795,
+  "lng": -35.209,
+  "methods": [
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "dreams",
+   "sleep and memory",
+   "psychedelics"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Paulo Sérgio Boggio",
+  "affiliation": "Mackenzie Presbyterian University, São Paulo",
+  "country": "Brazil",
+  "topics": [
+   "social cognition",
+   "emotion",
+   "moral cognition"
+  ],
+  "bio": "Paulo Sérgio Boggio works on social and affective neuroscience and brain stimulation at Mackenzie Presbyterian University.",
+  "known_for": "",
+  "website": "https://www.mackenzie.br/neurociencia-cognitiva-e-social/equipe",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Mackenzie Presbyterian University",
+  "city": "São Paulo",
+  "lat": -23.551,
+  "lng": -46.633,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "social and affective neuroscience",
+   "brain stimulation"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Agustín Ibáñez",
+  "affiliation": "Universidad Adolfo Ibáñez, Santiago / Trinity College Dublin",
+  "country": "Chile",
+  "topics": [
+   "social cognition",
+   "mental health & psychiatry",
+   "emotion"
+  ],
+  "bio": "Agustín Ibáñez works on brain health, dementia and social cognition at Universidad Adolfo Ibáñez.",
+  "known_for": "",
+  "website": "https://gbhi.org/profiles/agustin-ibanez",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "BrainLat (Universidad Adolfo Ibáñez)",
+  "city": "Santiago",
+  "lat": -33.449,
+  "lng": -70.669,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "brain health",
+   "dementia",
+   "social cognition"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Diego Fernández Slezak",
+  "affiliation": "Universidad de Buenos Aires / CONICET",
+  "country": "Argentina",
+  "topics": [
+   "language",
+   "mental health & psychiatry",
+   "AI & LLMs"
+  ],
+  "bio": "Diego Fernández Slezak works on natural language processing and speech and thought at Universidad de Buenos Aires / CONICET.",
+  "known_for": "",
+  "website": "https://bicyt.conicet.gov.ar/fichas/p/diego-fernandez-slezak",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Universidad de Buenos Aires",
+  "city": "Buenos Aires",
+  "lat": -34.604,
+  "lng": -58.382,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "natural language processing",
+   "speech and thought"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Francisco Aboitiz",
+  "affiliation": "Pontificia Universidad Católica de Chile, Santiago",
+  "country": "Chile",
+  "topics": [
+   "language",
+   "evolution & culture"
+  ],
+  "bio": "Francisco Aboitiz works on brain evolution and origins of language at Pontificia Universidad Católica de Chile.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Pontificia Universidad Católica de Chile",
+  "city": "Santiago",
+  "lat": -33.449,
+  "lng": -70.669,
+  "methods": [],
+  "keywords": [
+   "brain evolution",
+   "origins of language"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Núria Sebastián-Gallés",
+  "affiliation": "Universitat Pompeu Fabra, Barcelona",
+  "country": "Spain",
+  "topics": [
+   "language",
+   "cognitive development"
+  ],
+  "bio": "Núria Sebastián-Gallés works on bilingualism and infant speech perception at Universitat Pompeu Fabra.",
+  "known_for": "",
+  "website": "https://www.upf.edu/web/sap/nuria-sebastian",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Center for Brain and Cognition (UPF)",
+  "city": "Barcelona",
+  "lat": 41.387,
+  "lng": 2.17,
+  "methods": [],
+  "keywords": [
+   "bilingualism",
+   "infant speech perception"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Gustavo Deco",
+  "affiliation": "Universitat Pompeu Fabra, Barcelona",
+  "country": "Spain",
+  "topics": [
+   "consciousness",
+   "attention"
+  ],
+  "bio": "Gustavo Deco works on whole-brain models and brain dynamics at Universitat Pompeu Fabra.",
+  "known_for": "",
+  "website": "https://www.upf.edu/web/cns/gustavo",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Center for Brain and Cognition (UPF)",
+  "city": "Barcelona",
+  "lat": 41.387,
+  "lng": 2.17,
+  "methods": [
+   "computational modeling",
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "whole-brain models",
+   "brain dynamics"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Salvador Soto-Faraco",
+  "affiliation": "Universitat Pompeu Fabra, Barcelona",
+  "country": "Spain",
+  "topics": [
+   "perception",
+   "attention"
+  ],
+  "bio": "Salvador Soto-Faraco works on multisensory integration and audiovisual speech at Universitat Pompeu Fabra.",
+  "known_for": "",
+  "website": "https://www.icrea.cat/community/icreas/17492/salvador-soto-faraco",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Center for Brain and Cognition (UPF)",
+  "city": "Barcelona",
+  "lat": 41.387,
+  "lng": 2.17,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "multisensory integration",
+   "audiovisual speech"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Charles Spence"
+  ]
+ },
+ {
+  "name": "Rubén Moreno-Bote",
+  "affiliation": "Universitat Pompeu Fabra, Barcelona",
+  "country": "Spain",
+  "topics": [
+   "decision-making",
+   "perception"
+  ],
+  "bio": "Rubén Moreno-Bote works on neural coding, bistable perception and exploration at Universitat Pompeu Fabra.",
+  "known_for": "",
+  "website": "https://www.upf.edu/web/ruben-moreno-bote",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Center for Brain and Cognition (UPF)",
+  "city": "Barcelona",
+  "lat": 41.387,
+  "lng": 2.17,
+  "methods": [
+   "computational modeling",
+   "Bayesian models"
+  ],
+  "keywords": [
+   "neural coding",
+   "bistable perception",
+   "exploration"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Giorgio Vallortigara",
+  "affiliation": "University of Trento",
+  "country": "Italy",
+  "topics": [
+   "animal cognition",
+   "numerical cognition",
+   "cognitive development"
+  ],
+  "bio": "Giorgio Vallortigara works on chick cognition, brain lateralization and core knowledge at University of Trento.",
+  "known_for": "",
+  "website": "https://www.cimec.unitn.it/en/740/animal-brain-and-cognition-group-abc-group",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "CIMeC (University of Trento)",
+  "city": "Rovereto",
+  "lat": 45.89,
+  "lng": 11.04,
+  "methods": [],
+  "keywords": [
+   "chick cognition",
+   "brain lateralization",
+   "core knowledge"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Lucia Regolin"
+  ],
+  "check": "Recent CVs list other Italian institutions too; check the current affiliation."
+ },
+ {
+  "name": "Lucia Regolin",
+  "affiliation": "University of Padua",
+  "country": "Italy",
+  "topics": [
+   "animal cognition",
+   "numerical cognition"
+  ],
+  "bio": "Lucia Regolin works on numerical abilities in chicks and spatial-numerical association at University of Padua.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Padua",
+  "city": "Padua",
+  "lat": 45.406,
+  "lng": 11.877,
+  "methods": [],
+  "keywords": [
+   "numerical abilities in chicks",
+   "spatial-numerical association"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Floris de Lange",
+  "affiliation": "University of Bonn / Donders Institute",
+  "country": "Germany",
+  "topics": [
+   "perception",
+   "attention",
+   "learning"
+  ],
+  "bio": "Floris de Lange works on predictive processing and expectation at University of Bonn / Donders Institute.",
+  "known_for": "",
+  "website": "https://www.ru.nl/en/donders-institute/about-us/people-of-donders/floris-de-lange",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Bonn",
+  "city": "Bonn",
+  "lat": 50.737,
+  "lng": 7.098,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "predictive processing",
+   "expectation"
+  ],
+  "via": "websearch",
+  "coauthors": [],
+  "check": "Appears to have moved from the Donders Institute to Bonn (CAIAN); check the current affiliation."
+ },
+ {
+  "name": "Peter Hagoort",
+  "affiliation": "Max Planck Institute for Psycholinguistics, Nijmegen",
+  "country": "Netherlands",
+  "topics": [
+   "language"
+  ],
+  "bio": "Peter Hagoort works on memory–unification–control and neurobiology of language at Max Planck Institute for Psycholinguistics.",
+  "known_for": "",
+  "website": "https://www.mpi.nl/people/hagoort-peter",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "MPI for Psycholinguistics",
+  "city": "Nijmegen",
+  "lat": 51.823,
+  "lng": 5.868,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "memory–unification–control",
+   "neurobiology of language"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Stephen C. Levinson"
+  ]
+ },
+ {
+  "name": "Hanneke den Ouden",
+  "affiliation": "Donders Institute, Radboud University, Nijmegen",
+  "country": "Netherlands",
+  "topics": [
+   "reinforcement learning",
+   "decision-making",
+   "mental health & psychiatry"
+  ],
+  "bio": "Hanneke den Ouden works on learning and choice and computational psychiatry at Donders Institute.",
+  "known_for": "",
+  "website": "https://www.ru.nl/en/people/ouden-h-den",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Donders Institute (Radboud University)",
+  "city": "Nijmegen",
+  "lat": 51.823,
+  "lng": 5.868,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "learning and choice",
+   "computational psychiatry"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Nathaniel Daw"
+  ]
+ },
+ {
+  "name": "Wim Fias",
+  "affiliation": "Ghent University",
+  "country": "Belgium",
+  "topics": [
+   "numerical cognition",
+   "memory"
+  ],
+  "bio": "Wim Fias works on SNARC effect and serial order in working memory at Ghent University.",
+  "known_for": "",
+  "website": "https://researchportal.be/en/researcher/wim-fias",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Ghent University",
+  "city": "Ghent",
+  "lat": 51.054,
+  "lng": 3.717,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "SNARC effect",
+   "serial order in working memory"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Tom Verguts"
+  ]
+ },
+ {
+  "name": "Tom Verguts",
+  "affiliation": "Ghent University",
+  "country": "Belgium",
+  "topics": [
+   "cognitive control",
+   "learning",
+   "AI & LLMs"
+  ],
+  "bio": "Tom Verguts works on neural networks and adaptive control at Ghent University.",
+  "known_for": "",
+  "website": "https://cogcomneurosci.github.io/publications/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Ghent University",
+  "city": "Ghent",
+  "lat": 51.054,
+  "lng": 3.717,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "neural networks",
+   "adaptive control"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Andreas Roepstorff",
+  "affiliation": "Aarhus University",
+  "country": "Denmark",
+  "topics": [
+   "social cognition",
+   "evolution & culture"
+  ],
+  "bio": "Andreas Roepstorff works on interacting minds and anthropology of cognition at Aarhus University.",
+  "known_for": "",
+  "website": "https://cas.au.dk/en/about-the-school/academic-staff/show/person/andreas.roepstorff@aias.au.dk",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Interacting Minds Centre (Aarhus University)",
+  "city": "Aarhus",
+  "lat": 56.157,
+  "lng": 10.211,
+  "methods": [],
+  "keywords": [
+   "interacting minds",
+   "anthropology of cognition"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Chris D. Frith"
+  ]
+ },
+ {
+  "name": "Riccardo Fusaroli",
+  "affiliation": "Aarhus University",
+  "country": "Denmark",
+  "topics": [
+   "language",
+   "communication & pragmatics",
+   "neurodevelopmental conditions"
+  ],
+  "bio": "Riccardo Fusaroli works on interpersonal coordination and voice in autism and schizophrenia at Aarhus University.",
+  "known_for": "",
+  "website": "https://au.dk/en/fusaroli@cc.au.dk",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Interacting Minds Centre (Aarhus University)",
+  "city": "Aarhus",
+  "lat": 56.157,
+  "lng": 10.211,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "interpersonal coordination",
+   "voice in autism and schizophrenia"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Andreas Roepstorff",
+   "Bahador Bahrami"
+  ]
+ },
+ {
+  "name": "Henrik Ehrsson",
+  "affiliation": "Karolinska Institutet, Stockholm",
+  "country": "Sweden",
+  "topics": [
+   "perception",
+   "consciousness",
+   "embodied cognition"
+  ],
+  "bio": "Henrik Ehrsson works on body ownership and rubber hand illusion at Karolinska Institutet.",
+  "known_for": "",
+  "website": "https://ki.se/en/neuro/ehrsson-laboratory",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Karolinska Institutet",
+  "city": "Stockholm",
+  "lat": 59.329,
+  "lng": 18.069,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "body ownership",
+   "rubber hand illusion"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Charles Spence"
+  ]
+ },
+ {
+  "name": "Riitta Hari",
+  "affiliation": "Aalto University, Espoo (emerita)",
+  "country": "Finland",
+  "topics": [
+   "social cognition",
+   "perception"
+  ],
+  "bio": "Riitta Hari works on MEG and two-person neuroscience at Aalto University.",
+  "known_for": "",
+  "website": "https://www.aalto.fi/en/department-of-art/riitta-hari",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Aalto University",
+  "city": "Espoo",
+  "lat": 60.205,
+  "lng": 24.655,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "MEG",
+   "two-person neuroscience"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Ido Erev",
+  "affiliation": "Technion – Israel Institute of Technology, Haifa",
+  "country": "Israel",
+  "topics": [
+   "risk",
+   "decision-making",
+   "learning"
+  ],
+  "bio": "Ido Erev works on decisions from experience and choice prediction at Technion – Israel Institute of Technology.",
+  "known_for": "",
+  "website": "https://dds.technion.ac.il/academicstaff/ido-erev/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Technion",
+  "city": "Haifa",
+  "lat": 32.794,
+  "lng": 34.99,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "decisions from experience",
+   "choice prediction"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Ralph Hertwig"
+  ]
+ },
+ {
+  "name": "Rafael Malach",
+  "affiliation": "Weizmann Institute of Science, Rehovot",
+  "country": "Israel",
+  "topics": [
+   "consciousness",
+   "perception"
+  ],
+  "bio": "Rafael Malach works on visual cortex, conscious perception and spontaneous activity at Weizmann Institute of Science.",
+  "known_for": "",
+  "website": "https://www.weizmann.ac.il/brain-sciences/labs/malach/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Weizmann Institute of Science",
+  "city": "Rehovot",
+  "lat": 31.907,
+  "lng": 34.809,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "visual cortex",
+   "conscious perception",
+   "spontaneous activity"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Christian C. Ruff",
+  "affiliation": "University of Zurich",
+  "country": "Switzerland",
+  "topics": [
+   "decision-making",
+   "social cognition"
+  ],
+  "bio": "Christian C. Ruff works on neuroeconomics, brain stimulation and social norms at University of Zurich.",
+  "known_for": "",
+  "website": "https://econ.uzh.ch/en/people/faculty/ruff.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Zurich Center for Neuroeconomics (UZH)",
+  "city": "Zurich",
+  "lat": 47.377,
+  "lng": 8.541,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "neuroeconomics",
+   "brain stimulation",
+   "social norms"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Olaf Blanke",
+  "affiliation": "EPFL, Lausanne / Geneva",
+  "country": "Switzerland",
+  "topics": [
+   "consciousness",
+   "embodied cognition",
+   "perception"
+  ],
+  "bio": "Olaf Blanke works on bodily self-consciousness and out-of-body experiences at EPFL.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "EPFL",
+  "city": "Lausanne",
+  "lat": 46.519,
+  "lng": 6.632,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "bodily self-consciousness",
+   "out-of-body experiences"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Thomas Metzinger"
+  ]
+ },
+ {
+  "name": "Patrik Vuilleumier",
+  "affiliation": "University of Geneva",
+  "country": "Switzerland",
+  "topics": [
+   "emotion",
+   "attention"
+  ],
+  "bio": "Patrik Vuilleumier works on emotional attention and neglect at University of Geneva.",
+  "known_for": "",
+  "website": "https://labnic.unige.ch",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Geneva",
+  "city": "Geneva",
+  "lat": 46.204,
+  "lng": 6.143,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "emotional attention",
+   "neglect"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "David Sander"
+  ]
+ },
+ {
+  "name": "David Sander",
+  "affiliation": "University of Geneva",
+  "country": "Switzerland",
+  "topics": [
+   "emotion",
+   "learning",
+   "social cognition"
+  ],
+  "bio": "David Sander works on appraisal, relevance detection and emotional learning at University of Geneva.",
+  "known_for": "",
+  "website": "https://www.unige.ch/cisa/center/members/sander-david",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Swiss Center for Affective Sciences (University of Geneva)",
+  "city": "Geneva",
+  "lat": 46.204,
+  "lng": 6.143,
+  "methods": [],
+  "keywords": [
+   "appraisal",
+   "relevance detection",
+   "emotional learning"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Christian Doeller",
+  "affiliation": "Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig",
+  "country": "Germany",
+  "topics": [
+   "memory",
+   "learning",
+   "concepts & categories"
+  ],
+  "bio": "Christian Doeller works on cognitive maps, grid cells and spatial navigation at Max Planck Institute for Human Cognitive and Brain Sciences.",
+  "known_for": "",
+  "website": "https://www.mpg.de/12000374/doeller",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "MPI for Human Cognitive and Brain Sciences",
+  "city": "Leipzig",
+  "lat": 51.34,
+  "lng": 12.374,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "cognitive maps",
+   "grid cells",
+   "spatial navigation"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Timothy Behrens"
+  ]
+ },
+ {
+  "name": "Ben R. Newell",
+  "affiliation": "UNSW Sydney",
+  "country": "Australia",
+  "topics": [
+   "judgment & heuristics",
+   "decision-making",
+   "risk"
+  ],
+  "bio": "Ben R. Newell works on climate decisions and implicit processes at UNSW Sydney.",
+  "known_for": "",
+  "website": "https://www.unsw.edu.au/staff/ben-newell",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "UNSW Sydney",
+  "city": "Sydney",
+  "lat": -33.774,
+  "lng": 151.113,
+  "methods": [],
+  "keywords": [
+   "climate decisions",
+   "implicit processes"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Jason Mattingley",
+  "affiliation": "University of Queensland, Brisbane",
+  "country": "Australia",
+  "topics": [
+   "attention",
+   "perception"
+  ],
+  "bio": "Jason Mattingley works on selective attention and neglect at University of Queensland.",
+  "known_for": "",
+  "website": "https://qbi.uq.edu.au/mattingleygroup",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Queensland Brain Institute (UQ)",
+  "city": "Brisbane",
+  "lat": -27.497,
+  "lng": 153.013,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "selective attention",
+   "neglect"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Steve Oswald",
+  "affiliation": "University of Fribourg",
+  "country": "Switzerland",
+  "topics": [
+   "argumentation",
+   "communication & pragmatics"
+  ],
+  "bio": "Steve Oswald works on persuasion, fallacies and cognitive pragmatics at University of Fribourg.",
+  "known_for": "",
+  "website": "https://www.unifr.ch/directory/en/people/19260/95d70",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Fribourg",
+  "city": "Fribourg",
+  "lat": 46.806,
+  "lng": 7.162,
+  "methods": [],
+  "keywords": [
+   "persuasion",
+   "fallacies",
+   "cognitive pragmatics"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Marcin Lewiński",
+  "affiliation": "NOVA University Lisbon",
+  "country": "Portugal",
+  "topics": [
+   "argumentation",
+   "communication & pragmatics"
+  ],
+  "bio": "Marcin Lewiński works on polylogues and argumentative dialogue at NOVA University Lisbon.",
+  "known_for": "",
+  "website": "https://ifilnova.pt/en/people/marcin-lewinski/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "ArgLab (NOVA University Lisbon)",
+  "city": "Lisbon",
+  "lat": 38.722,
+  "lng": -9.139,
+  "methods": [],
+  "keywords": [
+   "polylogues",
+   "argumentative dialogue"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Roger Beaty",
+  "affiliation": "Pennsylvania State University, University Park",
+  "country": "United States",
+  "topics": [
+   "creativity & imagination",
+   "memory"
+  ],
+  "bio": "Roger Beaty works on creative cognition and semantic networks at Pennsylvania State University.",
+  "known_for": "",
+  "website": "https://beatylab.la.psu.edu/people",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Penn State",
+  "city": "State College",
+  "lat": 40.793,
+  "lng": -77.86,
+  "methods": [
+   "cognitive neuroscience",
+   "computational modeling"
+  ],
+  "keywords": [
+   "creative cognition",
+   "semantic networks"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Mathias Benedek"
+  ]
+ },
+ {
+  "name": "Tobias Egner",
+  "affiliation": "Duke University, Durham",
+  "country": "United States",
+  "topics": [
+   "cognitive control",
+   "attention",
+   "memory"
+  ],
+  "bio": "Tobias Egner works on conflict adaptation and expectation at Duke University.",
+  "known_for": "",
+  "website": "https://scholars.duke.edu/person/tobias.egner",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Duke University",
+  "city": "Durham, NC",
+  "lat": 35.994,
+  "lng": -78.899,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "conflict adaptation",
+   "expectation"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Christopher Summerfield"
+  ]
+ },
+ {
+  "name": "Mark Solms",
+  "affiliation": "University of Cape Town",
+  "country": "South Africa",
+  "topics": [
+   "consciousness",
+   "emotion",
+   "sleep"
+  ],
+  "bio": "Mark Solms works on neuropsychoanalysis, dreams and affective consciousness at University of Cape Town.",
+  "known_for": "",
+  "website": "https://humanities.uct.ac.za/department-psychology/contacts/mark-solms",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Cape Town",
+  "city": "Cape Town",
+  "lat": -33.957,
+  "lng": 18.461,
+  "methods": [],
+  "keywords": [
+   "neuropsychoanalysis",
+   "dreams",
+   "affective consciousness"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Karl Friston"
+  ]
+ },
+ {
+  "name": "Ágnes Melinda Kovács",
+  "affiliation": "Central European University, Vienna",
+  "country": "Austria",
+  "topics": [
+   "cognitive development",
+   "social cognition",
+   "language"
+  ],
+  "bio": "Ágnes Melinda Kovács works on infant theory of mind and bilingual infants at Central European University.",
+  "known_for": "",
+  "website": "https://research.ceu.edu/en/persons/%C3%A1gnes-melinda-kov%C3%A1cs/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Central European University",
+  "city": "Vienna",
+  "lat": 48.208,
+  "lng": 16.373,
+  "methods": [],
+  "keywords": [
+   "infant theory of mind",
+   "bilingual infants"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Hiroshi Imamizu",
+  "affiliation": "University of Tokyo",
+  "country": "Japan",
+  "topics": [
+   "motor control",
+   "learning"
+  ],
+  "bio": "Hiroshi Imamizu works on internal models, cerebellum and sense of agency at University of Tokyo.",
+  "known_for": "",
+  "website": "https://www.l.u-tokyo.ac.jp/~imamizu/en/index.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Tokyo",
+  "city": "Tokyo",
+  "lat": 35.711,
+  "lng": 139.762,
+  "methods": [
+   "cognitive neuroscience",
+   "computational modeling"
+  ],
+  "keywords": [
+   "internal models",
+   "cerebellum",
+   "sense of agency"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Takashi Ikegami",
+  "affiliation": "University of Tokyo",
+  "country": "Japan",
+  "topics": [
+   "embodied cognition",
+   "AI & LLMs",
+   "consciousness"
+  ],
+  "bio": "Takashi Ikegami works on artificial life and android minds at University of Tokyo.",
+  "known_for": "",
+  "website": "https://www.sacral.c.u-tokyo.ac.jp",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Tokyo",
+  "city": "Tokyo",
+  "lat": 35.711,
+  "lng": 139.762,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "artificial life",
+   "android minds"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Kazuhisa Shibata",
+  "affiliation": "RIKEN Center for Brain Science, Wako",
+  "country": "Japan",
+  "topics": [
+   "learning",
+   "perception",
+   "metacognition"
+  ],
+  "bio": "Kazuhisa Shibata works on perceptual learning and decoded neurofeedback at RIKEN Center for Brain Science.",
+  "known_for": "",
+  "website": "https://cbs.riken.jp/en/faculty/k.shibata/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "RIKEN Center for Brain Science",
+  "city": "Wako",
+  "lat": 35.781,
+  "lng": 139.606,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "perceptual learning",
+   "decoded neurofeedback"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Masamichi Sakagami",
+  "affiliation": "Tamagawa University, Tokyo",
+  "country": "Japan",
+  "topics": [
+   "decision-making",
+   "reasoning",
+   "animal cognition"
+  ],
+  "bio": "Masamichi Sakagami works on prefrontal cortex and inference in monkeys at Tamagawa University.",
+  "known_for": "",
+  "website": "https://www.tamagawa.jp/research/brain_e/researcher.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Brain Science Institute (Tamagawa University)",
+  "city": "Tokyo",
+  "lat": 35.711,
+  "lng": 139.762,
+  "methods": [
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "prefrontal cortex",
+   "inference in monkeys"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Yanchao Bi",
+  "affiliation": "Peking University, Beijing",
+  "country": "China",
+  "topics": [
+   "concepts & categories",
+   "language"
+  ],
+  "bio": "Yanchao Bi works on object knowledge, semantic memory and blindness at Peking University.",
+  "known_for": "",
+  "website": "https://www.psy.pku.edu.cn/ycblab/sysry/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Peking University",
+  "city": "Beijing",
+  "lat": 40.0,
+  "lng": 116.326,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "object knowledge",
+   "semantic memory",
+   "blindness"
+  ],
+  "via": "websearch",
+  "coauthors": [],
+  "check": "Long at Beijing Normal University; recent pages list Peking University. Check the current affiliation."
+ },
+ {
+  "name": "Xiaolin Zhou",
+  "affiliation": "East China Normal University, Shanghai",
+  "country": "China",
+  "topics": [
+   "language",
+   "decision-making",
+   "social cognition"
+  ],
+  "bio": "Xiaolin Zhou works on social decision-making and sentence processing at East China Normal University.",
+  "known_for": "",
+  "website": "https://pure.ecnu.edu.cn/en/persons/xiaolin-zhou-2/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "East China Normal University",
+  "city": "Shanghai",
+  "lat": 31.23,
+  "lng": 121.474,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "social decision-making",
+   "sentence processing"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "S. P. Arun",
+  "affiliation": "Indian Institute of Science, Bangalore",
+  "country": "India",
+  "topics": [
+   "perception",
+   "concepts & categories"
+  ],
+  "bio": "S. P. Arun works on object recognition and visual search at Indian Institute of Science.",
+  "known_for": "",
+  "website": "https://sites.google.com/site/visionlabiisc/sparun",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Indian Institute of Science",
+  "city": "Bangalore",
+  "lat": 12.972,
+  "lng": 77.594,
+  "methods": [
+   "neural circuits & recordings",
+   "computational modeling"
+  ],
+  "keywords": [
+   "object recognition",
+   "visual search"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Aditya Murthy",
+  "affiliation": "Indian Institute of Science, Bangalore",
+  "country": "India",
+  "topics": [
+   "motor control",
+   "decision-making",
+   "cognitive control"
+  ],
+  "bio": "Aditya Murthy works on eye-hand coordination and motor planning at Indian Institute of Science.",
+  "known_for": "",
+  "website": "https://cns.iisc.ac.in/people/aditya-murthy/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Indian Institute of Science",
+  "city": "Bangalore",
+  "lat": 12.972,
+  "lng": 77.594,
+  "methods": [
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "eye-hand coordination",
+   "motor planning"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Bhoomika Kar",
+  "affiliation": "University of Allahabad, Prayagraj",
+  "country": "India",
+  "topics": [
+   "cognitive control",
+   "language",
+   "neurodevelopmental conditions"
+  ],
+  "bio": "Bhoomika Kar works on bilingualism, attention and dyslexia at University of Allahabad.",
+  "known_for": "",
+  "website": "https://sites.google.com/cbcs.ac.in/bhoomika",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Centre of Behavioural and Cognitive Sciences (Allahabad)",
+  "city": "Prayagraj",
+  "lat": 25.435,
+  "lng": 81.846,
+  "methods": [],
+  "keywords": [
+   "bilingualism",
+   "attention",
+   "dyslexia"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Hugo Merchant",
+  "affiliation": "UNAM, Instituto de Neurobiología, Querétaro",
+  "country": "Mexico",
+  "topics": [
+   "perception",
+   "motor control",
+   "animal cognition"
+  ],
+  "bio": "Hugo Merchant works on timing, rhythm and beat perception at UNAM.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Instituto de Neurobiología (UNAM)",
+  "city": "Querétaro",
+  "lat": 20.588,
+  "lng": -100.39,
+  "methods": [
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "timing",
+   "rhythm",
+   "beat perception"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Pablo Barttfeld",
+  "affiliation": "Universidad Nacional de Córdoba / CONICET",
+  "country": "Argentina",
+  "topics": [
+   "consciousness",
+   "metacognition"
+  ],
+  "bio": "Pablo Barttfeld works on brain dynamics of consciousness and confidence at Universidad Nacional de Córdoba / CONICET.",
+  "known_for": "",
+  "website": "https://cognitivesciences.github.io/team/pablo-barttfeld",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Universidad Nacional de Córdoba",
+  "city": "Córdoba",
+  "lat": -31.42,
+  "lng": -64.188,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "brain dynamics of consciousness",
+   "confidence"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Stanislas Dehaene"
+  ]
+ },
+ {
+  "name": "Pedro Maldonado",
+  "affiliation": "Universidad de Chile, Santiago",
+  "country": "Chile",
+  "topics": [
+   "perception",
+   "attention"
+  ],
+  "bio": "Pedro Maldonado works on active vision, neural synchrony and neurorights at Universidad de Chile.",
+  "known_for": "",
+  "website": "https://deptoneuro.med.uchile.cl/en/academico/pedro-esteban-maldonado-arbogast/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Universidad de Chile",
+  "city": "Santiago",
+  "lat": -33.449,
+  "lng": -70.669,
+  "methods": [
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "active vision",
+   "neural synchrony",
+   "neurorights"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Michał Wierzchoń",
+  "affiliation": "Jagiellonian University, Kraków",
+  "country": "Poland",
+  "topics": [
+   "consciousness",
+   "metacognition",
+   "learning"
+  ],
+  "bio": "Michał Wierzchoń works on measures of awareness and implicit learning at Jagiellonian University.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Jagiellonian University",
+  "city": "Kraków",
+  "lat": 50.064,
+  "lng": 19.945,
+  "methods": [],
+  "keywords": [
+   "measures of awareness",
+   "implicit learning"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Axel Cleeremans"
+  ]
+ },
+ {
+  "name": "Marcin Miłkowski",
+  "affiliation": "Institute of Philosophy and Sociology, Polish Academy of Sciences, Warsaw",
+  "country": "Poland",
+  "topics": [
+   "philosophy of mind",
+   "AI & LLMs"
+  ],
+  "bio": "Marcin Miłkowski works on computational explanation and replication in cognitive science at Institute of Philosophy and Sociology.",
+  "known_for": "",
+  "website": "https://ifispan.pl/en/filozofia/logic-and-cognitive-science/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Polish Academy of Sciences",
+  "city": "Warsaw",
+  "lat": 52.23,
+  "lng": 21.012,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "computational explanation",
+   "replication in cognitive science"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Jaan Aru",
+  "affiliation": "University of Tartu",
+  "country": "Estonia",
+  "topics": [
+   "consciousness",
+   "AI & LLMs",
+   "learning"
+  ],
+  "bio": "Jaan Aru works on dendritic integration and machine consciousness at University of Tartu.",
+  "known_for": "",
+  "website": "https://sites.google.com/view/jaanaru",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Tartu",
+  "city": "Tartu",
+  "lat": 58.378,
+  "lng": 26.729,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "dendritic integration",
+   "machine consciousness"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Tilbe Göksun",
+  "affiliation": "Koç University, Istanbul",
+  "country": "Turkey",
+  "topics": [
+   "language",
+   "cognitive development",
+   "communication & pragmatics"
+  ],
+  "bio": "Tilbe Göksun works on gesture and spatial language at Koç University.",
+  "known_for": "",
+  "website": "https://lclab.ku.edu.tr",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Koç University",
+  "city": "Istanbul",
+  "lat": 41.008,
+  "lng": 28.978,
+  "methods": [],
+  "keywords": [
+   "gesture",
+   "spatial language"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Aylin C. Küntay",
+  "affiliation": "Koç University, Istanbul",
+  "country": "Turkey",
+  "topics": [
+   "language",
+   "cognitive development",
+   "communication & pragmatics"
+  ],
+  "bio": "Aylin C. Küntay works on language development and early communication at Koç University.",
+  "known_for": "",
+  "website": "https://dililetisimlab.ku.edu.tr/en/people/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Koç University",
+  "city": "Istanbul",
+  "lat": 41.008,
+  "lng": 28.978,
+  "methods": [],
+  "keywords": [
+   "language development",
+   "early communication"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Lisa Genzel",
+  "affiliation": "Donders Institute, Radboud University, Nijmegen",
+  "country": "Netherlands",
+  "topics": [
+   "sleep",
+   "memory"
+  ],
+  "bio": "Lisa Genzel works on memory consolidation and sleep in rodents and humans at Donders Institute.",
+  "known_for": "",
+  "website": "https://www.ru.nl/en/people/genzel-l",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Donders Institute (Radboud University)",
+  "city": "Nijmegen",
+  "lat": 51.823,
+  "lng": 5.868,
+  "methods": [
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "memory consolidation",
+   "sleep in rodents and humans"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Suzana Herculano-Houzel",
+  "affiliation": "Vanderbilt University, Nashville",
+  "country": "United States",
+  "topics": [
+   "evolution & culture",
+   "animal cognition"
+  ],
+  "bio": "Suzana Herculano-Houzel works on neuron numbers and brain evolution at Vanderbilt University.",
+  "known_for": "",
+  "website": "https://vanderbilt.edu/evolution/person/suzana-herculano-houzel",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Vanderbilt University",
+  "city": "Nashville",
+  "lat": 36.145,
+  "lng": -86.803,
+  "methods": [
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "neuron numbers",
+   "brain evolution"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Frank Zenker",
+  "affiliation": "Nankai University, Tianjin",
+  "country": "China",
+  "topics": [
+   "argumentation",
+   "reasoning",
+   "philosophy of mind"
+  ],
+  "bio": "Frank Zenker works on argument evaluation and conceptual spaces at Nankai University.",
+  "known_for": "",
+  "website": "https://phil.nankai.edu.cn/enn/2023/0301/c29847a505408/page.htm",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Nankai University",
+  "city": "Tianjin",
+  "lat": 39.084,
+  "lng": 117.2,
+  "methods": [],
+  "keywords": [
+   "argument evaluation",
+   "conceptual spaces"
+  ],
+  "via": "websearch",
+  "coauthors": [],
+  "check": "Previously at Lund and Boğaziçi; check the current affiliation."
  }
 ]
