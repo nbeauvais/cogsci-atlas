@@ -474,7 +474,7 @@ function start(DATA, GEO){
   DATA.forEach(r=>{ r.advisors=(r.advisors||[]).map(a=>typeof a==='string'?{name:a}:a); r.students=[]; });
   DATA.forEach((r,i)=>r.advisors.forEach(a=>{ const j=byName[a.name]; a.id = j; if(j!==undefined && j!==i) DATA[j].students.push(i); }));
   DATA.forEach((r,i)=>{ r.coauthors=[...sets[i]]; r.source=(r.source||'verified')==='verified'?'verified':'coauthor'; r.city=r.city||''; r.institute=r.institute||''; r.keywords=r.keywords||[]; }); }
-const UPDATED = "November 2026";
+const UPDATED = "December 2026";
 
 const FAMILIES = [
   {key:'f1', name:'Perception & action', topics:['perception','attention','motor control','embodied cognition']},
