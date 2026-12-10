@@ -1181,7 +1181,9 @@ function openSuggest(idStr){
       <label>Affiliation<input id="sg-affiliation" value="${v('affiliation')}"></label>
       <div class="sg2"><label>City<input id="sg-city" value="${v('city')}"></label><label>Country<input id="sg-country" value="${v('country')}"></label></div>
       <fieldset><legend>Topics</legend><div class="sgt">${ALLTOPICS.map((tp,i)=>`<label class="chk"><input type="checkbox" id="sg-t${i}" value="${esc(tp)}" ${r&&r.topics.includes(tp)?'checked':''}><span>${esc(tp)}</span></label>`).join('')}</div></fieldset>
+      <label>Missing topic? <small>suggest new ones, separated by semicolons</small><input id="sg-newtopics" placeholder="e.g. music cognition"></label>
       <fieldset><legend>Approach</legend><div class="sgt sgm">${METHODS.map((m,i)=>`<label class="chk"><input type="checkbox" id="sg-m${i}" value="${esc(m)}" ${r&&r.methods.includes(m)?'checked':''}><span>${esc(m)}</span></label>`).join('')}</div></fieldset>
+      <label>Missing approach? <small>separated by semicolons</small><input id="sg-newmethods" placeholder="e.g. eye tracking"></label>
       <label>Keywords <small>separated by semicolons</small><input id="sg-keywords" value="${v('keywords')}"></label>
       <label>Website<input id="sg-website" type="url" value="${v('website')}" placeholder="https://"></label>
       <label>Google Scholar profile<input id="sg-scholar" type="url" value="${v('scholar')}" placeholder="https://scholar.google.com/citations?user=…"></label>
@@ -1204,6 +1206,8 @@ function suggestion(){
     topics:[...document.querySelectorAll('#sgForm .sgt:not(.sgm) input:checked')].map(i=>i.value),
     methods:[...document.querySelectorAll('#sgForm .sgm input:checked')].map(i=>i.value),
     keywords:g('keywords').split(';').map(s=>s.trim()).filter(Boolean), website:g('website')||null, scholar:g('scholar')||null };
+  const nt = g('newtopics').split(';').map(x=>x.trim()).filter(Boolean); if(nt.length) o.new_topics = nt;
+  const nm = g('newmethods').split(';').map(x=>x.trim()).filter(Boolean); if(nm.length) o.new_methods = nm;
   const of = $('#suggest').dataset.of; if(of) o.correction_of = of;
   const note = g('note'); if(note) o.note = note;
   return o;
