@@ -26105,5 +26105,1048 @@
   "via": "websearch",
   "coauthors": [],
   "check": "Previously at Lund and Boğaziçi; check the current affiliation."
+ },
+ {
+  "name": "Salvador Mascarenhas",
+  "affiliation": "ENS-PSL, Paris",
+  "country": "France",
+  "topics": [
+   "reasoning",
+   "language",
+   "judgment & heuristics"
+  ],
+  "bio": "Salvador Mascarenhas works on reasoning and semantics and illusory inferences at ENS-PSL.",
+  "known_for": "",
+  "website": "https://web-risc.ens.fr/~smascarenhas",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institut Jean Nicod (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "reasoning and semantics",
+   "illusory inferences"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Philippe Schlenker",
+   "Emmanuel Chemla"
+  ]
+ },
+ {
+  "name": "Thérèse Collins",
+  "affiliation": "Université Paris Cité, Paris",
+  "country": "France",
+  "topics": [
+   "perception",
+   "attention",
+   "motor control"
+  ],
+  "bio": "Thérèse Collins works on saccades, visual stability and eye movements at Université Paris Cité.",
+  "known_for": "",
+  "website": "https://sites.google.com/view/collinslab",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "INCC (Université Paris Cité)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "saccades",
+   "visual stability",
+   "eye movements"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Andrea Desantis",
+   "Patrick Cavanagh"
+  ]
+ },
+ {
+  "name": "Sho Tsuji",
+  "affiliation": "LSCP, ENS-PSL, Paris / University of Tokyo",
+  "country": "France",
+  "topics": [
+   "language",
+   "cognitive development"
+  ],
+  "bio": "Sho Tsuji works on infant speech perception and meta-analysis at LSCP.",
+  "known_for": "",
+  "website": "https://lscp.dec.ens.fr/en/member/1423/sho-tsuji",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "LSCP (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "infant speech perception",
+   "meta-analysis"
+  ],
+  "via": "cogmaster",
+  "coauthors": [],
+  "check": "Also affiliated with the University of Tokyo; check which is the main post."
+ },
+ {
+  "name": "Christian Lorenzi",
+  "affiliation": "ENS-PSL, Paris",
+  "country": "France",
+  "topics": [
+   "perception",
+   "language"
+  ],
+  "bio": "Christian Lorenzi works on auditory perception, temporal envelope and hearing loss at ENS-PSL.",
+  "known_for": "",
+  "website": "https://lsp.dec.ens.fr/en/member/646/christian-lorenzi",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "LSP (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "auditory perception",
+   "temporal envelope",
+   "hearing loss"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Yves Boubenec",
+   "Shihab Shamma"
+  ]
+ },
+ {
+  "name": "Maria Giavazzi",
+  "affiliation": "ENS-PSL, Paris",
+  "country": "France",
+  "topics": [
+   "language"
+  ],
+  "bio": "Maria Giavazzi works on phonology and speech production at ENS-PSL.",
+  "known_for": "",
+  "website": "https://sites.google.com/site/mariagiavazzi",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "LSCP (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "phonology",
+   "speech production"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Stefano Palminteri",
+   "Sharon Peperkamp",
+   "Sid Kouider",
+   "Philippe Schlenker"
+  ]
+ },
+ {
+  "name": "Pascal Amsili",
+  "affiliation": "Université Sorbonne Nouvelle, Paris",
+  "country": "France",
+  "topics": [
+   "language",
+   "communication & pragmatics",
+   "AI & LLMs"
+  ],
+  "bio": "Pascal Amsili works on formal semantics, presupposition and computational linguistics at Université Sorbonne Nouvelle.",
+  "known_for": "",
+  "website": "https://lattice.cnrs.fr/en/members/researchers-and-faculty-researchers",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Lattice (CNRS / ENS-PSL / Sorbonne Nouvelle)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "formal semantics",
+   "presupposition",
+   "computational linguistics"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Emmanuel Chemla",
+   "Anne Christophe"
+  ]
+ },
+ {
+  "name": "Sophie Bouton",
+  "affiliation": "Institut de l'Audition, Paris",
+  "country": "France",
+  "topics": [
+   "perception",
+   "language",
+   "neurodevelopmental conditions"
+  ],
+  "bio": "Sophie Bouton works on speech perception, dyslexia and cochlear implants at Institut de l'Audition.",
+  "known_for": "",
+  "website": "https://fondationpourlaudition.org/bouton-sophie-848-en",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institut de l'Audition",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "speech perception",
+   "dyslexia",
+   "cochlear implants"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Denis Buehler",
+  "affiliation": "CNRS, Institut Jean Nicod, Paris",
+  "country": "France",
+  "topics": [
+   "philosophy of mind",
+   "attention"
+  ],
+  "bio": "Denis Buehler works on attention and agency and perception at CNRS.",
+  "known_for": "",
+  "website": "https://sites.google.com/view/denisbuehler",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institut Jean Nicod (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "attention and agency",
+   "perception"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Simona Cocco",
+  "affiliation": "ENS-PSL, Paris",
+  "country": "France",
+  "topics": [
+   "memory",
+   "AI & LLMs"
+  ],
+  "bio": "Simona Cocco works on statistical physics of neural networks and inverse problems at ENS-PSL.",
+  "known_for": "",
+  "website": "https://www.phys.ens.psl.eu/~cocco/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Laboratoire de Physique (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "computational modeling",
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "statistical physics of neural networks",
+   "inverse problems"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Vincent Hakim",
+  "affiliation": "ENS-PSL, Paris",
+  "country": "France",
+  "topics": [
+   "memory",
+   "learning"
+  ],
+  "bio": "Vincent Hakim works on theoretical neuroscience and synaptic plasticity at ENS-PSL.",
+  "known_for": "",
+  "website": "https://www.phys.ens.psl.eu/~hakim/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Laboratoire de Physique (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "theoretical neuroscience",
+   "synaptic plasticity"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Jérôme Dokic",
+  "affiliation": "EHESS, Institut Jean Nicod, Paris",
+  "country": "France",
+  "topics": [
+   "philosophy of mind",
+   "metacognition",
+   "perception"
+  ],
+  "bio": "Jérôme Dokic works on metacognitive feelings, perception and memory at EHESS.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "EHESS / Institut Jean Nicod",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "metacognitive feelings",
+   "perception",
+   "memory"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Carlo Geraci",
+  "affiliation": "CNRS, Institut Jean Nicod, Paris",
+  "country": "France",
+  "topics": [
+   "language"
+  ],
+  "bio": "Carlo Geraci works on sign language linguistics and Italian Sign Language at CNRS.",
+  "known_for": "",
+  "website": "https://sites.google.com/site/carlogeraci76/home-page/curriculum-vitae",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institut Jean Nicod (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "sign language linguistics",
+   "Italian Sign Language"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Jeremy Kuhn",
+  "affiliation": "CNRS, Institut Jean Nicod, Paris",
+  "country": "France",
+  "topics": [
+   "language",
+   "communication & pragmatics"
+  ],
+  "bio": "Jeremy Kuhn works on sign language semantics and iconicity at CNRS.",
+  "known_for": "",
+  "website": "https://institutnicod.ens.psl.eu/membres/membres-statutaires/kuhn-jeremy/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institut Jean Nicod (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "sign language semantics",
+   "iconicity"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Carlo Geraci",
+   "Emmanuel Chemla",
+   "Klaus Zuberbühler"
+  ]
+ },
+ {
+  "name": "Claudia Lunghi",
+  "affiliation": "CNRS, ENS-PSL, Paris",
+  "country": "France",
+  "topics": [
+   "perception",
+   "learning"
+  ],
+  "bio": "Claudia Lunghi works on visual plasticity and binocular rivalry at CNRS.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "LSP (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "visual plasticity",
+   "binocular rivalry"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Olivier Morin",
+  "affiliation": "CNRS, Institut Jean Nicod, Paris",
+  "country": "France",
+  "topics": [
+   "evolution & culture",
+   "communication & pragmatics"
+  ],
+  "bio": "Olivier Morin works on cultural evolution, graphic codes and writing systems at CNRS.",
+  "known_for": "",
+  "website": "https://institutnicod.ens.psl.eu/membres/membres-statutaires/morin-olivier/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institut Jean Nicod (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "cultural evolution",
+   "graphic codes",
+   "writing systems"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Philippe Schlenker",
+  "affiliation": "CNRS, Institut Jean Nicod, Paris / NYU",
+  "country": "France",
+  "topics": [
+   "language",
+   "animal cognition",
+   "communication & pragmatics"
+  ],
+  "bio": "Philippe Schlenker works on formal semantics, sign language and primate linguistics at CNRS.",
+  "known_for": "",
+  "website": "https://sites.google.com/site/philippeschlenkerhome/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institut Jean Nicod (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "formal semantics",
+   "sign language",
+   "primate linguistics"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Emmanuel Chemla",
+   "Klaus Zuberbühler",
+   "Jeremy Kuhn",
+   "Carlo Geraci",
+   "David Poeppel",
+   "Luc H. Arnal"
+  ]
+ },
+ {
+  "name": "Benjamin Spector",
+  "affiliation": "CNRS, Institut Jean Nicod, Paris",
+  "country": "France",
+  "topics": [
+   "language",
+   "communication & pragmatics",
+   "reasoning"
+  ],
+  "bio": "Benjamin Spector works on scalar implicatures and semantics–pragmatics interface at CNRS.",
+  "known_for": "",
+  "website": "https://sites.google.com/site/bspectorpage",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institut Jean Nicod (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "scalar implicatures",
+   "semantics–pragmatics interface"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Emmanuel Chemla"
+  ]
+ },
+ {
+  "name": "Antoni Valero-Cabré",
+  "affiliation": "CNRS, Paris Brain Institute",
+  "country": "France",
+  "topics": [
+   "attention",
+   "consciousness"
+  ],
+  "bio": "Antoni Valero-Cabré works on brain stimulation and attention networks at CNRS.",
+  "known_for": "",
+  "website": "https://sites.google.com/view/frontlab-icm/people/principal-investigators/antoni-valero-cabré",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Paris Brain Institute (ICM)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "brain stimulation",
+   "attention networks"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Louise Kirsch",
+  "affiliation": "Université Paris Cité, Paris",
+  "country": "France",
+  "topics": [
+   "perception",
+   "social cognition",
+   "emotion"
+  ],
+  "bio": "Louise Kirsch works on affective touch, self-touch and interoception at Université Paris Cité.",
+  "known_for": "",
+  "website": "https://cv.archives-ouvertes.fr/louise-kirsch",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Université Paris Cité",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "affective touch",
+   "self-touch",
+   "interoception"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Klara Kovarski",
+  "affiliation": "Sorbonne Université, Paris",
+  "country": "France",
+  "topics": [
+   "neurodevelopmental conditions",
+   "perception",
+   "emotion"
+  ],
+  "bio": "Klara Kovarski works on autism and emotional face processing at Sorbonne Université.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Sorbonne Université",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "autism",
+   "emotional face processing"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Serge Caparos",
+   "Hugo Peyre",
+   "Julie Grèzes"
+  ]
+ },
+ {
+  "name": "Christelle Rochefort",
+  "affiliation": "Sorbonne Université, Paris",
+  "country": "France",
+  "topics": [
+   "memory",
+   "motor control"
+  ],
+  "bio": "Christelle Rochefort works on cerebellum and navigation and spatial memory at Sorbonne Université.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Neuroscience Paris Seine (Sorbonne Université)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "cerebellum and navigation",
+   "spatial memory"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Pascal Ludwig",
+  "affiliation": "Sorbonne Université, Paris",
+  "country": "France",
+  "topics": [
+   "philosophy of mind",
+   "consciousness"
+  ],
+  "bio": "Pascal Ludwig works on philosophy of perception and consciousness at Sorbonne Université.",
+  "known_for": "",
+  "website": null,
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Sorbonne Université",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "philosophy of perception",
+   "consciousness"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Benoît Crabbé",
+  "affiliation": "Université Paris Cité, Paris",
+  "country": "France",
+  "topics": [
+   "language",
+   "AI & LLMs"
+  ],
+  "bio": "Benoît Crabbé works on parsing and language models for linguistics at Université Paris Cité.",
+  "known_for": "",
+  "website": "https://u-paris.fr/linguistique/annuaire/crabbe-benoit/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "LLF (Université Paris Cité)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "parsing",
+   "language models for linguistics"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "François Yvon",
+  "affiliation": "CNRS / Sorbonne Université, Paris",
+  "country": "France",
+  "topics": [
+   "language",
+   "AI & LLMs"
+  ],
+  "bio": "François Yvon works on machine translation and natural language processing at CNRS / Sorbonne Université.",
+  "known_for": "",
+  "website": "https://scai.sorbonne-universite.fr/researchers/yvon-francois",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "ISIR (Sorbonne Université)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "machine translation",
+   "natural language processing"
+  ],
+  "via": "cogmaster",
+  "coauthors": []
+ },
+ {
+  "name": "Christophe Pallier",
+  "affiliation": "INSERM, NeuroSpin, Saclay",
+  "country": "France",
+  "topics": [
+   "language"
+  ],
+  "bio": "Christophe Pallier works on syntax in the brain, bilingualism and fMRI of language at INSERM.",
+  "known_for": "",
+  "website": "https://pallier.org/pages/cv.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "NeuroSpin (CEA / INSERM)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "cognitive neuroscience",
+   "computational modeling"
+  ],
+  "keywords": [
+   "syntax in the brain",
+   "bilingualism",
+   "fMRI of language"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Benoît Crabbé",
+   "Stanislas Dehaene"
+  ]
+ },
+ {
+  "name": "Anne Abeillé",
+  "affiliation": "Université Paris Cité, Paris",
+  "country": "France",
+  "topics": [
+   "language"
+  ],
+  "bio": "Anne Abeillé works on syntax, French grammar and treebanks at Université Paris Cité.",
+  "known_for": "",
+  "website": "https://u-paris.fr/linguistique/annuaire/abeille-anne/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "LLF (Université Paris Cité)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "syntax",
+   "French grammar",
+   "treebanks"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Benoît Crabbé"
+  ]
+ },
+ {
+  "name": "Marie Candito",
+  "affiliation": "Université Paris Cité, Paris",
+  "country": "France",
+  "topics": [
+   "language",
+   "AI & LLMs"
+  ],
+  "bio": "Marie Candito works on parsing, lexical semantics and language models at Université Paris Cité.",
+  "known_for": "",
+  "website": "https://u-paris.fr/linguistique/annuaire/candito-marie/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "LLF (Université Paris Cité)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "parsing",
+   "lexical semantics",
+   "language models"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Pascal Amsili",
+   "Benoît Crabbé"
+  ]
+ },
+ {
+  "name": "Benoît Sagot",
+  "affiliation": "Inria, Paris",
+  "country": "France",
+  "topics": [
+   "language",
+   "AI & LLMs"
+  ],
+  "bio": "Benoît Sagot works on natural language processing, language models and computational lexicons at Inria.",
+  "known_for": "",
+  "website": "https://www.college-de-france.fr/en/person/benoit-sagot",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Inria (ALMAnaCH)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "natural language processing",
+   "language models",
+   "computational lexicons"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Pascal Amsili",
+   "Benoît Crabbé"
+  ]
+ },
+ {
+  "name": "Judit Gervain",
+  "affiliation": "University of Padua / CNRS, Paris",
+  "country": "Italy",
+  "topics": [
+   "language",
+   "cognitive development",
+   "perception"
+  ],
+  "bio": "Judit Gervain works on newborn speech perception, prosody and NIRS at University of Padua / CNRS.",
+  "known_for": "",
+  "website": "https://www.unipd.it/en/erc-gervain-babyrhythm",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Padua",
+  "city": "Padua",
+  "lat": 45.406,
+  "lng": 11.877,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "newborn speech perception",
+   "prosody",
+   "NIRS"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Christian Lorenzi"
+  ],
+  "check": "Also CNRS research director at the INCC (Université Paris Cité)."
+ },
+ {
+  "name": "Alain de Cheveigné",
+  "affiliation": "CNRS, ENS-PSL, Paris",
+  "country": "France",
+  "topics": [
+   "perception"
+  ],
+  "bio": "Alain de Cheveigné works on pitch perception, auditory scene analysis and EEG/MEG methods at CNRS.",
+  "known_for": "",
+  "website": "https://cognition.ens.fr/en/member/626/alain-de-cheveigne",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "LSP (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "computational modeling",
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "pitch perception",
+   "auditory scene analysis",
+   "EEG/MEG methods"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Christian Lorenzi"
+  ]
+ },
+ {
+  "name": "Brent Strickland",
+  "affiliation": "CNRS, Institut Jean Nicod, Paris",
+  "country": "France",
+  "topics": [
+   "perception",
+   "language",
+   "social cognition"
+  ],
+  "bio": "Brent Strickland works on iconicity, event perception and applied cognitive science at CNRS.",
+  "known_for": "",
+  "website": "https://institutnicod.ens.psl.eu/membres/membres-statutaires/strickland-brent/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Institut Jean Nicod (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [],
+  "keywords": [
+   "iconicity",
+   "event perception",
+   "applied cognitive science"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Jeremy Kuhn",
+   "Philippe Schlenker",
+   "Carlo Geraci"
+  ]
+ },
+ {
+  "name": "Isabelle Dautriche",
+  "affiliation": "CNRS, Aix-Marseille Université",
+  "country": "France",
+  "topics": [
+   "language",
+   "cognitive development",
+   "animal cognition"
+  ],
+  "bio": "Isabelle Dautriche works on word learning, language acquisition and baboon cognition at CNRS.",
+  "known_for": "",
+  "website": "https://voynich.univ-amu.fr/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Laboratoire de Psychologie Cognitive (Aix-Marseille)",
+  "city": "Marseille",
+  "lat": 43.296,
+  "lng": 5.37,
+  "methods": [],
+  "keywords": [
+   "word learning",
+   "language acquisition",
+   "baboon cognition"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Philippe Schlenker",
+   "David Poeppel",
+   "Emmanuel Chemla",
+   "Anne Christophe"
+  ]
+ },
+ {
+  "name": "Léo Varnet",
+  "affiliation": "CNRS, ENS-PSL, Paris",
+  "country": "France",
+  "topics": [
+   "perception",
+   "language"
+  ],
+  "bio": "Léo Varnet works on auditory classification images and phoneme perception at CNRS.",
+  "known_for": "",
+  "website": "https://lsp.dec.ens.fr/en/member/1066/leo-varnet",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "LSP (ENS-PSL)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "auditory classification images",
+   "phoneme perception"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Christian Lorenzi",
+   "Maria Giavazzi"
+  ]
+ },
+ {
+  "name": "Anne-Catherine Bachoud-Lévi",
+  "affiliation": "INSERM / Université Paris-Est Créteil / ENS-PSL",
+  "country": "France",
+  "topics": [
+   "language",
+   "neurodevelopmental conditions",
+   "mental health & psychiatry"
+  ],
+  "bio": "Anne-Catherine Bachoud-Lévi works on Huntington's disease and neuropsychology of language at INSERM / Université Paris-Est Créteil / ENS-PSL.",
+  "known_for": "",
+  "website": "https://npi.dec.ens.fr/en/member/612/anne-catherine-bachoud-levi",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Neuropsychologie interventionnelle (ENS-PSL / INSERM)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "Huntington's disease",
+   "neuropsychology of language"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Maria Giavazzi",
+   "Stefano Palminteri",
+   "Sharon Peperkamp",
+   "Philippe Schlenker",
+   "Charlotte Jacquemot"
+  ]
+ },
+ {
+  "name": "Charlotte Jacquemot",
+  "affiliation": "CNRS, ENS-PSL, Paris",
+  "country": "France",
+  "topics": [
+   "language",
+   "memory"
+  ],
+  "bio": "Charlotte Jacquemot works on phonology, aphasia and verbal working memory at CNRS.",
+  "known_for": "",
+  "website": "https://sites.google.com/site/charlottejacquemot",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Neuropsychologie interventionnelle (ENS-PSL / INSERM)",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "phonology",
+   "aphasia",
+   "verbal working memory"
+  ],
+  "via": "cogmaster",
+  "coauthors": [
+   "Maria Giavazzi",
+   "Sid Kouider",
+   "Sharon Peperkamp"
+  ]
  }
 ]
