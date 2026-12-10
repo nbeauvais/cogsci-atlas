@@ -101,12 +101,44 @@ def cell(v):
     return json.dumps(v, ensure_ascii=False).replace('|', '\\|')
 
 
+def proposals(k, known):
+    """Split proposed new topics/approaches into ones that already exist and truly new ones."""
+    lower = {x.lower(): x for x in known}
+    got, new = [], []
+    for x in items(k, None, 5):
+        if x.lower() in lower:
+            got.append(lower[x.lower()])
+        elif x.lower() not in [y.lower() for y in new]:
+            new.append(x)
+    return got, new
+
+
+def absorb(r):
+    """Tag existing matches directly; keep new proposals as keywords so they stay searchable."""
+    before = {k: list(r.get(k) or []) for k in ('topics', 'methods', 'keywords')}
+    for k, xs in (('topics', extra_t), ('methods', extra_m)):
+        r[k] = list(r.get(k) or [])
+        for x in xs:
+            if x not in r[k]:
+                r[k].append(x)
+    r['keywords'] = list(r.get('keywords') or [])
+    for x in new_t + new_m:
+        if x.lower() not in [y.lower() for y in r['keywords']]:
+            r['keywords'].append(x)
+    return [(k, before[k], r[k]) for k in before if r[k] != before[k]]
+
+
 raw = DATA.read_text(encoding='utf-8')
 D = json.loads(raw)
 name = text('name', 120)
 if not name:
     fail('- The suggestion has no name.')
 of = text('correction_of', 120)
+
+extra_t, new_t = proposals('new_topics', TOPICS)
+extra_m, new_m = proposals('new_methods', METHODS)
+if extra_t or extra_m:
+    notes.append('Proposed “new” items that already exist were tagged directly: ' + ', '.join(extra_t + extra_m))
 
 if of:
     hits = [r for r in D if key(r['name']) == key(of)]
@@ -132,6 +164,12 @@ if of:
     if name != of:
         for x in D:  # keep co-author links pointing at the renamed person
             x['coauthors'] = [name if c == of else c for c in x.get('coauthors', [])]
+    for k, a, b in absorb(r):
+        row = next((c for c in changes if c[0] == k), None)
+        if row:
+            changes[changes.index(row)] = (k, row[1], b)
+        else:
+            changes.append((k, a, b))
     if not changes:
         fail('- The correction does not change anything in the current entry.')
     title = f'Correction: {r["name"]}'
@@ -150,6 +188,7 @@ else:
          'lat': lat, 'lng': lng, 'topics': items('topics', TOPICS), 'methods': items('methods', METHODS),
          'keywords': items('keywords'), 'bio': '', 'known_for': '', 'website': url('website'),
          'scholar': url('scholar', True), 'deceased': False, 'source': 'pending', 'via': 'suggestion', 'coauthors': []}
+    absorb(r)
     if not r['topics']:
         notes.append('No topic was chosen: add at least one, otherwise the person only shows up in search.')
     D.append(r)
@@ -169,6 +208,12 @@ DATA.write_text(json.dumps(D, ensure_ascii=False, indent=1) + ('\n' if raw.endsw
     f'and closes the issue.\n\nCloses #{num}\n\n' + detail +
     ('\n### Note from the person who suggested it\n\n> ' + note + '\n' if note else '') +
     ('\n### Needs attention\n\n' + ''.join(f'- {n}\n' for n in notes) if notes else '') +
+    (('\n### Proposed new ' + ('topics' if new_t else '') + (' and ' if new_t and new_m else '') + ('approaches' if new_m else '') + '\n\n' +
+      ''.join(f'- topic: **{x}**\n' for x in new_t) + ''.join(f'- approach: **{x}**\n' for x in new_m) +
+      '\nThey were added to this person’s `keywords` for now, so they are searchable. To make one a real topic, '
+      'add it to one of the fields in the `FAMILIES` list near the top of the script in `index.html` '
+      '(for an approach, to the `METHODS` list), then move it from `keywords` to `topics` (or `methods`) in this entry. '
+      'If you would rather not add it, leave it as a keyword.\n') if new_t or new_m else '') +
     '\n### Check before merging\n\n' + ''.join(f'- [ ] {c}\n' for c in checks) +
     '\nTo fix something, edit `data/researchers.json` on this branch (open the file from the “Files changed” tab), '
     'then merge.\n', encoding='utf-8')
