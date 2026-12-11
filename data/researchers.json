@@ -243,7 +243,17 @@
   "keywords": [],
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Rebecca Saxe": [
+    {
+     "t": "Language processing in the occipital cortex of congenitally blind adults",
+     "v": "PNAS",
+     "y": 2011,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21368161/"
+    }
+   ]
+  }
  },
  {
   "name": "Edward Gibson",
@@ -327,10 +337,31 @@
   "city": "Irvine",
   "lat": 33.684,
   "lng": -117.826,
-  "coauthors": [],
+  "coauthors": [
+   "Daniel L. Schacter",
+   "John T. Wixted"
+  ],
   "institute": "UC Irvine",
   "keywords": [],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Daniel L. Schacter": [
+    {
+     "t": "Memory and law: what can cognitive neuroscience contribute?",
+     "v": "Nat Neurosci",
+     "y": 2013,
+     "u": "https://faculty.sites.uci.edu/eloftus/publications/"
+    }
+   ],
+   "John T. Wixted": [
+    {
+     "t": "Test once, test early…",
+     "v": "Perspect Psychol Sci",
+     "y": 2021,
+     "u": "https://faculty.sites.uci.edu/eloftus/publications/"
+    }
+   ]
+  }
  },
  {
   "name": "Henry L. Roediger III",
@@ -587,10 +618,30 @@
   "city": "Oxford",
   "lat": 51.752,
   "lng": -1.258,
-  "coauthors": [],
+  "coauthors": [
+   "Albert Newen",
+   "Thomas Metzinger"
+  ],
   "institute": "University of Oxford",
   "keywords": [],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Albert Newen": [
+    {
+     "t": "Selfless memories",
+     "v": "Erkenntnis",
+     "u": "https://raphaelmilliere.com/research/"
+    }
+   ],
+   "Thomas Metzinger": [
+    {
+     "t": "Radical disruptions of self-consciousness",
+     "v": "Philos Mind Sci",
+     "y": 2020,
+     "u": "https://raphaelmilliere.com/research/"
+    }
+   ]
+  }
  },
  {
   "name": "Pierre-Yves Oudeyer",
@@ -2430,11 +2481,22 @@
    "Hugo Mercier",
    "Nicolas Baumard",
    "Pascal Boyer",
-   "Nicolas Claidière"
+   "Nicolas Claidière",
+   "Deirdre Wilson"
   ],
   "institute": "Institut Jean Nicod (ENS-PSL)",
   "keywords": [],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Deirdre Wilson": [
+    {
+     "t": "Pragmatics, modularity and mind-reading",
+     "v": "Mind Lang",
+     "y": 2002,
+     "u": "https://philpapers.org/rec/SPEPMA"
+    }
+   ]
+  }
  },
  {
   "name": "Philip Johnson-Laird",
@@ -4037,13 +4099,24 @@
    "Peter Dayan",
    "Rani Moran",
    "Molly J. Crockett",
-   "Stephen M. Fleming"
+   "Stephen M. Fleming",
+   "Chris D. Frith"
   ],
   "institute": "University College London",
   "keywords": [],
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Chris D. Frith": [
+    {
+     "t": "When fear is near: threat imminence elicits prefrontal-periaqueductal gray shifts in humans",
+     "v": "Science",
+     "y": 2007,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17717184/"
+    }
+   ]
+  }
  },
  {
   "name": "Michael J. Frank",
@@ -5651,7 +5724,10 @@
   "source": "verified",
   "lat": 48.857,
   "lng": 2.352,
-  "coauthors": [],
+  "coauthors": [
+   "Alain Destexhe",
+   "Romain Brette"
+  ],
   "institute": "Paris Brain Institute (ICM)",
   "keywords": [
    "social neuroscience",
@@ -5673,7 +5749,25 @@
   ],
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Alain Destexhe": [
+    {
+     "t": "Characterizing synaptic conductance fluctuations in cortical neurons…",
+     "v": "J Neurosci Methods",
+     "y": 2008,
+     "u": "https://sites.google.com/view/sliwa-group/publications"
+    }
+   ],
+   "Romain Brette": [
+    {
+     "t": "Characterizing synaptic conductance fluctuations in cortical neurons…",
+     "v": "J Neurosci Methods",
+     "y": 2008,
+     "u": "https://sites.google.com/view/sliwa-group/publications"
+    }
+   ]
+  }
  },
  {
   "name": "Nikolas Karalis",
@@ -6276,7 +6370,8 @@
   "lng": 2.17,
   "coauthors": [
    "Stanislas Dehaene",
-   "Florent Meyniel"
+   "Florent Meyniel",
+   "Edward Hubbard"
   ],
   "institute": "NeuroSpin (CEA) / Inria",
   "keywords": [
@@ -6296,7 +6391,25 @@
   "methods": [
    "cognitive neuroscience",
    "computational modeling"
-  ]
+  ],
+  "coauthor_papers": {
+   "Stanislas Dehaene": [
+    {
+     "t": "Recruitment of an area involved in eye movements during mental arithmetic",
+     "v": "Science",
+     "y": 2009,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/19423779/"
+    }
+   ],
+   "Edward Hubbard": [
+    {
+     "t": "Recruitment of an area involved in eye movements during mental arithmetic",
+     "v": "Science",
+     "y": 2009,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/19423779/"
+    }
+   ]
+  }
  },
  {
   "name": "Sophie Herbst",
@@ -9205,7 +9318,9 @@
   "source": "verified",
   "lat": 34.069,
   "lng": -118.445,
-  "coauthors": [],
+  "coauthors": [
+   "Giacomo Rizzolatti"
+  ],
   "institute": "USC",
   "keywords": [
    "brain theory",
@@ -9230,7 +9345,17 @@
   "methods": [
    "computational modeling",
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Giacomo Rizzolatti": [
+    {
+     "t": "Premotor cortex activation during observation and naming of familiar tools",
+     "v": "NeuroImage",
+     "y": 1997,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Arbib+MA%5Bau%5D+AND+Rizzolatti+G%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Randall Beer",
@@ -9397,7 +9522,12 @@
   "source": "verified",
   "lat": 51.507,
   "lng": -0.128,
-  "coauthors": [],
+  "coauthors": [
+   "Christopher Summerfield",
+   "Nathaniel Daw",
+   "Raymond J. Dolan",
+   "Chris D. Frith"
+  ],
   "institute": "Google DeepMind",
   "keywords": [
    "AlphaGo",
@@ -9416,7 +9546,41 @@
   ],
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Christopher Summerfield": [
+    {
+     "t": "Neural mechanisms of hierarchical planning in a virtual subway network",
+     "v": "Neuron",
+     "y": 2016,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Hassabis+D%5Bau%5D+AND+Summerfield+C%5Bau%5D"
+    }
+   ],
+   "Nathaniel Daw": [
+    {
+     "t": "Slow escape decisions are swayed by trait anxiety",
+     "v": "Nat Hum Behav",
+     "y": 2019,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31110337/"
+    }
+   ],
+   "Raymond J. Dolan": [
+    {
+     "t": "When fear is near: threat imminence elicits prefrontal-periaqueductal gray shifts in humans",
+     "v": "Science",
+     "y": 2007,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17717184/"
+    }
+   ],
+   "Chris D. Frith": [
+    {
+     "t": "When fear is near: threat imminence elicits prefrontal-periaqueductal gray shifts in humans",
+     "v": "Science",
+     "y": 2007,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17717184/"
+    }
+   ]
+  }
  },
  {
   "name": "Geoffrey Hinton",
@@ -9435,7 +9599,11 @@
   "source": "verified",
   "lat": 43.653,
   "lng": -79.383,
-  "coauthors": [],
+  "coauthors": [
+   "Daniel Kahneman",
+   "Yoshua Bengio",
+   "Yann LeCun"
+  ],
   "institute": "University of Toronto",
   "keywords": [
    "neural networks",
@@ -9455,7 +9623,33 @@
   ],
   "methods": [
    "computational modeling"
-  ]
+  ],
+  "coauthor_papers": {
+   "Daniel Kahneman": [
+    {
+     "t": "Managing extreme AI risks amid rapid progress",
+     "v": "Science",
+     "y": 2024,
+     "u": "https://www.cs.toronto.edu/~hinton/shortcv.pdf"
+    }
+   ],
+   "Yoshua Bengio": [
+    {
+     "t": "Managing extreme AI risks amid rapid progress",
+     "v": "Science",
+     "y": 2024,
+     "u": "https://www.cs.toronto.edu/~hinton/shortcv.pdf"
+    }
+   ],
+   "Yann LeCun": [
+    {
+     "t": "Deep learning",
+     "v": "Nature",
+     "y": 2015,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26017442/"
+    }
+   ]
+  }
  },
  {
   "name": "Douglas Hofstadter",
@@ -9476,7 +9670,9 @@
   "source": "wikipedia",
   "lat": 39.165,
   "lng": -86.526,
-  "coauthors": [],
+  "coauthors": [
+   "Melanie Mitchell"
+  ],
   "institute": "Indiana University",
   "keywords": [
    "analogy-making",
@@ -9495,7 +9691,17 @@
   ],
   "methods": [
    "computational modeling"
-  ]
+  ],
+  "coauthor_papers": {
+   "Melanie Mitchell": [
+    {
+     "t": "The Copycat project: a model of mental fluidity and analogy-making",
+     "v": "Fluid Concepts & Creative Analogies",
+     "y": 1995,
+     "u": "https://melaniemitchell.me/PapersContent/CopycatChapter.html"
+    }
+   ]
+  }
  },
  {
   "name": "Michael I. Jordan",
@@ -9514,7 +9720,9 @@
   "source": "wikipedia",
   "lat": 37.872,
   "lng": -122.273,
-  "coauthors": [],
+  "coauthors": [
+   "Daniel M. Wolpert"
+  ],
   "institute": "UC Berkeley",
   "keywords": [
    "machine learning",
@@ -9538,7 +9746,17 @@
   "methods": [
    "computational modeling",
    "Bayesian models"
-  ]
+  ],
+  "coauthor_papers": {
+   "Daniel M. Wolpert": [
+    {
+     "t": "An internal model for sensorimotor integration",
+     "v": "Science",
+     "y": 1995,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/7569931/"
+    }
+   ]
+  }
  },
  {
   "name": "David Kirsh",
@@ -9896,7 +10114,11 @@
   "source": "verified",
   "lat": 42.28,
   "lng": -83.743,
-  "coauthors": [],
+  "coauthors": [
+   "Felix Warneken",
+   "Henry M. Wellman",
+   "Ellen Markman"
+  ],
   "institute": "University of Michigan",
   "keywords": [
    "psychological essentialism",
@@ -9913,7 +10135,33 @@
     "source": "wikipedia"
    }
   ],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Felix Warneken": [
+    {
+     "t": "What makes Voldemort tick?…",
+     "v": "Cognition",
+     "y": 2023,
+     "u": "https://sites.lsa.umich.edu/gelman-lab/research/publications/"
+    }
+   ],
+   "Henry M. Wellman": [
+    {
+     "t": "What makes Voldemort tick?…",
+     "v": "Cognition",
+     "y": 2023,
+     "u": "https://sites.lsa.umich.edu/gelman-lab/research/publications/"
+    }
+   ],
+   "Ellen Markman": [
+    {
+     "t": "Categories and induction in young children",
+     "v": "Cognition",
+     "y": 1986,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/3791915/"
+    }
+   ]
+  }
  },
  {
   "name": "Raymond W. Gibbs Jr.",
@@ -9963,7 +10211,15 @@
   "source": "verified",
   "lat": 40.349,
   "lng": -74.659,
-  "coauthors": [],
+  "coauthors": [
+   "Jennifer Hu",
+   "Kyle Mahowald",
+   "Kenny Smith",
+   "Thomas L. Griffiths",
+   "Noah D. Goodman",
+   "Michael C. Frank",
+   "Fernanda Ferreira"
+  ],
   "institute": "Princeton University",
   "keywords": [
    "construction grammar",
@@ -9980,7 +10236,65 @@
     "source": "wikipedia"
    }
   ],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Jennifer Hu": [
+    {
+     "t": "A suite of LMs comprehend puzzle statements…",
+     "v": "Open Mind",
+     "y": 2026,
+     "u": "https://adele.scholar.princeton.edu/publications"
+    }
+   ],
+   "Kyle Mahowald": [
+    {
+     "t": "A suite of LMs comprehend puzzle statements…",
+     "v": "Open Mind",
+     "y": 2026,
+     "u": "https://adele.scholar.princeton.edu/publications"
+    }
+   ],
+   "Kenny Smith": [
+    {
+     "t": "From partners to populations…",
+     "v": "Psychological Review",
+     "y": 2023,
+     "u": "https://adele.scholar.princeton.edu/publications"
+    }
+   ],
+   "Thomas L. Griffiths": [
+    {
+     "t": "From partners to populations…",
+     "v": "Psychological Review",
+     "y": 2023,
+     "u": "https://adele.scholar.princeton.edu/publications"
+    }
+   ],
+   "Noah D. Goodman": [
+    {
+     "t": "From partners to populations…",
+     "v": "Psychological Review",
+     "y": 2023,
+     "u": "https://adele.scholar.princeton.edu/publications"
+    }
+   ],
+   "Michael C. Frank": [
+    {
+     "t": "From partners to populations…",
+     "v": "Psychological Review",
+     "y": 2023,
+     "u": "https://adele.scholar.princeton.edu/publications"
+    }
+   ],
+   "Fernanda Ferreira": [
+    {
+     "t": "Good-enough language production",
+     "v": "Trends Cogn Sci",
+     "y": 2022,
+     "u": "https://adele.scholar.princeton.edu/publications"
+    }
+   ]
+  }
  },
  {
   "name": "Louis M. Goldstein",
@@ -10062,7 +10376,9 @@
   "source": "wikipedia",
   "lat": 42.408,
   "lng": -71.119,
-  "coauthors": [],
+  "coauthors": [
+   "Steven Pinker"
+  ],
   "institute": "Tufts University",
   "keywords": [
    "conceptual semantics",
@@ -10079,7 +10395,17 @@
     "source": "wikipedia"
    }
   ],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Steven Pinker": [
+    {
+     "t": "The faculty of language: what's special about it?",
+     "v": "Cognition",
+     "y": 2005,
+     "u": "https://www.ncbi.nlm.nih.gov/pubmed/15694646"
+    }
+   ]
+  }
  },
  {
   "name": "Pauline Jacobson",
@@ -10097,7 +10423,12 @@
   "source": "verified",
   "lat": 41.824,
   "lng": -71.413,
-  "coauthors": [],
+  "coauthors": [
+   "Edward Gibson",
+   "Evelina Fedorenko",
+   "Steven T. Piantadosi",
+   "Kyle Mahowald"
+  ],
   "institute": "Brown University",
   "keywords": [
    "variable-free semantics",
@@ -10108,7 +10439,41 @@
   "via": "wikipedia",
   "wikipedia": "https://en.wikipedia.org/wiki/Pauline_Jacobson",
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Professor of Linguistics.",
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Edward Gibson": [
+    {
+     "t": "A pragmatic account of the complexity of definite antecedent-contained deletion relative clauses",
+     "v": "J Semantics",
+     "y": 2015,
+     "u": "https://vivo.brown.edu/display/pjacobso"
+    }
+   ],
+   "Evelina Fedorenko": [
+    {
+     "t": "A pragmatic account of the complexity of definite antecedent-contained deletion relative clauses",
+     "v": "J Semantics",
+     "y": 2015,
+     "u": "https://vivo.brown.edu/display/pjacobso"
+    }
+   ],
+   "Steven T. Piantadosi": [
+    {
+     "t": "A pragmatic account of the complexity of definite antecedent-contained deletion relative clauses",
+     "v": "J Semantics",
+     "y": 2015,
+     "u": "https://vivo.brown.edu/display/pjacobso"
+    }
+   ],
+   "Kyle Mahowald": [
+    {
+     "t": "A pragmatic account of the complexity of definite antecedent-contained deletion relative clauses",
+     "v": "J Semantics",
+     "y": 2015,
+     "u": "https://vivo.brown.edu/display/pjacobso"
+    }
+   ]
+  }
  },
  {
   "name": "George Lakoff",
@@ -10165,7 +10530,10 @@
   "source": "wikipedia",
   "lat": 39.329,
   "lng": -76.62,
-  "coauthors": [],
+  "coauthors": [
+   "Linda B. Smith",
+   "Ray Jackendoff"
+  ],
   "institute": "Johns Hopkins",
   "keywords": [
    "spatial cognition",
@@ -10176,7 +10544,25 @@
   "via": "wikipedia",
   "wikipedia": "https://en.wikipedia.org/wiki/Barbara_Landau",
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Dick and Lydia Todd Professor of Cognitive Science.",
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Linda B. Smith": [
+    {
+     "t": "The importance of shape in early lexical learning",
+     "v": "Cogn Dev",
+     "y": 1988,
+     "u": "https://pure.johnshopkins.edu/en/publications/the-importance-of-shape-in-early-lexical-learning-5/"
+    }
+   ],
+   "Ray Jackendoff": [
+    {
+     "t": "\"What\" and \"where\" in spatial language and spatial cognition",
+     "v": "Behav Brain Sci",
+     "y": 1993,
+     "u": "https://philpapers.org/rec/LANWAW-4"
+    }
+   ]
+  }
  },
  {
   "name": "Ronald Langacker",
@@ -10535,7 +10921,9 @@
   "source": "wikipedia",
   "lat": 39.952,
   "lng": -75.193,
-  "coauthors": [],
+  "coauthors": [
+   "Noam Chomsky"
+  ],
   "institute": "UPenn",
   "keywords": [
    "language acquisition",
@@ -10548,7 +10936,17 @@
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Professor of Linguistics.",
   "methods": [
    "computational modeling"
-  ]
+  ],
+  "coauthor_papers": {
+   "Noam Chomsky": [
+    {
+     "t": "The growth of language: Universal Grammar, experience, and principles of computation",
+     "v": "Neurosci Biobehav Rev",
+     "y": 2017,
+     "u": "https://experts.arizona.edu/en/publications/the-growth-of-language-universal-grammar-experience-and-principle/"
+    }
+   ]
+  }
  },
  {
   "name": "Larry Abbott",
@@ -10605,7 +11003,9 @@
   "source": "wikipedia",
   "lat": 51.507,
   "lng": -0.128,
-  "coauthors": [],
+  "coauthors": [
+   "Terje Lømo"
+  ],
   "institute": "Francis Crick Institute",
   "keywords": [
    "long-term potentiation",
@@ -10617,7 +11017,17 @@
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Group leader emeritus; adjunct professor.",
   "methods": [
    "neural circuits & recordings"
-  ]
+  ],
+  "coauthor_papers": {
+   "Terje Lømo": [
+    {
+     "t": "Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path",
+     "v": "J Physiol",
+     "y": 1973,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Bliss+TV%5Bau%5D+AND+Lomo+T%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Antonio Damasio",
@@ -10670,7 +11080,9 @@
   "source": "wikipedia",
   "lat": 41.789,
   "lng": -87.6,
-  "coauthors": [],
+  "coauthors": [
+   "Julie Grèzes"
+  ],
   "institute": "University of Chicago",
   "keywords": [
    "empathy",
@@ -10689,7 +11101,17 @@
   ],
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Julie Grèzes": [
+    {
+     "t": "Brain activity during observation of actions: influence of action content and subject's strategy",
+     "v": "Brain",
+     "y": 1997,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Decety+J%5Bau%5D+AND+Grezes+J%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Martha Farah",
@@ -10710,7 +11132,9 @@
   "source": "verified",
   "lat": 39.952,
   "lng": -75.193,
-  "coauthors": [],
+  "coauthors": [
+   "James McClelland"
+  ],
   "institute": "UPenn",
   "keywords": [
    "visual agnosia",
@@ -10723,7 +11147,17 @@
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Walter H. Annenberg Professor of Natural Sciences; Director, Center for Neuroscience & Society.",
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "James McClelland": [
+    {
+     "t": "A computational model of semantic memory impairment: modality specificity and emergent category specificity",
+     "v": "J Exp Psychol Gen",
+     "y": 1991,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Farah+MJ%5Bau%5D+AND+McClelland+JL%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Vittorio Gallese",
@@ -10745,7 +11179,9 @@
   "source": "wikipedia",
   "lat": 44.801,
   "lng": 10.328,
-  "coauthors": [],
+  "coauthors": [
+   "Leonardo Fogassi"
+  ],
   "institute": "University of Parma",
   "keywords": [
    "mirror neurons",
@@ -10758,7 +11194,17 @@
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Professor of Physiology.",
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Leonardo Fogassi": [
+    {
+     "t": "Action recognition in the premotor cortex",
+     "v": "Brain",
+     "y": 1996,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Rizzolatti+G%5Bau%5D+AND+Fogassi+L%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Michael Gazzaniga",
@@ -10777,7 +11223,9 @@
   "source": "wikipedia",
   "lat": 34.414,
   "lng": -119.849,
-  "coauthors": [],
+  "coauthors": [
+   "Joseph E. LeDoux"
+  ],
   "institute": "UC Santa Barbara",
   "keywords": [
    "split-brain",
@@ -10796,7 +11244,17 @@
   ],
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Joseph E. LeDoux": [
+    {
+     "t": "Plasticity in speech organization following commissurotomy",
+     "v": "Brain",
+     "y": 1979,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Gazzaniga+MS%5Bau%5D+AND+LeDoux+JE%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Stephen Grossberg",
@@ -11026,7 +11484,10 @@
   "source": "verified",
   "lat": 42.373,
   "lng": -71.11,
-  "coauthors": [],
+  "coauthors": [
+   "Bradley C. Love",
+   "Nicole C. Rust"
+  ],
   "institute": "MIT",
   "keywords": [
    "prefrontal cortex",
@@ -11046,7 +11507,25 @@
   ],
   "methods": [
    "neural circuits & recordings"
-  ]
+  ],
+  "coauthor_papers": {
+   "Bradley C. Love": [
+    {
+     "t": "Adaptive stretching of representations",
+     "v": "Nature Communications",
+     "y": 2025,
+     "u": "https://ekmillerlab.mit.edu/publications/"
+    }
+   ],
+   "Nicole C. Rust": [
+    {
+     "t": "A call for more clarity around causality in neuroscience",
+     "v": "Trends Neurosci",
+     "y": 2022,
+     "u": "https://ekmillerlab.mit.edu/publications/"
+    }
+   ]
+  }
  },
  {
   "name": "Richard G. Morris",
@@ -11096,7 +11575,9 @@
   "source": "wikipedia",
   "lat": 63.419,
   "lng": 10.402,
-  "coauthors": [],
+  "coauthors": [
+   "May-Britt Moser"
+  ],
   "institute": "NTNU",
   "keywords": [
    "grid cells",
@@ -11110,7 +11591,17 @@
   "methods": [
    "neural circuits & recordings",
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "May-Britt Moser": [
+    {
+     "t": "Object-vector coding in the medial entorhinal cortex",
+     "v": "Nature",
+     "y": 2019,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Moser+EI%5Bau%5D+AND+Moser+MB%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "May-Britt Moser",
@@ -11166,7 +11657,9 @@
   "source": "wikipedia",
   "lat": 32.232,
   "lng": -110.95,
-  "coauthors": [],
+  "coauthors": [
+   "John O'Keefe"
+  ],
   "institute": "University of Arizona",
   "keywords": [
    "hippocampus",
@@ -11179,7 +11672,17 @@
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Regents' Professor Emeritus of Psychology and Cognitive Science.",
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "John O'Keefe": [
+    {
+     "t": "Fornix lesions selectively abolish place learning in the rat",
+     "v": "Exp Neurol",
+     "y": 1975,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Nadel+L%5Bau%5D+AND+O%27Keefe+J%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Charles A. Nelson III",
@@ -11274,7 +11777,10 @@
   "source": "wikipedia",
   "lat": 42.373,
   "lng": -71.11,
-  "coauthors": [],
+  "coauthors": [
+   "Joseph E. LeDoux",
+   "Catherine A. Hartley"
+  ],
   "institute": "Harvard University",
   "keywords": [
    "amygdala",
@@ -11297,7 +11803,25 @@
   ],
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Joseph E. LeDoux": [
+    {
+     "t": "Impaired fear conditioning following unilateral temporal lobectomy in humans",
+     "v": "J Neurosci",
+     "y": 1995,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Phelps+EA%5Bau%5D+AND+LeDoux+JE%5Bau%5D"
+    }
+   ],
+   "Catherine A. Hartley": [
+    {
+     "t": "Brain structure correlates of individual differences in the acquisition and inhibition of conditioned fear",
+     "v": "Cereb Cortex",
+     "y": 2011,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21263037/"
+    }
+   ]
+  }
  },
  {
   "name": "Dale Purves",
@@ -11377,7 +11901,9 @@
   "source": "wikipedia",
   "lat": 32.88,
   "lng": -117.234,
-  "coauthors": [],
+  "coauthors": [
+   "Edward Hubbard"
+  ],
   "institute": "UC San Diego",
   "keywords": [
    "phantom limbs",
@@ -11390,7 +11916,17 @@
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Distinguished Professor of Psychology; Director, Center for Brain and Cognition.",
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Edward Hubbard": [
+    {
+     "t": "Magnetoencephalography reveals early activation of V4 in grapheme-color synesthesia",
+     "v": "NeuroImage",
+     "y": 2010,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/20547226/"
+    }
+   ]
+  }
  },
  {
   "name": "Gina Rippon",
@@ -11442,7 +11978,10 @@
   "source": "wikipedia",
   "lat": 44.801,
   "lng": 10.328,
-  "coauthors": [],
+  "coauthors": [
+   "Leonardo Fogassi",
+   "Vittorio Gallese"
+  ],
   "institute": "University of Parma",
   "keywords": [
    "mirror neurons",
@@ -11455,7 +11994,25 @@
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Professor; former Director of the Department of Neuroscience.",
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Leonardo Fogassi": [
+    {
+     "t": "Action recognition in the premotor cortex",
+     "v": "Brain",
+     "y": 1996,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Rizzolatti+G%5Bau%5D+AND+Fogassi+L%5Bau%5D"
+    }
+   ],
+   "Vittorio Gallese": [
+    {
+     "t": "Action recognition in the premotor cortex",
+     "v": "Brain",
+     "y": 1996,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Rizzolatti+G%5Bau%5D+AND+Gallese+V%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Trevor Robbins",
@@ -11512,7 +12069,10 @@
   "source": "wikipedia",
   "lat": 39.165,
   "lng": -86.526,
-  "coauthors": [],
+  "coauthors": [
+   "Giulio Tononi",
+   "Gustavo Deco"
+  ],
   "institute": "Indiana University",
   "keywords": [
    "connectome",
@@ -11533,7 +12093,25 @@
    "computational modeling",
    "neural circuits & recordings",
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Giulio Tononi": [
+    {
+     "t": "Modeling perceptual grouping and figure-ground segregation by means of active reentrant connections",
+     "v": "PNAS",
+     "y": 1991,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/1986358/"
+    }
+   ],
+   "Gustavo Deco": [
+    {
+     "t": "Key role of coupling, delay, and noise in resting brain fluctuations",
+     "v": "PNAS",
+     "y": 2009,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/19497858/"
+    }
+   ]
+  }
  },
  {
   "name": "Rafael Yuste",
@@ -11840,7 +12418,9 @@
   "source": "wikipedia",
   "lat": 50.867,
   "lng": -0.087,
-  "coauthors": [],
+  "coauthors": [
+   "David Chalmers"
+  ],
   "institute": "University of Sussex",
   "keywords": [
    "extended mind",
@@ -11853,7 +12433,17 @@
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Professor of Cognitive Philosophy.",
   "methods": [
    "computational modeling"
-  ]
+  ],
+  "coauthor_papers": {
+   "David Chalmers": [
+    {
+     "t": "The extended mind",
+     "v": "Analysis",
+     "y": 1998,
+     "u": "https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-8284.00096"
+    }
+   ]
+  }
  },
  {
   "name": "Tim Crane",
@@ -12210,7 +12800,9 @@
   "source": "wikipedia",
   "lat": 40.441,
   "lng": -79.996,
-  "coauthors": [],
+  "coauthors": [
+   "Stephen Stich"
+  ],
   "institute": "University of Pittsburgh",
   "keywords": [
    "concepts",
@@ -12227,7 +12819,17 @@
     "source": "theses.fr"
    }
   ],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Stephen Stich": [
+    {
+     "t": "Semantics, cross-cultural style",
+     "v": "Cognition",
+     "y": 2004,
+     "u": "https://philpapers.org/rec/MACSCS"
+    }
+   ]
+  }
  },
  {
   "name": "Fiona Macpherson",
@@ -12379,7 +12981,9 @@
   "source": "wikipedia",
   "lat": 38.94,
   "lng": -92.328,
-  "coauthors": [],
+  "coauthors": [
+   "Carl F. Craver"
+  ],
   "institute": "University of Missouri",
   "keywords": [
    "physical computation",
@@ -12393,7 +12997,17 @@
   "methods": [
    "computational modeling",
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Carl F. Craver": [
+    {
+     "t": "Integrating psychology and neuroscience: functional analyses as mechanism sketches",
+     "v": "Synthese",
+     "y": 2011,
+     "u": "https://link.springer.com/article/10.1007/s11229-011-9898-4"
+    }
+   ]
+  }
  },
  {
   "name": "Jesse Prinz",
@@ -12968,7 +13582,17 @@
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Professor of Psychology.",
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Graham J. Hitch": [
+    {
+     "t": "Are there multiple ways to direct attention in working memory?",
+     "v": "Ann N Y Acad Sci",
+     "y": 2018,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29635690/"
+    }
+   ]
+  }
  },
  {
   "name": "Simon Baron-Cohen",
@@ -12989,7 +13613,10 @@
   "source": "wikipedia",
   "lat": 52.205,
   "lng": 0.119,
-  "coauthors": [],
+  "coauthors": [
+   "Alan M. Leslie",
+   "Uta Frith"
+  ],
   "institute": "University of Cambridge",
   "keywords": [
    "autism",
@@ -13006,7 +13633,25 @@
     "source": "wikipedia"
    }
   ],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Alan M. Leslie": [
+    {
+     "t": "Does the autistic child have a \"theory of mind\"?",
+     "v": "Cognition",
+     "y": 1985,
+     "u": "https://philpapers.org/rec/BARDTA"
+    }
+   ],
+   "Uta Frith": [
+    {
+     "t": "Does the autistic child have a \"theory of mind\"?",
+     "v": "Cognition",
+     "y": 1985,
+     "u": "https://philpapers.org/rec/BARDTA"
+    }
+   ]
+  }
  },
  {
   "name": "Lawrence W. Barsalou",
@@ -13396,7 +14041,9 @@
   "source": "verified",
   "lat": 51.507,
   "lng": -0.128,
-  "coauthors": [],
+  "coauthors": [
+   "Uta Frith"
+  ],
   "institute": "King's College London",
   "keywords": [
    "autism",
@@ -13415,7 +14062,17 @@
   ],
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Uta Frith": [
+    {
+     "t": "Defining key concepts for mental state attribution",
+     "v": "Commun Psychol",
+     "y": 2024,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39242813/"
+    }
+   ]
+  }
  },
  {
   "name": "Keith Holyoak",
@@ -13477,7 +14134,10 @@
   "source": "wikipedia",
   "lat": 40.5,
   "lng": -74.447,
-  "coauthors": [],
+  "coauthors": [
+   "Uta Frith",
+   "Rochel Gelman"
+  ],
   "institute": "Rutgers University",
   "keywords": [
    "theory of mind",
@@ -13495,7 +14155,25 @@
     "source": "wikipedia"
    }
   ],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Uta Frith": [
+    {
+     "t": "Does the autistic child have a \"theory of mind\"?",
+     "v": "Cognition",
+     "y": 1985,
+     "u": "https://philpapers.org/rec/BARDTA"
+    }
+   ],
+   "Rochel Gelman": [
+    {
+     "t": "The generative basis of natural number concepts",
+     "v": "Trends Cogn Sci",
+     "y": 2008,
+     "u": "https://philpapers.org/rec/LESTGB-2"
+    }
+   ]
+  }
  },
  {
   "name": "Andrew Meltzoff",
@@ -13586,7 +14264,9 @@
   "source": "verified",
   "lat": 35.084,
   "lng": -106.62,
-  "coauthors": [],
+  "coauthors": [
+   "Peter M. Todd"
+  ],
   "institute": "University of New Mexico",
   "keywords": [
    "sexual selection",
@@ -13603,7 +14283,17 @@
     "source": "wikipedia"
    }
   ],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Peter M. Todd": [
+    {
+     "t": "The evolutionary psychology of extraterrestrial intelligence…",
+     "v": "Biology Theory",
+     "y": 2017,
+     "u": "https://www.primalpoly.com/all-publications-by-topic"
+    }
+   ]
+  }
  },
  {
   "name": "Ken Nakayama",
@@ -13659,7 +14349,9 @@
   "source": "wikipedia",
   "lat": 44.052,
   "lng": -123.087,
-  "coauthors": [],
+  "coauthors": [
+   "Marcus Raichle"
+  ],
   "institute": "University of Oregon",
   "keywords": [
    "attentional networks",
@@ -13672,7 +14364,17 @@
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Professor Emeritus of Psychology.",
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Marcus Raichle": [
+    {
+     "t": "Positron emission tomographic studies of the cortical anatomy of single-word processing",
+     "v": "Nature",
+     "y": 1988,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Posner+MI%5Bau%5D+AND+Raichle+ME%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Frank Ritter",
@@ -14045,7 +14747,10 @@
   "source": "wikipedia",
   "lat": 48.857,
   "lng": 2.352,
-  "coauthors": [],
+  "coauthors": [
+   "Joseph Henrich",
+   "Douglas Medin"
+  ],
   "institute": "CNRS",
   "keywords": [
    "cognitive science of religion",
@@ -14062,7 +14767,25 @@
     "source": "wikipedia"
    }
   ],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Joseph Henrich": [
+    {
+     "t": "The evolution of religion: how cognitive by-products, adaptive learning heuristics, ritual displays, and group competition generate deep commitments to prosocial religions",
+     "v": "Biol Theory",
+     "y": 2010,
+     "u": "https://henrich.fas.harvard.edu/publications/evolution-religion-how-cognitive-products-adaptive-learning-heuristics-ritual"
+    }
+   ],
+   "Douglas Medin": [
+    {
+     "t": "The native mind: biological categorization and reasoning in development and across cultures",
+     "v": "Psychol Rev",
+     "y": 2004,
+     "u": "https://philpapers.org/rec/MEDTNM"
+    }
+   ]
+  }
  },
  {
   "name": "Justin L. Barrett",
@@ -14287,7 +15010,11 @@
   "source": "wikipedia",
   "lat": 35.994,
   "lng": -78.899,
-  "coauthors": [],
+  "coauthors": [
+   "Richard Wrangham",
+   "Michael Tomasello",
+   "Josep Call"
+  ],
   "institute": "Duke",
   "keywords": [
    "comparative cognition",
@@ -14304,7 +15031,33 @@
     "source": "wikipedia"
    }
   ],
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Richard Wrangham": [
+    {
+     "t": "The self-domestication hypothesis: evolution of bonobo psychology is due to selection against aggression",
+     "v": "Anim Behav",
+     "y": 2012,
+     "u": "https://scholars.duke.edu/display/pub775698"
+    }
+   ],
+   "Michael Tomasello": [
+    {
+     "t": "Chimpanzees know what conspecifics do and do not see",
+     "v": "Anim Behav",
+     "y": 2000,
+     "u": "https://research-portal.st-andrews.ac.uk/en/publications/chimpanzees-know-what-conspecifics-do-and-do-not-see/"
+    }
+   ],
+   "Josep Call": [
+    {
+     "t": "Chimpanzees know what conspecifics do and do not see",
+     "v": "Anim Behav",
+     "y": 2000,
+     "u": "https://research-portal.st-andrews.ac.uk/en/publications/chimpanzees-know-what-conspecifics-do-and-do-not-see/"
+    }
+   ]
+  }
  },
  {
   "name": "Ludwig Huber",
@@ -14363,7 +15116,9 @@
   "source": "wikipedia",
   "lat": 32.88,
   "lng": -117.234,
-  "coauthors": [],
+  "coauthors": [
+   "David Kirsh"
+  ],
   "institute": "UC San Diego",
   "keywords": [
    "distributed cognition",
@@ -14374,7 +15129,17 @@
   "via": "wikipedia",
   "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hutchins",
   "check": "From Wikipedia's list of cognitive scientists. Position per Wikipedia: Professor Emeritus of Cognitive Science.",
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "David Kirsh": [
+    {
+     "t": "Distributed cognition: toward a new foundation for human-computer interaction research",
+     "v": "ACM TOCHI",
+     "y": 2000,
+     "u": "https://dl.acm.org/doi/10.1145/353485.353487"
+    }
+   ]
+  }
  },
  {
   "name": "Jean Lave",
@@ -14840,7 +15605,9 @@
   "source": "pending",
   "lat": 39.329,
   "lng": -76.62,
-  "coauthors": [],
+  "coauthors": [
+   "Géraldine Legendre"
+  ],
   "institute": "Johns Hopkins University",
   "keywords": [
    "Optimality Theory",
@@ -14853,7 +15620,17 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Paul_Smolensky",
   "methods": [
    "computational modeling"
-  ]
+  ],
+  "coauthor_papers": {
+   "Géraldine Legendre": [
+    {
+     "t": "Harmonic Grammar: a formal multi-level connectionist theory of linguistic well-formedness",
+     "v": "CogSci Proc",
+     "y": 1990,
+     "u": "https://escholarship.org/uc/item/86r2f4fc"
+    }
+   ]
+  }
  },
  {
   "name": "Judea Pearl",
@@ -15123,7 +15900,10 @@
   "source": "pending",
   "lat": 38.627,
   "lng": -90.199,
-  "coauthors": [],
+  "coauthors": [
+   "Michael Posner",
+   "Marcus Raichle"
+  ],
   "institute": "Washington University in St. Louis",
   "keywords": [
    "functional brain networks",
@@ -15135,7 +15915,25 @@
   "check": "Added via Prize list (Rumelhart, Jean Nicod, Grawemeyer or APS William James). Position: Professor Emeritus of Neurology.",
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Michael Posner": [
+    {
+     "t": "Positron emission tomographic studies of the cortical anatomy of single-word processing",
+     "v": "Nature",
+     "y": 1988,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Petersen+SE%5Bau%5D+AND+Posner+MI%5Bau%5D"
+    }
+   ],
+   "Marcus Raichle": [
+    {
+     "t": "Positron emission tomographic studies of the cortical anatomy of single-word processing",
+     "v": "Nature",
+     "y": 1988,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Posner+MI%5Bau%5D+AND+Raichle+ME%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "James L. McGaugh",
@@ -15931,7 +16729,14 @@
   "coauthors": [
    "Megan A. K. Peters",
    "Liad Mudrik",
-   "Chris D. Frith"
+   "Chris D. Frith",
+   "Tim Bayne",
+   "Yoshua Bengio",
+   "David Chalmers",
+   "Stephen M. Fleming",
+   "Colin Klein",
+   "Matthias Michel",
+   "Rufin VanRullen"
   ],
   "institute": "Eleos AI Research",
   "keywords": [
@@ -15941,7 +16746,73 @@
    "sentience"
   ],
   "check": "Added via ResearchGate co-author of Megan A. K. Peters, Liad Mudrik, Chris D. Frith. Position: Executive Director.",
-  "methods": []
+  "methods": [],
+  "coauthor_papers": {
+   "Tim Bayne": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Yoshua Bengio": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "David Chalmers": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Stephen M. Fleming": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Colin Klein": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Matthias Michel": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Liad Mudrik": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Rufin VanRullen": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ]
+  }
  },
  {
   "name": "Shimon Ullman",
@@ -16302,7 +17173,9 @@
   "source": "pending",
   "lat": 42.28,
   "lng": -83.743,
-  "coauthors": [],
+  "coauthors": [
+   "Terry E. Robinson"
+  ],
   "institute": "University of Michigan",
   "keywords": [
    "reward",
@@ -16315,7 +17188,17 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Kent_Berridge",
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Terry E. Robinson": [
+    {
+     "t": "Taste reactivity analysis of 6-hydroxydopamine-induced aphagia",
+     "v": "Behav Neurosci",
+     "y": 1989,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Berridge+KC%5Bau%5D+AND+Robinson+TE%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Robert Plomin",
@@ -16426,7 +17309,9 @@
   "source": "pending",
   "lat": 47.606,
   "lng": -122.332,
-  "coauthors": [],
+  "coauthors": [
+   "Andrew Meltzoff"
+  ],
   "institute": "University of Washington",
   "keywords": [
    "infant speech perception",
@@ -16438,7 +17323,17 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Patricia_K._Kuhl",
   "methods": [
    "cognitive neuroscience"
-  ]
+  ],
+  "coauthor_papers": {
+   "Andrew Meltzoff": [
+    {
+     "t": "Infants' brain responses to social interaction predict future language growth",
+     "v": "Curr Biol",
+     "y": 2024,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38593800/"
+    }
+   ]
+  }
  },
  {
   "name": "Anthony G. Greenwald",
@@ -17319,7 +18214,12 @@
   "source": "pending",
   "lat": 34.138,
   "lng": -118.125,
-  "coauthors": [],
+  "coauthors": [
+   "Raymond J. Dolan",
+   "Demis Hassabis",
+   "Chris D. Frith",
+   "Nathaniel Daw"
+  ],
   "institute": "Caltech",
   "keywords": [
    "fear",
@@ -17328,7 +18228,41 @@
    "affective neuroscience",
    "fMRI"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Demis Hassabis": [
+    {
+     "t": "Slow escape decisions are swayed by trait anxiety",
+     "v": "Nat Hum Behav",
+     "y": 2019,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31110337/"
+    }
+   ],
+   "Nathaniel Daw": [
+    {
+     "t": "Slow escape decisions are swayed by trait anxiety",
+     "v": "Nat Hum Behav",
+     "y": 2019,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31110337/"
+    }
+   ],
+   "Raymond J. Dolan": [
+    {
+     "t": "When fear is near: threat imminence elicits prefrontal-periaqueductal gray shifts in humans",
+     "v": "Science",
+     "y": 2007,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17717184/"
+    }
+   ],
+   "Chris D. Frith": [
+    {
+     "t": "When fear is near: threat imminence elicits prefrontal-periaqueductal gray shifts in humans",
+     "v": "Science",
+     "y": 2007,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17717184/"
+    }
+   ]
+  }
  },
  {
   "name": "Anthony Chemero",
@@ -17600,7 +18534,9 @@
   "source": "pending",
   "lat": 40.713,
   "lng": -74.006,
-  "coauthors": [],
+  "coauthors": [
+   "Nicolas Porot"
+  ],
   "institute": "CUNY",
   "keywords": [
    "belief",
@@ -17609,7 +18545,17 @@
    "implicit bias",
    "rationalization"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Nicolas Porot": [
+    {
+     "t": "The best game in town: the reemergence of the language-of-thought hypothesis across the cognitive sciences",
+     "v": "Behav Brain Sci",
+     "y": 2023,
+     "u": "https://philpapers.org/rec/QUITBG"
+    }
+   ]
+  }
  },
  {
   "name": "Cristina Ballarini",
@@ -17843,7 +18789,11 @@
   "source": "pending",
   "lat": 51.507,
   "lng": -0.128,
-  "coauthors": [],
+  "coauthors": [
+   "Demis Hassabis",
+   "Christopher Summerfield",
+   "Antoine Coutrot"
+  ],
   "institute": "UCL",
   "keywords": [
    "spatial navigation",
@@ -17852,7 +18802,33 @@
    "virtual reality",
    "citizen science"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Demis Hassabis": [
+    {
+     "t": "Neural mechanisms of hierarchical planning in a virtual subway network",
+     "v": "Neuron",
+     "y": 2016,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Hassabis+D%5Bau%5D+AND+Summerfield+C%5Bau%5D"
+    }
+   ],
+   "Christopher Summerfield": [
+    {
+     "t": "Neural mechanisms of hierarchical planning in a virtual subway network",
+     "v": "Neuron",
+     "y": 2016,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Hassabis+D%5Bau%5D+AND+Summerfield+C%5Bau%5D"
+    }
+   ],
+   "Antoine Coutrot": [
+    {
+     "t": "Global determinants of navigation ability",
+     "v": "Curr Biol",
+     "y": 2018,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30100340/"
+    }
+   ]
+  }
  },
  {
   "name": "Valeria Giardino",
@@ -18059,7 +19035,9 @@
   "source": "pending",
   "lat": 34.069,
   "lng": -118.445,
-  "coauthors": [],
+  "coauthors": [
+   "Riccardo Fusaroli"
+  ],
   "institute": "UCLA",
   "keywords": [
    "complex dynamical systems",
@@ -18067,7 +19045,17 @@
    "alignment in dialogue",
    "language evolution"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Riccardo Fusaroli": [
+    {
+     "t": "The self-organization of human interaction",
+     "v": "Psychol Learn Motiv",
+     "y": 2013,
+     "u": "https://philpapers.org/rec/DALTSO-5"
+    }
+   ]
+  }
  },
  {
   "name": "Ryan M. Nefdt",
@@ -18120,7 +19108,10 @@
   "source": "verified",
   "lat": 37.427,
   "lng": -122.17,
-  "coauthors": [],
+  "coauthors": [
+   "Noah D. Goodman",
+   "Kyle Mahowald"
+  ],
   "institute": "Stanford University",
   "keywords": [
    "semantics",
@@ -18130,7 +19121,25 @@
    "interpretability"
   ],
   "via": "oecs",
-  "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Potts"
+  "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Potts",
+  "coauthor_papers": {
+   "Noah D. Goodman": [
+    {
+     "t": "Bayesian scaling laws…",
+     "v": "CoLM",
+     "y": 2025,
+     "u": "https://web.stanford.edu/~cgpotts/papers.html"
+    }
+   ],
+   "Kyle Mahowald": [
+    {
+     "t": "Causal interventions reveal shared structure…",
+     "v": "EMNLP",
+     "y": 2025,
+     "u": "https://web.stanford.edu/~cgpotts/papers.html"
+    }
+   ]
+  }
  },
  {
   "name": "Christopher Mole",
@@ -18340,7 +19349,17 @@
   "source": "verified",
   "lat": 51.752,
   "lng": -1.258,
-  "coauthors": [],
+  "coauthors": [
+   "Robert Long",
+   "Tim Bayne",
+   "Yoshua Bengio",
+   "David Chalmers",
+   "Stephen M. Fleming",
+   "Colin Klein",
+   "Matthias Michel",
+   "Liad Mudrik",
+   "Rufin VanRullen"
+  ],
   "institute": "Eleos AI",
   "keywords": [
    "AI consciousness",
@@ -18348,7 +19367,81 @@
    "AI welfare",
    "machine sentience"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Robert Long": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Tim Bayne": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Yoshua Bengio": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "David Chalmers": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Stephen M. Fleming": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Colin Klein": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Matthias Michel": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Liad Mudrik": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Rufin VanRullen": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ]
+  }
  },
  {
   "name": "Kobin H. Kendrick",
@@ -18369,7 +19462,10 @@
   "source": "pending",
   "lat": 53.946,
   "lng": -1.052,
-  "coauthors": [],
+  "coauthors": [
+   "Judith Holler",
+   "Stephen C. Levinson"
+  ],
   "institute": "University of York",
   "keywords": [
    "conversation analysis",
@@ -18378,7 +19474,25 @@
    "multimodal interaction",
    "recruitment"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Judith Holler": [
+    {
+     "t": "Editorial: Turn-taking in human communicative interaction",
+     "v": "Front Psychol",
+     "y": 2015,
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4685262/"
+    }
+   ],
+   "Stephen C. Levinson": [
+    {
+     "t": "Editorial: Turn-taking in human communicative interaction",
+     "v": "Front Psychol",
+     "y": 2015,
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4685262/"
+    }
+   ]
+  }
  },
  {
   "name": "Judith Holler",
@@ -18401,7 +19515,9 @@
   "source": "pending",
   "lat": 51.823,
   "lng": 5.868,
-  "coauthors": [],
+  "coauthors": [
+   "Stephen C. Levinson"
+  ],
   "institute": "Radboud University / MPI Psycholinguistics",
   "keywords": [
    "gesture",
@@ -18409,7 +19525,17 @@
    "conversation",
    "face-to-face interaction"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Stephen C. Levinson": [
+    {
+     "t": "Eye blinks are perceived as communicative signals in human face-to-face interaction",
+     "v": "PLoS One",
+     "y": 2018,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30540819/"
+    }
+   ]
+  }
  },
  {
   "name": "Sarah Mathew",
@@ -18463,7 +19589,9 @@
   "source": "pending",
   "lat": 35.994,
   "lng": -78.899,
-  "coauthors": [],
+  "coauthors": [
+   "Daniel L. Schacter"
+  ],
   "institute": "Duke University",
   "keywords": [
    "counterfactual thinking",
@@ -18471,7 +19599,17 @@
    "imagination",
    "attention"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Daniel L. Schacter": [
+    {
+     "t": "Neural activity associated with self, other, and object-based counterfactual thinking",
+     "v": "NeuroImage",
+     "y": 2015,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/25579447/"
+    }
+   ]
+  }
  },
  {
   "name": "Mathias Benedek",
@@ -18488,13 +19626,15 @@
   ],
   "bio": "Mathias Benedek is Associate Professor for Creativity and Innovation at the University of Graz, where he leads the Creative Cognition Lab studying the cognitive and neural basis of creativity.",
   "known_for": "",
-  "website": "https://sites.google.com/view/mathias-benedek",
+  "website": null,
   "scholar": null,
   "deceased": false,
   "source": "pending",
   "lat": 47.078,
   "lng": 15.45,
-  "coauthors": [],
+  "coauthors": [
+   "Yoed N. Kenett"
+  ],
   "institute": "University of Graz",
   "keywords": [
    "creative cognition",
@@ -18503,7 +19643,17 @@
    "EEG",
    "fMRI"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Yoed N. Kenett": [
+    {
+     "t": "Dynamic switching between brain networks predicts creative ability",
+     "v": "Communications Biology",
+     "y": 2025,
+     "u": "https://beatylab.la.psu.edu/publications/"
+    }
+   ]
+  }
  },
  {
   "name": "Alex Mesoudi",
@@ -18554,7 +19704,10 @@
   "source": "pending",
   "lat": 38.545,
   "lng": -121.741,
-  "coauthors": [],
+  "coauthors": [
+   "Alberto Acerbi",
+   "Christine Caldwell"
+  ],
   "institute": "UC Davis",
   "keywords": [
    "cultural universals",
@@ -18564,7 +19717,25 @@
    "Mentawai"
   ],
   "via": "oecs",
-  "wikipedia": "https://en.wikipedia.org/wiki/Manvir_Singh_(anthropologist)"
+  "wikipedia": "https://en.wikipedia.org/wiki/Manvir_Singh_(anthropologist)",
+  "coauthor_papers": {
+   "Alberto Acerbi": [
+    {
+     "t": "Beyond social learning",
+     "v": "Phil Trans R Soc B",
+     "y": 2021,
+     "u": "https://maximederex.github.io/publications/"
+    }
+   ],
+   "Christine Caldwell": [
+    {
+     "t": "Beyond social learning",
+     "v": "Phil Trans R Soc B",
+     "y": 2021,
+     "u": "https://maximederex.github.io/publications/"
+    }
+   ]
+  }
  },
  {
   "name": "Maxime Derex",
@@ -18585,7 +19756,15 @@
   "source": "verified",
   "lat": 43.604,
   "lng": 1.444,
-  "coauthors": [],
+  "coauthors": [
+   "Jean-François Bonnefon",
+   "Alex Mesoudi",
+   "Joseph Henrich",
+   "Gary Lupyan",
+   "Manvir Singh",
+   "Alberto Acerbi",
+   "Christine Caldwell"
+  ],
   "institute": "CNRS / IAST",
   "keywords": [
    "cumulative culture",
@@ -18593,7 +19772,71 @@
    "collective intelligence",
    "technological complexity"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Jean-François Bonnefon": [
+    {
+     "t": "Machine culture",
+     "v": "Nat Hum Behav",
+     "y": 2023,
+     "u": "https://maximederex.github.io/publications/"
+    }
+   ],
+   "Alex Mesoudi": [
+    {
+     "t": "Cumulative cultural evolution within evolving population structures",
+     "v": "Trends Cogn Sci",
+     "y": 2020,
+     "u": "https://maximederex.github.io/publications/"
+    }
+   ],
+   "Joseph Henrich": [
+    {
+     "t": "Understanding cumulative cultural evolution",
+     "v": "PNAS",
+     "y": 2016,
+     "u": "https://maximederex.github.io/publications/"
+    }
+   ],
+   "Gary Lupyan": [
+    {
+     "t": "Trade-offs, control conditions, and alternative causal interpretations in cultural evolution",
+     "v": "PNAS",
+     "y": 2024,
+     "u": "https://maximederex.github.io/publications/"
+    }
+   ],
+   "Manvir Singh": [
+    {
+     "t": "Do institutions evolve like languages?",
+     "v": "Curr Opin Psychol",
+     "y": 2024,
+     "u": "https://maximederex.github.io/publications/"
+    },
+    {
+     "t": "Beyond social learning",
+     "v": "Phil Trans R Soc B",
+     "y": 2021,
+     "u": "https://maximederex.github.io/publications/"
+    }
+   ],
+   "Alberto Acerbi": [
+    {
+     "t": "Beyond social learning",
+     "v": "Phil Trans R Soc B",
+     "y": 2021,
+     "u": "https://maximederex.github.io/publications/"
+    }
+   ],
+   "Christine Caldwell": [
+    {
+     "t": "Beyond social learning",
+     "v": "Phil Trans R Soc B",
+     "y": 2021,
+     "u": "https://maximederex.github.io/publications/"
+    }
+   ]
+  }
  },
  {
   "name": "Ema Sullivan-Bissett",
@@ -18673,7 +19916,9 @@
   "source": "verified",
   "lat": 55.944,
   "lng": -3.188,
-  "coauthors": [],
+  "coauthors": [
+   "Rebecca Saxe"
+  ],
   "institute": "University of Edinburgh",
   "keywords": [
    "theory of mind",
@@ -18681,7 +19926,17 @@
    "brain development",
    "developmental cognitive neuroscience"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Rebecca Saxe": [
+    {
+     "t": "Development of the social brain from age three to twelve years",
+     "v": "Nat Commun",
+     "y": 2018,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29531321/"
+    }
+   ]
+  }
  },
  {
   "name": "Chloë Ruth Marshall",
@@ -18735,7 +19990,9 @@
   "source": "verified",
   "lat": 41.387,
   "lng": 2.17,
-  "coauthors": [],
+  "coauthors": [
+   "Charles Kemp"
+  ],
   "institute": "Universitat Pompeu Fabra / ICREA",
   "keywords": [
    "distributional semantics",
@@ -18744,7 +20001,17 @@
    "lexical semantics",
    "language models"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Charles Kemp": [
+    {
+     "t": "Quantifying informativeness of names in visual space",
+     "v": "CogSci",
+     "y": 2023,
+     "u": "https://gboleda.github.io/pubs"
+    }
+   ]
+  }
  },
  {
   "name": "Ian Krajbich",
@@ -18925,7 +20192,10 @@
   "source": "verified",
   "lat": 38.627,
   "lng": -90.199,
-  "coauthors": [],
+  "coauthors": [
+   "Samuel J. Gershman",
+   "Thomas L. Griffiths"
+  ],
   "institute": "Washington University in St. Louis",
   "keywords": [
    "event cognition",
@@ -18933,7 +20203,25 @@
    "film perception",
    "aging"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Samuel J. Gershman": [
+    {
+     "t": "Modeling human activity comprehension at human scale",
+     "v": "PNAS Nexus",
+     "y": 2024,
+     "u": "https://dcl.wustl.edu/publications-stimuli-data/"
+    }
+   ],
+   "Thomas L. Griffiths": [
+    {
+     "t": "Reconciling shared versus context-specific information…",
+     "v": "Scientific Reports",
+     "y": 2024,
+     "u": "https://dcl.wustl.edu/publications-stimuli-data/"
+    }
+   ]
+  }
  },
  {
   "name": "Eva Jablonka",
@@ -19016,7 +20304,9 @@
   "source": "verified",
   "lat": 53.946,
   "lng": -1.052,
-  "coauthors": [],
+  "coauthors": [
+   "Cade McCall"
+  ],
   "institute": "University of York",
   "keywords": [
    "face recognition",
@@ -19025,7 +20315,17 @@
    "forensic identification"
   ],
   "via": "oecs",
-  "wikipedia": "https://en.wikipedia.org/wiki/Michael_Burton_(psychologist)"
+  "wikipedia": "https://en.wikipedia.org/wiki/Michael_Burton_(psychologist)",
+  "coauthor_papers": {
+   "Cade McCall": [
+    {
+     "t": "First impressions from faces in dynamic approach–avoidance contexts",
+     "v": "JEP: Human Perception and Performance",
+     "y": 2024,
+     "u": "https://www.york.ac.uk/psychology/people/academicstaff/mikeburton/"
+    }
+   ]
+  }
  },
  {
   "name": "Christine Tappolet",
@@ -19174,7 +20474,9 @@
   "source": "verified",
   "lat": 42.373,
   "lng": -71.11,
-  "coauthors": [],
+  "coauthors": [
+   "Jun-Yan Zhu"
+  ],
   "institute": "MIT",
   "keywords": [
    "computer vision",
@@ -19182,7 +20484,17 @@
    "representation learning",
    "self-supervised learning"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Jun-Yan Zhu": [
+    {
+     "t": "Image-to-image translation with conditional adversarial networks",
+     "v": "CVPR",
+     "y": 2017,
+     "u": "https://openaccess.thecvf.com/content_cvpr_2017/html/Isola_Image-To-Image_Translation_With_CVPR_2017_paper.html"
+    }
+   ]
+  }
  },
  {
   "name": "Moira R. Dillon",
@@ -19204,7 +20516,9 @@
   "source": "pending",
   "lat": 40.713,
   "lng": -74.006,
-  "coauthors": [],
+  "coauthors": [
+   "Elizabeth Spelke"
+  ],
   "institute": "New York University",
   "keywords": [
    "geometry",
@@ -19213,7 +20527,17 @@
    "navigation",
    "commonsense psychology"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Elizabeth Spelke": [
+    {
+     "t": "Core geometry in perspective",
+     "v": "Dev Sci",
+     "y": 2015,
+     "u": "https://onlinelibrary.wiley.com/doi/10.1111/desc.12266"
+    }
+   ]
+  }
  },
  {
   "name": "Mary A. Peterson",
@@ -19547,7 +20871,17 @@
   "source": "verified",
   "lat": -37.798,
   "lng": 144.961,
-  "coauthors": [],
+  "coauthors": [
+   "Ullrich K. H. Ecker",
+   "Charles Kemp",
+   "Joshua B. Tenenbaum",
+   "John Mansfield",
+   "Rachel Nordlinger",
+   "Kenny Smith",
+   "Michael C. Frank",
+   "Alison Gopnik",
+   "Steven T. Piantadosi"
+  ],
   "institute": "University of Melbourne",
   "keywords": [
    "Bayesian cognition",
@@ -19555,7 +20889,81 @@
    "information ecosystems",
    "cultural transmission"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Ullrich K. H. Ecker": [
+    {
+     "t": "Did he or didn't he?…",
+     "v": "PLoS ONE",
+     "y": 2025,
+     "u": "https://perfors.net/publication/"
+    }
+   ],
+   "Charles Kemp": [
+    {
+     "t": "Learning overhypotheses with hierarchical Bayesian models",
+     "v": "Developmental Science",
+     "y": 2007,
+     "u": "https://perfors.net/publication/"
+    }
+   ],
+   "Joshua B. Tenenbaum": [
+    {
+     "t": "Learning overhypotheses with hierarchical Bayesian models",
+     "v": "Developmental Science",
+     "y": 2007,
+     "u": "https://perfors.net/publication/"
+    }
+   ],
+   "John Mansfield": [
+    {
+     "t": "Category clustering and morphological learning",
+     "v": "Cognitive Science",
+     "y": 2022,
+     "u": "https://www.isle.uzh.ch/en/mansfield.html"
+    }
+   ],
+   "Rachel Nordlinger": [
+    {
+     "t": "Category clustering and morphological learning",
+     "v": "Cognitive Science",
+     "y": 2022,
+     "u": "https://www.isle.uzh.ch/en/mansfield.html"
+    }
+   ],
+   "Kenny Smith": [
+    {
+     "t": "Language learning, language use, and the evolution of linguistic variation",
+     "v": "Phil Trans R Soc B",
+     "y": 2017,
+     "u": "https://perfors.net/publication/"
+    }
+   ],
+   "Michael C. Frank": [
+    {
+     "t": "A large, longitudinal audiovisual dataset…",
+     "v": "Open Mind",
+     "y": 2021,
+     "u": "https://perfors.net/publication/"
+    }
+   ],
+   "Alison Gopnik": [
+    {
+     "t": "The future of human behaviour research",
+     "v": "Nat Hum Behav",
+     "y": 2022,
+     "u": "https://perfors.net/publication/"
+    }
+   ],
+   "Steven T. Piantadosi": [
+    {
+     "t": "Trans-inclusive gender categories are cognitively natural",
+     "v": "Nat Hum Behav",
+     "y": 2023,
+     "u": "https://perfors.net/publication/"
+    }
+   ]
+  }
  },
  {
   "name": "Charles Fernyhough",
@@ -20042,7 +21450,9 @@
   "source": "verified",
   "lat": 63.419,
   "lng": 10.402,
-  "coauthors": [],
+  "coauthors": [
+   "Peter Hagoort"
+  ],
   "institute": "NTNU",
   "keywords": [
    "semantics",
@@ -20051,7 +21461,17 @@
    "neurolinguistics",
    "compositionality"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Peter Hagoort": [
+    {
+     "t": "Coercion and compositionality",
+     "v": "J Cogn Neurosci",
+     "y": 2010,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/19583469/"
+    }
+   ]
+  }
  },
  {
   "name": "Carl F. Craver",
@@ -20189,7 +21609,9 @@
   "source": "pending",
   "lat": 41.035,
   "lng": -73.7,
-  "coauthors": [],
+  "coauthors": [
+   "Teenie Matlock"
+  ],
   "institute": "SUNY Purchase College",
   "keywords": [
    "metaphor",
@@ -20197,7 +21619,17 @@
    "embodied simulation",
    "climate change communication"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Teenie Matlock": [
+    {
+     "t": "War metaphors in public discourse",
+     "v": "Metaphor Symb",
+     "y": 2018,
+     "u": "https://philpapers.org/rec/FLUWMI"
+    }
+   ]
+  }
  },
  {
   "name": "Teenie Matlock",
@@ -20431,7 +21863,9 @@
   "source": "verified",
   "lat": 47.377,
   "lng": 8.541,
-  "coauthors": [],
+  "coauthors": [
+   "Rachel Nordlinger"
+  ],
   "institute": "University of Zurich",
   "keywords": [
    "morphology",
@@ -20440,7 +21874,17 @@
    "Murrinhpatha",
    "linguistic diversity"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Rachel Nordlinger": [
+    {
+     "t": "Category clustering and morphological learning",
+     "v": "Cognitive Science",
+     "y": 2022,
+     "u": "https://www.isle.uzh.ch/en/mansfield.html"
+    }
+   ]
+  }
  },
  {
   "name": "Jonathan S. Tsay",
@@ -20463,7 +21907,12 @@
   "source": "verified",
   "lat": 40.441,
   "lng": -79.996,
-  "coauthors": [],
+  "coauthors": [
+   "Jessica Cantlon",
+   "Reza Shadmehr",
+   "John W. Krakauer",
+   "Anne G. E. Collins"
+  ],
   "institute": "Carnegie Mellon University",
   "keywords": [
    "motor learning",
@@ -20471,7 +21920,41 @@
    "neuropsychology",
    "psychophysics"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Jessica Cantlon": [
+    {
+     "t": "Naturalistic spatial education engages distinct neural processes…",
+     "v": "PNAS",
+     "y": 2026,
+     "u": "https://www.tsaylab.com/publications"
+    }
+   ],
+   "Reza Shadmehr": [
+    {
+     "t": "Goal uncertainty attenuates sensorimotor adaptation",
+     "v": "J Neurophysiology",
+     "y": 2026,
+     "u": "https://www.tsaylab.com/publications"
+    }
+   ],
+   "John W. Krakauer": [
+    {
+     "t": "Fundamental processes in sensorimotor learning",
+     "v": "eLife",
+     "y": 2024,
+     "u": "https://www.tsaylab.com/publications"
+    }
+   ],
+   "Anne G. E. Collins": [
+    {
+     "t": "Fundamental processes in sensorimotor learning",
+     "v": "eLife",
+     "y": 2024,
+     "u": "https://www.tsaylab.com/publications"
+    }
+   ]
+  }
  },
  {
   "name": "Shaaron E. Ainsworth",
@@ -20705,7 +22188,10 @@
   "source": "pending",
   "lat": 39.329,
   "lng": -76.62,
-  "coauthors": [],
+  "coauthors": [
+   "Rebecca Saxe",
+   "Evelina Fedorenko"
+  ],
   "institute": "Johns Hopkins University",
   "keywords": [
    "neuroplasticity",
@@ -20713,7 +22199,25 @@
    "visual cortex reorganization",
    "concepts"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Rebecca Saxe": [
+    {
+     "t": "Language processing in the occipital cortex of congenitally blind adults",
+     "v": "PNAS",
+     "y": 2011,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21368161/"
+    }
+   ],
+   "Evelina Fedorenko": [
+    {
+     "t": "Language processing in the occipital cortex of congenitally blind adults",
+     "v": "PNAS",
+     "y": 2011,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21368161/"
+    }
+   ]
+  }
  },
  {
   "name": "Laurel J. Buxbaum",
@@ -20886,7 +22390,9 @@
   "source": "pending",
   "lat": 32.88,
   "lng": -117.234,
-  "coauthors": [],
+  "coauthors": [
+   "Michael C. Frank"
+  ],
   "institute": "UC San Diego",
   "keywords": [
    "number words",
@@ -20895,7 +22401,17 @@
    "cross-cultural",
    "logic"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Michael C. Frank": [
+    {
+     "t": "Representing exact number visually using mental abacus",
+     "v": "J Exp Psychol Gen",
+     "y": 2012,
+     "u": "https://ladlab.ucsd.edu/publications"
+    }
+   ]
+  }
  },
  {
   "name": "Elliott Sober",
@@ -21129,7 +22645,9 @@
   "source": "pending",
   "lat": 39.165,
   "lng": -86.526,
-  "coauthors": [],
+  "coauthors": [
+   "Lawrence W. Barsalou"
+  ],
   "institute": "Indiana University",
   "keywords": [
    "perceptual learning",
@@ -21139,7 +22657,17 @@
    "STEM learning"
   ],
   "via": "oecs",
-  "wikipedia": "https://en.wikipedia.org/wiki/Robert_Goldstone"
+  "wikipedia": "https://en.wikipedia.org/wiki/Robert_Goldstone",
+  "coauthor_papers": {
+   "Lawrence W. Barsalou": [
+    {
+     "t": "Reuniting perception and conception",
+     "v": "Cognition",
+     "y": 1998,
+     "u": "http://www.ncbi.nlm.nih.gov/pubmed/9557384"
+    }
+   ]
+  }
  },
  {
   "name": "Zoe Drayson",
@@ -21401,7 +22929,9 @@
   "source": "pending",
   "lat": 41.808,
   "lng": -72.25,
-  "coauthors": [],
+  "coauthors": [
+   "Michael K. Tanenhaus"
+  ],
   "institute": "UConn / BCBL",
   "keywords": [
    "spoken word recognition",
@@ -21410,7 +22940,17 @@
    "speech perception",
    "neural network models"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Michael K. Tanenhaus": [
+    {
+     "t": "Tracking the time course of spoken word recognition using eye movements",
+     "v": "J Mem Lang",
+     "y": 1998,
+     "u": "https://magnuson.psy.uconn.edu/wp-content/uploads/sites/1140/2015/01/allopenna_magnuson_tanenhaus_JML1998.pdf"
+    }
+   ]
+  }
  },
  {
   "name": "Richard Sosis",
@@ -21556,7 +23096,9 @@
   "source": "verified",
   "lat": 51.446,
   "lng": 7.262,
-  "coauthors": [],
+  "coauthors": [
+   "Anthony G. Greenwald"
+  ],
   "institute": "Ruhr University Bochum",
   "keywords": [
    "self-control",
@@ -21565,7 +23107,17 @@
    "desire",
    "sustainable behavior"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Anthony G. Greenwald": [
+    {
+     "t": "Best research practices for using the Implicit Association Test",
+     "v": "Behavior Research Methods",
+     "y": 2022,
+     "u": "https://www.soc.psy.ruhr-uni-bochum.de/soc/forschung/publikationen.html.en"
+    }
+   ]
+  }
  },
  {
   "name": "Malika Auvray",
@@ -21587,7 +23139,11 @@
   "source": "verified",
   "lat": 48.857,
   "lng": 2.352,
-  "coauthors": [],
+  "coauthors": [
+   "Charles Spence",
+   "Ophelia Deroy",
+   "Louise Kirsch"
+  ],
   "institute": "ISIR, CNRS / Sorbonne Université",
   "keywords": [
    "sensory substitution",
@@ -21595,7 +23151,33 @@
    "touch",
    "perspective-taking"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Charles Spence": [
+    {
+     "t": "Tactile and visual distractors induce change blindness…",
+     "v": "Brain Research",
+     "y": 2008,
+     "u": "https://auvray7.wixsite.com/malika-auvray"
+    }
+   ],
+   "Ophelia Deroy": [
+    {
+     "t": "Differentiated audio-tactile correspondences in sighted and blind individuals",
+     "v": "JEP: Human Perception and Performance",
+     "y": 2016,
+     "u": "https://auvray7.wixsite.com/malika-auvray"
+    }
+   ],
+   "Louise Kirsch": [
+    {
+     "t": "Interoceptive abilities facilitate taking another's spatial perspective",
+     "v": "Scientific Reports",
+     "y": 2023,
+     "u": "https://auvray7.wixsite.com/malika-auvray"
+    }
+   ]
+  }
  },
  {
   "name": "Matthew Wagers",
@@ -21615,7 +23197,9 @@
   "source": "verified",
   "lat": 36.977,
   "lng": -122.055,
-  "coauthors": [],
+  "coauthors": [
+   "Brian Dillon"
+  ],
   "institute": "UC Santa Cruz",
   "keywords": [
    "sentence processing",
@@ -21624,7 +23208,17 @@
    "syntax",
    "Chamorro"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Brian Dillon": [
+    {
+     "t": "A new argument for co-active parses",
+     "v": "JEP: Learning, Memory, and Cognition",
+     "y": 2019,
+     "u": "https://people.ucsc.edu/~mwagers/wagers_cv.pdf"
+    }
+   ]
+  }
  },
  {
   "name": "Brian Dillon",
@@ -21837,7 +23431,10 @@
   "source": "pending",
   "lat": 51.752,
   "lng": -1.258,
-  "coauthors": [],
+  "coauthors": [
+   "Stephen C. Levinson",
+   "Daniel B. M. Haun"
+  ],
   "institute": "University of Oxford",
   "keywords": [
    "olfaction",
@@ -21847,7 +23444,25 @@
    "cross-cultural cognition"
   ],
   "via": "oecs",
-  "wikipedia": "https://en.wikipedia.org/wiki/Asifa_Majid"
+  "wikipedia": "https://en.wikipedia.org/wiki/Asifa_Majid",
+  "coauthor_papers": {
+   "Stephen C. Levinson": [
+    {
+     "t": "Can language restructure cognition? The case for space",
+     "v": "Trends Cogn Sci",
+     "y": 2004,
+     "u": "https://www.mpi.nl/people/levinson-stephen/publications?page=2"
+    }
+   ],
+   "Daniel B. M. Haun": [
+    {
+     "t": "Can language restructure cognition? The case for space",
+     "v": "Trends Cogn Sci",
+     "y": 2004,
+     "u": "https://www.mpi.nl/people/levinson-stephen/publications?page=2"
+    }
+   ]
+  }
  },
  {
   "name": "Mandi Astola",
@@ -21965,7 +23580,10 @@
   "source": "pending",
   "lat": 37.427,
   "lng": -122.17,
-  "coauthors": [],
+  "coauthors": [
+   "Joshua B. Tenenbaum",
+   "Laura Schulz"
+  ],
   "institute": "Stanford",
   "keywords": [
    "social learning",
@@ -21974,7 +23592,25 @@
    "children's inference",
    "helping"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Joshua B. Tenenbaum": [
+    {
+     "t": "Infants consider both the sample and the sampling process in inductive generalization",
+     "v": "PNAS",
+     "y": 2010,
+     "u": "https://dspace.mit.edu/handle/1721.1/70984"
+    }
+   ],
+   "Laura Schulz": [
+    {
+     "t": "Infants consider both the sample and the sampling process in inductive generalization",
+     "v": "PNAS",
+     "y": 2010,
+     "u": "https://dspace.mit.edu/handle/1721.1/70984"
+    }
+   ]
+  }
  },
  {
   "name": "Mutsumi Imai",
@@ -22055,7 +23691,10 @@
   "source": "verified",
   "lat": 39.952,
   "lng": -75.193,
-  "coauthors": [],
+  "coauthors": [
+   "Anjan Chatterjee",
+   "Lisa Genzel"
+  ],
   "institute": "Temple University",
   "keywords": [
    "spatial cognition",
@@ -22064,7 +23703,25 @@
    "navigation"
   ],
   "via": "oecs",
-  "wikipedia": "https://en.wikipedia.org/wiki/Nora_Newcombe"
+  "wikipedia": "https://en.wikipedia.org/wiki/Nora_Newcombe",
+  "coauthor_papers": {
+   "Anjan Chatterjee": [
+    {
+     "t": "Everyday taxi drivers…",
+     "v": "Cortex",
+     "y": 2019,
+     "u": "https://sites.temple.edu/newcombe/"
+    }
+   ],
+   "Lisa Genzel": [
+    {
+     "t": "Episodic memory development…",
+     "v": "Neuron",
+     "y": 2024,
+     "u": "https://sites.temple.edu/newcombe/"
+    }
+   ]
+  }
  },
  {
   "name": "Giulia M. L. Bencini",
@@ -22145,7 +23802,9 @@
   "source": "pending",
   "lat": 43.073,
   "lng": -89.401,
-  "coauthors": [],
+  "coauthors": [
+   "Elissa L. Newport"
+  ],
   "institute": "UW–Madison",
   "keywords": [
    "statistical learning",
@@ -22154,7 +23813,17 @@
    "music cognition"
   ],
   "via": "oecs",
-  "wikipedia": "https://en.wikipedia.org/wiki/Jenny_Saffran"
+  "wikipedia": "https://en.wikipedia.org/wiki/Jenny_Saffran",
+  "coauthor_papers": {
+   "Elissa L. Newport": [
+    {
+     "t": "Statistical learning by 8-month-old infants",
+     "v": "Science",
+     "y": 1996,
+     "u": "https://www.science.org/doi/10.1126/science.274.5294.1926"
+    }
+   ]
+  }
  },
  {
   "name": "Karen Bennett",
@@ -22206,7 +23875,9 @@
   "source": "verified",
   "lat": 35.687,
   "lng": -105.938,
-  "coauthors": [],
+  "coauthors": [
+   "Douglas Medin"
+  ],
   "institute": "EmpiriQal",
   "keywords": [
    "category learning",
@@ -22215,7 +23886,17 @@
    "neural networks"
   ],
   "via": "oecs",
-  "check": "Current position to confirm: Founder, EmpiriQal (formerly Professor, UCL; Senior Research Scientist, Los Alamos National Laboratory)."
+  "check": "Current position to confirm: Founder, EmpiriQal (formerly Professor, UCL; Senior Research Scientist, Los Alamos National Laboratory).",
+  "coauthor_papers": {
+   "Douglas Medin": [
+    {
+     "t": "SUSTAIN: a network model of category learning",
+     "v": "Psychological Review",
+     "y": 2004,
+     "u": "https://bradlove.org/"
+    }
+   ]
+  }
  },
  {
   "name": "Nicolas Rothen",
@@ -22269,7 +23950,16 @@
   "source": "verified",
   "lat": 34.725,
   "lng": 135.235,
-  "coauthors": [],
+  "coauthors": [
+   "Michael Tomasello",
+   "Elena Lieven",
+   "Evan Kidd",
+   "Ben Ambridge",
+   "Zenzi M. Griffin",
+   "Adele Goldberg",
+   "Gary Lupyan",
+   "Gary Dell"
+  ],
   "institute": "Kobe City University of Foreign Studies",
   "keywords": [
    "sentence production",
@@ -22277,7 +23967,73 @@
    "connectionist models",
    "language acquisition"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Michael Tomasello": [
+    {
+     "t": "Using child utterances to evaluate syntax acquisition algorithms",
+     "v": "CogSci",
+     "y": 2006,
+     "u": "https://sites.google.com/site/sentenceproductionmodel"
+    }
+   ],
+   "Elena Lieven": [
+    {
+     "t": "Using child utterances to evaluate syntax acquisition algorithms",
+     "v": "CogSci",
+     "y": 2006,
+     "u": "https://sites.google.com/site/sentenceproductionmodel"
+    }
+   ],
+   "Evan Kidd": [
+    {
+     "t": "A comprehensive examination of prediction-based error…",
+     "v": "Cognitive Science",
+     "y": 2024,
+     "u": "https://sites.google.com/site/sentenceproductionmodel"
+    }
+   ],
+   "Ben Ambridge": [
+    {
+     "t": "Avoiding dative overgeneralisation errors: semantics, statistics or both?",
+     "v": "Language, Cognition and Neuroscience",
+     "y": 2014,
+     "u": "https://sites.google.com/site/sentenceproductionmodel"
+    }
+   ],
+   "Zenzi M. Griffin": [
+    {
+     "t": "Structural priming as implicit learning: a comparison of models of sentence production",
+     "v": "J Psycholinguistic Research",
+     "y": 2000,
+     "u": "https://sites.google.com/site/sentenceproductionmodel"
+    }
+   ],
+   "Adele Goldberg": [
+    {
+     "t": "Can thematic roles leave traces of their places?",
+     "v": "Cognition",
+     "y": 2003,
+     "u": "https://sites.google.com/site/sentenceproductionmodel"
+    }
+   ],
+   "Gary Lupyan": [
+    {
+     "t": "Connectionism coming of age",
+     "v": "Front Psychol",
+     "y": 2014,
+     "u": "https://sites.google.com/site/sentenceproductionmodel"
+    }
+   ],
+   "Gary Dell": [
+    {
+     "t": "Becoming syntactic",
+     "v": "Psychol Rev",
+     "y": 2006,
+     "u": "https://sites.google.com/site/sentenceproductionmodel/Home/chang--dell--bock--2006"
+    }
+   ]
+  }
  },
  {
   "name": "Rachel Nordlinger",
@@ -22388,7 +24144,9 @@
   "source": "pending",
   "lat": 51.507,
   "lng": -0.128,
-  "coauthors": [],
+  "coauthors": [
+   "Patrick Haggard"
+  ],
   "institute": "Birkbeck, University of London",
   "keywords": [
    "touch",
@@ -22396,7 +24154,17 @@
    "somatosensation",
    "spatial perception"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Patrick Haggard": [
+    {
+     "t": "What is embodiment? A psychometric approach",
+     "v": "Cognition",
+     "y": 2008,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Longo+MR%5Bau%5D+AND+Haggard+P%5Bau%5D"
+    }
+   ]
+  }
  },
  {
   "name": "Diane Proudfoot",
@@ -22512,7 +24280,10 @@
   "source": "pending",
   "lat": 48.857,
   "lng": 2.352,
-  "coauthors": [],
+  "coauthors": [
+   "Emmanuel Chemla",
+   "Benjamin Spector"
+  ],
   "institute": "Institut Jean Nicod",
   "keywords": [
    "vagueness",
@@ -22521,7 +24292,25 @@
    "conditionals",
    "semantics"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Emmanuel Chemla": [
+    {
+     "t": "Characterizing logical consequence in many-valued logic",
+     "v": "Journal of Logic and Computation",
+     "y": 2017,
+     "u": "https://sites.google.com/site/bspectorpage/Home/papers/papers_2"
+    }
+   ],
+   "Benjamin Spector": [
+    {
+     "t": "Characterizing logical consequence in many-valued logic",
+     "v": "Journal of Logic and Computation",
+     "y": 2017,
+     "u": "https://sites.google.com/site/bspectorpage/Home/papers/papers_2"
+    }
+   ]
+  }
  },
  {
   "name": "Christophe Lopez",
@@ -22544,7 +24333,11 @@
   "source": "verified",
   "lat": 43.296,
   "lng": 5.37,
-  "coauthors": [],
+  "coauthors": [
+   "Olaf Blanke",
+   "Patrick Haggard",
+   "Shaun Gallagher"
+  ],
   "institute": "LNC, Aix-Marseille Université / CNRS",
   "keywords": [
    "vestibular system",
@@ -22552,7 +24345,33 @@
    "multisensory integration",
    "body representation"
   ],
-  "via": "oecs"
+  "via": "oecs",
+  "coauthor_papers": {
+   "Olaf Blanke": [
+    {
+     "t": "Imagined paralysis alters somatosensory-evoked potentials",
+     "v": "Cognitive Neuroscience",
+     "y": 2020,
+     "u": "https://lnc.univ-amu.fr/en/user/1112.html"
+    }
+   ],
+   "Patrick Haggard": [
+    {
+     "t": "Anchoring the self to the body…",
+     "v": "Psychological Science",
+     "y": 2014,
+     "u": "https://lnc.univ-amu.fr/en/user/1112.html"
+    }
+   ],
+   "Shaun Gallagher": [
+    {
+     "t": "Let's share our perspective…",
+     "v": "Cortex",
+     "y": 2019,
+     "u": "https://lnc.univ-amu.fr/en/user/1112.html"
+    }
+   ]
+  }
  },
  {
   "name": "Jeremy N. Bailenson",
@@ -22924,7 +24743,17 @@
   "via": "websearch",
   "coauthors": [
    "Stanislas Dehaene"
-  ]
+  ],
+  "coauthor_papers": {
+   "Stanislas Dehaene": [
+    {
+     "t": "Learning to focus on number",
+     "v": "Cognition",
+     "y": 2018,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30118966/"
+    }
+   ]
+  }
  },
  {
   "name": "Justin Halberda",
@@ -22952,7 +24781,17 @@
   "via": "websearch",
   "coauthors": [
    "Lisa Feigenson"
-  ]
+  ],
+  "coauthor_papers": {
+   "Lisa Feigenson": [
+    {
+     "t": "Individual differences in non-verbal number acuity correlate with maths achievement",
+     "v": "Nature",
+     "y": 2008,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18776888/"
+    }
+   ]
+  }
  },
  {
   "name": "Lisa Feigenson",
@@ -23065,7 +24904,17 @@
   "via": "websearch",
   "coauthors": [
    "Jessica Cantlon"
-  ]
+  ],
+  "coauthor_papers": {
+   "Jessica Cantlon": [
+    {
+     "t": "Spontaneous analog number representations in 3-year-old children",
+     "v": "Dev Sci",
+     "y": 2010,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/20136925/"
+    }
+   ]
+  }
  },
  {
   "name": "Edward Hubbard",
@@ -23097,7 +24946,17 @@
   "coauthors": [
    "Stanislas Dehaene",
    "Manuela Piazza"
-  ]
+  ],
+  "coauthor_papers": {
+   "Stanislas Dehaene": [
+    {
+     "t": "Recruitment of an area involved in eye movements during mental arithmetic",
+     "v": "Science",
+     "y": 2009,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/19423779/"
+    }
+   ]
+  }
  },
  {
   "name": "Matthew Walker",
@@ -23126,7 +24985,19 @@
    "Center for Human Sleep Science"
   ],
   "via": "websearch",
-  "coauthors": []
+  "coauthors": [
+   "Robert Stickgold"
+  ],
+  "coauthor_papers": {
+   "Robert Stickgold": [
+    {
+     "t": "Practice with sleep makes perfect: sleep-dependent motor skill learning",
+     "v": "Neuron",
+     "y": 2002,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/12123620/"
+    }
+   ]
+  }
  },
  {
   "name": "Jan Born",
@@ -23183,7 +25054,19 @@
    "lucid dreaming"
   ],
   "via": "websearch",
-  "coauthors": []
+  "coauthors": [
+   "Delphine Oudiette"
+  ],
+  "coauthor_papers": {
+   "Delphine Oudiette": [
+    {
+     "t": "Real-time dialogue between experimenters and dreamers during REM sleep",
+     "v": "Curr Biol",
+     "y": 2021,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/33607035/"
+    }
+   ]
+  }
  },
  {
   "name": "Penelope Lewis",
@@ -23298,7 +25181,17 @@
   "via": "websearch",
   "coauthors": [
    "Konrad Kording"
-  ]
+  ],
+  "coauthor_papers": {
+   "Konrad Kording": [
+    {
+     "t": "Bayesian integration in sensorimotor learning",
+     "v": "Nature",
+     "y": 2004,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/14724638/"
+    }
+   ]
+  }
  },
  {
   "name": "Reza Shadmehr",
@@ -23330,7 +25223,17 @@
   "via": "websearch",
   "coauthors": [
    "John W. Krakauer"
-  ]
+  ],
+  "coauthor_papers": {
+   "John W. Krakauer": [
+    {
+     "t": "Competition between parallel sensorimotor learning systems",
+     "v": "eLife",
+     "y": 2022,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/35225229/"
+    }
+   ]
+  }
  },
  {
   "name": "John W. Krakauer",
@@ -23387,7 +25290,19 @@
    "representational analysis"
   ],
   "via": "websearch",
-  "coauthors": []
+  "coauthors": [
+   "Reza Shadmehr"
+  ],
+  "coauthor_papers": {
+   "Reza Shadmehr": [
+    {
+     "t": "Dissociating timing and coordination as functions of the cerebellum",
+     "v": "J Neurosci",
+     "y": 2007,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17554003/"
+    }
+   ]
+  }
  },
  {
   "name": "Konrad Kording",
@@ -23446,7 +25361,17 @@
   "via": "websearch",
   "coauthors": [
    "David Lagnado"
-  ]
+  ],
+  "coauthor_papers": {
+   "David Lagnado": [
+    {
+     "t": "Time as a guide to cause",
+     "v": "J Exp Psychol Learn Mem Cogn",
+     "y": 2006,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/16719658/"
+    }
+   ]
+  }
  },
  {
   "name": "Patricia Cheng",
@@ -23477,7 +25402,24 @@
   "coauthors": [
    "Marc J. Buehner",
    "Hongjing Lu"
-  ]
+  ],
+  "coauthor_papers": {
+   "Hongjing Lu": [
+    {
+     "t": "Inferential dependencies in causal inference: a comparison of belief-distribution and associative approaches",
+     "v": "J Exp Psychol Gen",
+     "y": 2013,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/22963188/"
+    }
+   ],
+   "Marc J. Buehner": [
+    {
+     "t": "Joint publication by Buehner, Cheng & Clifford (Cardiff ORCA record)",
+     "v": "",
+     "u": "https://orca.cardiff.ac.uk/id/eprint/3268/"
+    }
+   ]
+  }
  },
  {
   "name": "Michael R. Waldmann",
@@ -23505,7 +25447,17 @@
   "via": "websearch",
   "coauthors": [
    "Keith Holyoak"
-  ]
+  ],
+  "coauthor_papers": {
+   "Keith Holyoak": [
+    {
+     "t": "Predictive and diagnostic learning within causal models: asymmetries in cue competition",
+     "v": "J Exp Psychol Gen",
+     "y": 1992,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/1534834/"
+    }
+   ]
+  }
  },
  {
   "name": "Hongjing Lu",
@@ -23537,7 +25489,17 @@
   "via": "websearch",
   "coauthors": [
    "Keith Holyoak"
-  ]
+  ],
+  "coauthor_papers": {
+   "Keith Holyoak": [
+    {
+     "t": "Emergence of analogy from relation learning",
+     "v": "PNAS",
+     "y": 2019,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30770443/"
+    }
+   ]
+  }
  },
  {
   "name": "Marc J. Buehner",
@@ -23592,7 +25554,25 @@
   "coauthors": [
    "Jon Roozenbeek",
    "Stephan Lewandowsky"
-  ]
+  ],
+  "coauthor_papers": {
+   "Stephan Lewandowsky": [
+    {
+     "t": "Psychological inoculation improves resilience against misinformation on social media",
+     "v": "Sci Adv",
+     "y": 2022,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/36001675/"
+    }
+   ],
+   "Jon Roozenbeek": [
+    {
+     "t": "Psychological inoculation improves resilience against misinformation on social media",
+     "v": "Sci Adv",
+     "y": 2022,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/36001675/"
+    }
+   ]
+  }
  },
  {
   "name": "Ullrich K. H. Ecker",
@@ -23620,7 +25600,17 @@
   "via": "websearch",
   "coauthors": [
    "Stephan Lewandowsky"
-  ]
+  ],
+  "coauthor_papers": {
+   "Stephan Lewandowsky": [
+    {
+     "t": "Can corrections spread misinformation to new audiences? Testing for the elusive familiarity backfire effect",
+     "v": "Cogn Res Princ Implic",
+     "y": 2020,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/32844338/"
+    }
+   ]
+  }
  },
  {
   "name": "Lisa K. Fazio",
@@ -23650,7 +25640,25 @@
   "coauthors": [
    "David G. Rand",
    "Gordon Pennycook"
-  ]
+  ],
+  "coauthor_papers": {
+   "David G. Rand": [
+    {
+     "t": "Repetition increases perceived truth equally for plausible and implausible statements",
+     "v": "Psychon Bull Rev",
+     "y": 2019,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31420808/"
+    }
+   ],
+   "Gordon Pennycook": [
+    {
+     "t": "Repetition increases perceived truth equally for plausible and implausible statements",
+     "v": "Psychon Bull Rev",
+     "y": 2019,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31420808/"
+    }
+   ]
+  }
  },
  {
   "name": "Briony Swire-Thompson",
@@ -23679,7 +25687,25 @@
   "coauthors": [
    "Ullrich K. H. Ecker",
    "Stephan Lewandowsky"
-  ]
+  ],
+  "coauthor_papers": {
+   "Ullrich K. H. Ecker": [
+    {
+     "t": "Correcting vaccine misinformation: a failure to replicate familiarity or fear-driven backfire effects",
+     "v": "PLoS One",
+     "y": 2023,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37043493/"
+    }
+   ],
+   "Stephan Lewandowsky": [
+    {
+     "t": "Correction format has a limited role when debunking misinformation",
+     "v": "Cogn Res Princ Implic",
+     "y": 2021,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/34964924/"
+    }
+   ]
+  }
  },
  {
   "name": "Jon Roozenbeek",
@@ -23707,7 +25733,17 @@
   "via": "websearch",
   "coauthors": [
    "Stephan Lewandowsky"
-  ]
+  ],
+  "coauthor_papers": {
+   "Stephan Lewandowsky": [
+    {
+     "t": "Psychological inoculation improves resilience against misinformation on social media",
+     "v": "Sci Adv",
+     "y": 2022,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/36001675/"
+    }
+   ]
+  }
  },
  {
   "name": "Catherine A. Hartley",
@@ -23768,7 +25804,17 @@
   "via": "websearch",
   "coauthors": [
    "Nathaniel Daw"
-  ]
+  ],
+  "coauthor_papers": {
+   "Nathaniel Daw": [
+    {
+     "t": "More than the sum of its parts: a role for the hippocampus in configural reinforcement learning",
+     "v": "Neuron",
+     "y": 2018,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29681530/"
+    }
+   ]
+  }
  },
  {
   "name": "Timothy Behrens",
@@ -23830,7 +25876,25 @@
   "coauthors": [
    "Nathaniel Daw",
    "Samuel J. Gershman"
-  ]
+  ],
+  "coauthor_papers": {
+   "Nathaniel Daw": [
+    {
+     "t": "The opportunity cost of time modulates cognitive effort",
+     "v": "Neuropsychologia",
+     "y": 2019,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29750987/"
+    }
+   ],
+   "Samuel J. Gershman": [
+    {
+     "t": "The curse of planning: dissecting multiple reinforcement-learning systems by taxing the central executive",
+     "v": "Psychol Sci",
+     "y": 2013,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/23558545/"
+    }
+   ]
+  }
  },
  {
   "name": "Usha Goswami",
@@ -23889,7 +25953,9 @@
    "autism"
   ],
   "via": "websearch",
-  "coauthors": []
+  "coauthors": [
+   "Gergely Csibra"
+  ]
  },
  {
   "name": "Sue Fletcher-Watson",
@@ -23969,7 +26035,17 @@
   "via": "websearch",
   "coauthors": [
    "Maggie Snowling"
-  ]
+  ],
+  "coauthor_papers": {
+   "Maggie Snowling": [
+    {
+     "t": "Language-impaired preschoolers: a follow-up into adolescence",
+     "v": "J Speech Lang Hear Res",
+     "y": 1998,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9570592/"
+    }
+   ]
+  }
  },
  {
   "name": "Nicola S. Clayton",
@@ -24078,7 +26154,17 @@
   "via": "websearch",
   "coauthors": [
    "Nicola S. Clayton"
-  ]
+  ],
+  "coauthor_papers": {
+   "Nicola S. Clayton": [
+    {
+     "t": "Cooperative problem solving in rooks (Corvus frugilegus)",
+     "v": "Proc Biol Sci",
+     "y": 2008,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18364318/"
+    }
+   ]
+  }
  },
  {
   "name": "Chris Reed",
@@ -24187,7 +26273,17 @@
   "via": "websearch",
   "coauthors": [
    "Ralph Hertwig"
-  ]
+  ],
+  "coauthor_papers": {
+   "Ralph Hertwig": [
+    {
+     "t": "Communicating risks more comprehensively using simulated experience",
+     "v": "Trends Cogn Sci",
+     "y": 2026,
+     "u": "https://www.mpib-berlin.mpg.de/staff/ralph-hertwig/publications"
+    }
+   ]
+  }
  },
  {
   "name": "Timothy J. Pleskac",
@@ -24216,8 +26312,27 @@
   ],
   "via": "websearch",
   "coauthors": [
-   "Ralph Hertwig"
-  ]
+   "Ralph Hertwig",
+   "Thorsten Pachur"
+  ],
+  "coauthor_papers": {
+   "Ralph Hertwig": [
+    {
+     "t": "What the future holds and when: a description-experience gap in intertemporal choice",
+     "v": "Psychol Sci",
+     "y": 2019,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31318637/"
+    }
+   ],
+   "Thorsten Pachur": [
+    {
+     "t": "What the future holds and when: a description-experience gap in intertemporal choice",
+     "v": "Psychol Sci",
+     "y": 2019,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31318637/"
+    }
+   ]
+  }
  },
  {
   "name": "Benedetto De Martino",
@@ -24250,7 +26365,17 @@
   "via": "websearch",
   "coauthors": [
    "Raymond J. Dolan"
-  ]
+  ],
+  "coauthor_papers": {
+   "Raymond J. Dolan": [
+    {
+     "t": "Confidence in value-based choice",
+     "v": "Nat Neurosci",
+     "y": 2013,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/23222911/"
+    }
+   ]
+  }
  },
  {
   "name": "Valerie F. Reyna",
@@ -24737,7 +26862,17 @@
   "via": "websearch",
   "coauthors": [
    "Charles Spence"
-  ]
+  ],
+  "coauthor_papers": {
+   "Charles Spence": [
+    {
+     "t": "Tactile 'capture' of audition",
+     "v": "Percept Psychophys",
+     "y": 2002,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/12132762/"
+    }
+   ]
+  }
  },
  {
   "name": "Rubén Moreno-Bote",
@@ -24883,7 +27018,17 @@
   "via": "websearch",
   "coauthors": [
    "Stephen C. Levinson"
-  ]
+  ],
+  "coauthor_papers": {
+   "Stephen C. Levinson": [
+    {
+     "t": "Neural correlates of intentional communication",
+     "v": "Front Neurosci",
+     "y": 2010,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21151781/"
+    }
+   ]
+  }
  },
  {
   "name": "Hanneke den Ouden",
@@ -24913,8 +27058,27 @@
   ],
   "via": "websearch",
   "coauthors": [
-   "Nathaniel Daw"
-  ]
+   "Nathaniel Daw",
+   "Karl Friston"
+  ],
+  "coauthor_papers": {
+   "Nathaniel Daw": [
+    {
+     "t": "A dual role for prediction error in associative learning",
+     "v": "Cereb Cortex",
+     "y": 2009,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18820290/"
+    }
+   ],
+   "Karl Friston": [
+    {
+     "t": "A dual role for prediction error in associative learning",
+     "v": "Cereb Cortex",
+     "y": 2009,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18820290/"
+    }
+   ]
+  }
  },
  {
   "name": "Wim Fias",
@@ -24973,7 +27137,17 @@
    "adaptive control"
   ],
   "via": "websearch",
-  "coauthors": []
+  "coauthors": [],
+  "coauthor_papers": {
+   "Wim Fias": [
+    {
+     "t": "Spatial attention in serial order working memory: an EEG study",
+     "v": "Cerebral Cortex",
+     "y": 2021,
+     "u": "https://doi.org/10.1093/cercor/bhaa368"
+    }
+   ]
+  }
  },
  {
   "name": "Andreas Roepstorff",
@@ -25242,7 +27416,17 @@
   "via": "websearch",
   "coauthors": [
    "David Sander"
-  ]
+  ],
+  "coauthor_papers": {
+   "David Sander": [
+    {
+     "t": "Differential contributions of ventral striatum subregions to the motivational and hedonic components…",
+     "v": "J Neurosci",
+     "y": 2022,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/35149514/"
+    }
+   ]
+  }
  },
  {
   "name": "David Sander",
@@ -25300,9 +27484,7 @@
    "spatial navigation"
   ],
   "via": "websearch",
-  "coauthors": [
-   "Timothy Behrens"
-  ]
+  "coauthors": []
  },
  {
   "name": "Ben R. Newell",
@@ -25440,8 +27622,27 @@
   ],
   "via": "websearch",
   "coauthors": [
-   "Mathias Benedek"
-  ]
+   "Mathias Benedek",
+   "Yoed N. Kenett"
+  ],
+  "coauthor_papers": {
+   "Mathias Benedek": [
+    {
+     "t": "Dynamic switching between brain networks predicts creative ability",
+     "v": "Communications Biology",
+     "y": 2025,
+     "u": "https://beatylab.la.psu.edu/publications/"
+    }
+   ],
+   "Yoed N. Kenett": [
+    {
+     "t": "Dynamic switching between brain networks predicts creative ability",
+     "v": "Communications Biology",
+     "y": 2025,
+     "u": "https://beatylab.la.psu.edu/publications/"
+    }
+   ]
+  }
  },
  {
   "name": "Tobias Egner",
@@ -25472,7 +27673,17 @@
   "via": "websearch",
   "coauthors": [
    "Christopher Summerfield"
-  ]
+  ],
+  "coauthor_papers": {
+   "Christopher Summerfield": [
+    {
+     "t": "Expectation and surprise determine neural population responses in the ventral visual stream",
+     "v": "J Neurosci",
+     "y": 2010,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21147999/"
+    }
+   ]
+  }
  },
  {
   "name": "Mark Solms",
@@ -25851,7 +28062,17 @@
   "via": "websearch",
   "coauthors": [
    "Stanislas Dehaene"
-  ]
+  ],
+  "coauthor_papers": {
+   "Stanislas Dehaene": [
+    {
+     "t": "Signature of consciousness in the dynamics of resting-state brain activity",
+     "v": "PNAS",
+     "y": 2015,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/25561541/"
+    }
+   ]
+  }
  },
  {
   "name": "Pedro Maldonado",
@@ -25909,7 +28130,17 @@
   "via": "websearch",
   "coauthors": [
    "Axel Cleeremans"
-  ]
+  ],
+  "coauthor_papers": {
+   "Axel Cleeremans": [
+    {
+     "t": "Does level of processing affect the transition from unconscious to conscious perception?",
+     "v": "Conscious Cogn",
+     "y": 2015,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26057402/"
+    }
+   ]
+  }
  },
  {
   "name": "Marcin Miłkowski",
@@ -26076,7 +28307,19 @@
    "brain evolution"
   ],
   "via": "websearch",
-  "coauthors": []
+  "coauthors": [
+   "Jon Kaas"
+  ],
+  "coauthor_papers": {
+   "Jon Kaas": [
+    {
+     "t": "Cellular scaling rules for primate brains",
+     "v": "PNAS",
+     "y": 2007,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17360682/"
+    }
+   ]
+  }
  },
  {
   "name": "Frank Zenker",
@@ -26134,7 +28377,25 @@
   "coauthors": [
    "Philippe Schlenker",
    "Emmanuel Chemla"
-  ]
+  ],
+  "coauthor_papers": {
+   "Philippe Schlenker": [
+    {
+     "t": "Super Linguistics: an introduction",
+     "v": "Linguistics & Philosophy",
+     "y": 2023,
+     "u": "https://web-risc.ens.fr/~smascarenhas"
+    }
+   ],
+   "Emmanuel Chemla": [
+    {
+     "t": "Super Linguistics: an introduction",
+     "v": "Linguistics & Philosophy",
+     "y": 2023,
+     "u": "https://web-risc.ens.fr/~smascarenhas"
+    }
+   ]
+  }
  },
  {
   "name": "Thérèse Collins",
@@ -26165,7 +28426,25 @@
   "coauthors": [
    "Andrea Desantis",
    "Patrick Cavanagh"
-  ]
+  ],
+  "coauthor_papers": {
+   "Andrea Desantis": [
+    {
+     "t": "Decoding trans-saccadic prediction error",
+     "v": "J Neurosci",
+     "y": 2023,
+     "u": "https://sites.google.com/view/collinslab/publications"
+    }
+   ],
+   "Patrick Cavanagh": [
+    {
+     "t": "Target displacements during eye blinks trigger automatic recalibration of gaze direction",
+     "v": "Curr Biol",
+     "y": 2017,
+     "u": "https://sites.google.com/view/collinslab/publications"
+    }
+   ]
+  }
  },
  {
   "name": "Sho Tsuji",
@@ -26222,7 +28501,23 @@
   "coauthors": [
    "Yves Boubenec",
    "Shihab Shamma"
-  ]
+  ],
+  "coauthor_papers": {
+   "Yves Boubenec": [
+    {
+     "t": "Characterizing amplitude and frequency modulation cues in natural soundscapes",
+     "y": 2020,
+     "u": "https://lsp.dec.ens.fr/en/publication/646/christian-lorenzi"
+    }
+   ],
+   "Shihab Shamma": [
+    {
+     "t": "Mechanisms of spectrotemporal modulation detection for normal- and hearing-impaired listeners",
+     "y": 2021,
+     "u": "https://lsp.dec.ens.fr/en/publication/646/christian-lorenzi"
+    }
+   ]
+  }
  },
  {
   "name": "Maria Giavazzi",
@@ -26252,7 +28547,41 @@
    "Sharon Peperkamp",
    "Sid Kouider",
    "Philippe Schlenker"
-  ]
+  ],
+  "coauthor_papers": {
+   "Stefano Palminteri": [
+    {
+     "t": "The role of the striatum in linguistic selection",
+     "v": "Cortex",
+     "y": 2018,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ],
+   "Sharon Peperkamp": [
+    {
+     "t": "The role of the striatum in linguistic selection",
+     "v": "Cortex",
+     "y": 2018,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ],
+   "Sid Kouider": [
+    {
+     "t": "Complex phonological rules modulate early auditory brain responses",
+     "v": "Brain and Language",
+     "y": 2015,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ],
+   "Philippe Schlenker": [
+    {
+     "t": "The role of the striatum in sentence processing",
+     "v": "Neuropsychologia",
+     "y": 2012,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ]
+  }
  },
  {
   "name": "Pascal Amsili",
@@ -26285,7 +28614,25 @@
   "coauthors": [
    "Emmanuel Chemla",
    "Anne Christophe"
-  ]
+  ],
+  "coauthor_papers": {
+   "Emmanuel Chemla": [
+    {
+     "t": "Learning simulation of nominal/verbal contexts through n-grams",
+     "v": "TALN",
+     "y": 2014,
+     "u": "https://aclanthology.org/people/pascal-amsili"
+    }
+   ],
+   "Anne Christophe": [
+    {
+     "t": "Learning simulation of nominal/verbal contexts through n-grams",
+     "v": "TALN",
+     "y": 2014,
+     "u": "https://aclanthology.org/people/pascal-amsili"
+    }
+   ]
+  }
  },
  {
   "name": "Sophie Bouton",
@@ -26451,7 +28798,17 @@
    "Italian Sign Language"
   ],
   "via": "cogmaster",
-  "coauthors": []
+  "coauthors": [],
+  "coauthor_papers": {
+   "Brent Strickland": [
+    {
+     "t": "Boundaries in space and time: iconic biases across modalities",
+     "v": "Cognition",
+     "y": 2021,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ]
+  }
  },
  {
   "name": "Jeremy Kuhn",
@@ -26481,7 +28838,40 @@
    "Carlo Geraci",
    "Emmanuel Chemla",
    "Klaus Zuberbühler"
-  ]
+  ],
+  "coauthor_papers": {
+   "Brent Strickland": [
+    {
+     "t": "Boundaries in space and time: iconic biases across modalities",
+     "v": "Cognition",
+     "y": 2021,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "Carlo Geraci": [
+    {
+     "t": "Boundaries in space and time: iconic biases across modalities",
+     "v": "Cognition",
+     "y": 2021,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "Emmanuel Chemla": [
+    {
+     "t": "Classification and automatic transcription of primate calls",
+     "y": 2016,
+     "u": "https://cognition.ens.fr/en/publication/10927/jeremy-kuhn"
+    }
+   ],
+   "Klaus Zuberbühler": [
+    {
+     "t": "Formal monkey linguistics",
+     "v": "Theoretical Linguistics",
+     "y": 2016,
+     "u": "https://cognition.ens.fr/en/publication/10927/jeremy-kuhn"
+    }
+   ]
+  }
  },
  {
   "name": "Claudia Lunghi",
@@ -26569,7 +28959,65 @@
    "Carlo Geraci",
    "David Poeppel",
    "Luc H. Arnal"
-  ]
+  ],
+  "coauthor_papers": {
+   "Jeremy Kuhn": [
+    {
+     "t": "Boundaries in space and time: iconic biases across modalities",
+     "v": "Cognition",
+     "y": 2021,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "Carlo Geraci": [
+    {
+     "t": "Boundaries in space and time: iconic biases across modalities",
+     "v": "Cognition",
+     "y": 2021,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "Brent Strickland": [
+    {
+     "t": "Boundaries in space and time: iconic biases across modalities",
+     "v": "Cognition",
+     "y": 2021,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "David Poeppel": [
+    {
+     "t": "Formal models at the core",
+     "v": "Cognitive Science",
+     "y": 2023,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "Luc H. Arnal": [
+    {
+     "t": "Ancestral meanings: a prelude to evolutionary animal linguistics",
+     "v": "Linguistics & Philosophy",
+     "y": "accepted",
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "Emmanuel Chemla": [
+    {
+     "t": "Referential and general calls in primate semantics",
+     "v": "Linguistics & Philosophy",
+     "y": 2021,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "Klaus Zuberbühler": [
+    {
+     "t": "Titi semantics: context and meaning in titi monkey call sequences",
+     "v": "NLLT",
+     "y": 2016,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ]
+  }
  },
  {
   "name": "Benjamin Spector",
@@ -26598,7 +29046,17 @@
   "via": "cogmaster",
   "coauthors": [
    "Emmanuel Chemla"
-  ]
+  ],
+  "coauthor_papers": {
+   "Emmanuel Chemla": [
+    {
+     "t": "Experimental evidence for embedded scalar implicatures",
+     "v": "Journal of Semantics",
+     "y": 2011,
+     "u": "https://sites.google.com/site/bspectorpage/Home/papers/papers_2"
+    }
+   ]
+  }
  },
  {
   "name": "Antoni Valero-Cabré",
@@ -26827,7 +29285,25 @@
   "coauthors": [
    "Benoît Crabbé",
    "Stanislas Dehaene"
-  ]
+  ],
+  "coauthor_papers": {
+   "Benoît Crabbé": [
+    {
+     "t": "Variable beam search for generative neural parsing and its relevance for the analysis of neuro-imaging signal",
+     "v": "EMNLP",
+     "y": 2019,
+     "u": "https://aclanthology.org/people/benoit-crabbe"
+    }
+   ],
+   "Stanislas Dehaene": [
+    {
+     "t": "Brain correlates of constituent structure in sign language comprehension",
+     "v": "NeuroImage",
+     "y": 2018,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29175202/"
+    }
+   ]
+  }
  },
  {
   "name": "Anne Abeillé",
@@ -26855,7 +29331,17 @@
   "via": "cogmaster",
   "coauthors": [
    "Benoît Crabbé"
-  ]
+  ],
+  "coauthor_papers": {
+   "Benoît Crabbé": [
+    {
+     "t": "Towards a treebank of spoken French",
+     "v": "TALN",
+     "y": 2013,
+     "u": "https://aclanthology.org/people/benoit-crabbe"
+    }
+   ]
+  }
  },
  {
   "name": "Marie Candito",
@@ -26887,7 +29373,25 @@
   "coauthors": [
    "Pascal Amsili",
    "Benoît Crabbé"
-  ]
+  ],
+  "coauthor_papers": {
+   "Benoît Crabbé": [
+    {
+     "t": "Ubiquitous usage of a broad coverage French corpus",
+     "v": "LREC",
+     "y": 2012,
+     "u": "https://aclanthology.org/people/benoit-crabbe"
+    }
+   ],
+   "Pascal Amsili": [
+    {
+     "t": "Developing a French FrameNet: methodology and first results",
+     "v": "LREC",
+     "y": 2014,
+     "u": "https://aclanthology.org/people/pascal-amsili"
+    }
+   ]
+  }
  },
  {
   "name": "Benoît Sagot",
@@ -26919,7 +29423,25 @@
   "coauthors": [
    "Pascal Amsili",
    "Benoît Crabbé"
-  ]
+  ],
+  "coauthor_papers": {
+   "Benoît Crabbé": [
+    {
+     "t": "BERTrade: using contextual embeddings to parse Old French",
+     "v": "LREC",
+     "y": 2022,
+     "u": "https://aclanthology.org/people/benoit-crabbe"
+    }
+   ],
+   "Pascal Amsili": [
+    {
+     "t": "Developing a French FrameNet: methodology and first results",
+     "v": "LREC",
+     "y": 2014,
+     "u": "https://aclanthology.org/people/pascal-amsili"
+    }
+   ]
+  }
  },
  {
   "name": "Judit Gervain",
@@ -26952,7 +29474,16 @@
   "coauthors": [
    "Christian Lorenzi"
   ],
-  "check": "Also CNRS research director at the INCC (Université Paris Cité)."
+  "check": "Also CNRS research director at the INCC (Université Paris Cité).",
+  "coauthor_papers": {
+   "Christian Lorenzi": [
+    {
+     "t": "A cross-linguistic study of speech modulation spectra",
+     "y": 2017,
+     "u": "https://lsp.dec.ens.fr/en/publication/646/christian-lorenzi"
+    }
+   ]
+  }
  },
  {
   "name": "Alain de Cheveigné",
@@ -26983,7 +29514,16 @@
   "via": "cogmaster",
   "coauthors": [
    "Christian Lorenzi"
-  ]
+  ],
+  "coauthor_papers": {
+   "Christian Lorenzi": [
+    {
+     "t": "Modelling firing regularity in the ventral cochlear nucleus",
+     "y": 2018,
+     "u": "https://lsp.dec.ens.fr/en/publication/646/christian-lorenzi"
+    }
+   ]
+  }
  },
  {
   "name": "Brent Strickland",
@@ -27048,7 +29588,41 @@
    "David Poeppel",
    "Emmanuel Chemla",
    "Anne Christophe"
-  ]
+  ],
+  "coauthor_papers": {
+   "Philippe Schlenker": [
+    {
+     "t": "Formal models at the core",
+     "v": "Cognitive Science",
+     "y": 2023,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "David Poeppel": [
+    {
+     "t": "Formal models at the core",
+     "v": "Cognitive Science",
+     "y": 2023,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "Emmanuel Chemla": [
+    {
+     "t": "Formal models at the core",
+     "v": "Cognitive Science",
+     "y": 2023,
+     "u": "https://sites.google.com/site/philippeschlenkerhome/research/articles"
+    }
+   ],
+   "Anne Christophe": [
+    {
+     "t": "Words cluster phonetically beyond phonotactic regularities",
+     "v": "Cognition",
+     "y": 2017,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28342382/"
+    }
+   ]
+  }
  },
  {
   "name": "Léo Varnet",
@@ -27079,7 +29653,24 @@
   "coauthors": [
    "Christian Lorenzi",
    "Maria Giavazzi"
-  ]
+  ],
+  "coauthor_papers": {
+   "Christian Lorenzi": [
+    {
+     "t": "Characterizing amplitude and frequency modulation cues in natural soundscapes",
+     "y": 2020,
+     "u": "https://lsp.dec.ens.fr/en/publication/646/christian-lorenzi"
+    }
+   ],
+   "Maria Giavazzi": [
+    {
+     "t": "Mapping the spectrotemporal regions influencing perception of French stop consonants in noise",
+     "v": "Sci Rep",
+     "y": 2024,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ]
+  }
  },
  {
   "name": "Anne-Catherine Bachoud-Lévi",
@@ -27114,7 +29705,49 @@
    "Sharon Peperkamp",
    "Philippe Schlenker",
    "Charlotte Jacquemot"
-  ]
+  ],
+  "coauthor_papers": {
+   "Maria Giavazzi": [
+    {
+     "t": "The role of the striatum in linguistic selection",
+     "v": "Cortex",
+     "y": 2018,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ],
+   "Stefano Palminteri": [
+    {
+     "t": "The role of the striatum in linguistic selection",
+     "v": "Cortex",
+     "y": 2018,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ],
+   "Sharon Peperkamp": [
+    {
+     "t": "The role of the striatum in linguistic selection",
+     "v": "Cortex",
+     "y": 2018,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ],
+   "Charlotte Jacquemot": [
+    {
+     "t": "The role of the striatum in linguistic selection",
+     "v": "Cortex",
+     "y": 2018,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ],
+   "Philippe Schlenker": [
+    {
+     "t": "The role of the striatum in sentence processing",
+     "v": "Neuropsychologia",
+     "y": 2012,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ]
+  }
  },
  {
   "name": "Charlotte Jacquemot",
@@ -27147,6 +29780,1195 @@
    "Maria Giavazzi",
    "Sid Kouider",
    "Sharon Peperkamp"
-  ]
+  ],
+  "coauthor_papers": {
+   "Maria Giavazzi": [
+    {
+     "t": "The role of the striatum in linguistic selection",
+     "v": "Cortex",
+     "y": 2018,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ],
+   "Sid Kouider": [
+    {
+     "t": "Complex phonological rules modulate early auditory brain responses",
+     "v": "Brain and Language",
+     "y": 2015,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ],
+   "Sharon Peperkamp": [
+    {
+     "t": "Complex phonological rules modulate early auditory brain responses",
+     "v": "Brain and Language",
+     "y": 2015,
+     "u": "https://sites.google.com/site/mariagiavazzi/research"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Colin Phillips",
+  "affiliation": "University of Oxford (Linguistics, Philology & Phonetics), Oxford",
+  "country": "United Kingdom",
+  "topics": [
+   "language"
+  ],
+  "bio": "Colin Phillips works on how people build sentence structure in real time at the University of Oxford.",
+  "known_for": "",
+  "website": "https://www.ling-phil.ox.ac.uk/people/colin-phillips",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Oxford",
+  "city": "Oxford",
+  "lat": 51.752,
+  "lng": -1.258,
+  "methods": [],
+  "keywords": [
+   "sentence processing",
+   "psycholinguistics",
+   "syntax"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Matthew Wagers",
+   "Brian Dillon"
+  ],
+  "coauthor_papers": {
+   "Matthew Wagers": [
+    {
+     "t": "Agreement attraction in comprehension: Representations and processes",
+     "v": "J Mem Lang",
+     "y": 2009,
+     "u": "https://people.ucsc.edu/~mwagers/wagers_cv.pdf"
+    }
+   ],
+   "Brian Dillon": [
+    {
+     "t": "The structure-sensitivity of memory access",
+     "v": "Front Psychol",
+     "y": 2014,
+     "u": "https://people.ucsc.edu/~mwagers/wagers_cv.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Ellen Lau",
+  "affiliation": "University of Maryland (Linguistics), College Park",
+  "country": "United States",
+  "topics": [
+   "language"
+  ],
+  "bio": "Ellen Lau works on the neural basis of language comprehension at the University of Maryland.",
+  "known_for": "",
+  "website": "https://linguistics.umd.edu/directory/ellen-lau",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Maryland",
+  "city": "College Park",
+  "lat": 38.987,
+  "lng": -76.943,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "sentence comprehension",
+   "prediction",
+   "neurolinguistics"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Matthew Wagers",
+   "Colin Phillips"
+  ],
+  "coauthor_papers": {
+   "Matthew Wagers": [
+    {
+     "t": "Agreement attraction in comprehension: Representations and processes",
+     "v": "J Mem Lang",
+     "y": 2009,
+     "u": "https://people.ucsc.edu/~mwagers/wagers_cv.pdf"
+    }
+   ],
+   "Colin Phillips": [
+    {
+     "t": "Agreement attraction in comprehension: Representations and processes",
+     "v": "J Mem Lang",
+     "y": 2009,
+     "u": "https://people.ucsc.edu/~mwagers/wagers_cv.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Jon Sprouse",
+  "affiliation": "New York University Abu Dhabi (Psychology), Abu Dhabi",
+  "country": "United Arab Emirates",
+  "topics": [
+   "language"
+  ],
+  "bio": "Jon Sprouse works on experimental syntax and acceptability judgments at NYU Abu Dhabi.",
+  "known_for": "",
+  "website": "https://nyuad.nyu.edu/en/academics/divisions/science/faculty/jon-sprouse.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "NYU Abu Dhabi",
+  "city": "Abu Dhabi",
+  "lat": 24.524,
+  "lng": 54.435,
+  "methods": [],
+  "keywords": [
+   "experimental syntax",
+   "acceptability judgments",
+   "island effects"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Matthew Wagers",
+   "Colin Phillips"
+  ],
+  "coauthor_papers": {
+   "Matthew Wagers": [
+    {
+     "t": "A test of the relation between working memory capacity and syntactic island effects",
+     "v": "Language",
+     "y": 2012,
+     "u": "https://people.ucsc.edu/~mwagers/wagers_cv.pdf"
+    }
+   ],
+   "Colin Phillips": [
+    {
+     "t": "A test of the relation between working memory capacity and syntactic island effects",
+     "v": "Language",
+     "y": 2012,
+     "u": "https://people.ucsc.edu/~mwagers/wagers_cv.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Ellie Pavlick",
+  "affiliation": "Brown University (Computer Science), Providence",
+  "country": "United States",
+  "topics": [
+   "AI & LLMs",
+   "language"
+  ],
+  "bio": "Ellie Pavlick works on meaning in language models and humans at Brown University.",
+  "known_for": "",
+  "website": "https://cs.brown.edu/people/epavlick/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Brown University",
+  "city": "Providence",
+  "lat": 41.824,
+  "lng": -71.413,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "language models",
+   "semantics",
+   "interpretability"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Raphaël Millière"
+  ],
+  "coauthor_papers": {
+   "Raphaël Millière": [
+    {
+     "t": "LLMs as models for analogical reasoning",
+     "v": "J Mem Lang",
+     "y": 2025,
+     "u": "https://raphaelmilliere.com/research/"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Cameron Buckner",
+  "affiliation": "University of Florida (Philosophy), Gainesville",
+  "country": "United States",
+  "topics": [
+   "philosophy of mind",
+   "AI & LLMs",
+   "animal cognition"
+  ],
+  "bio": "Cameron Buckner works on the philosophy of deep learning and comparative cognition at the University of Florida.",
+  "known_for": "",
+  "website": "https://phil.ufl.edu/directory/dr-cameron-buckner",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Florida",
+  "city": "Gainesville",
+  "lat": 29.644,
+  "lng": -82.355,
+  "methods": [],
+  "keywords": [
+   "deep learning",
+   "philosophy of AI",
+   "comparative cognition"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Raphaël Millière"
+  ],
+  "coauthor_papers": {
+   "Raphaël Millière": [
+    {
+     "t": "The philosophy of language models",
+     "v": "Philos Compass",
+     "y": 2026,
+     "u": "https://raphaelmilliere.com/research/"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Alberto Acerbi",
+  "affiliation": "University of Trento (Sociology and Social Research), Trento",
+  "country": "Italy",
+  "topics": [
+   "evolution & culture",
+   "misinformation"
+  ],
+  "bio": "Alberto Acerbi works on cultural evolution and digital media at the University of Trento.",
+  "known_for": "",
+  "website": "https://acerbialberto.com/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Trento",
+  "city": "Trento",
+  "lat": 46.067,
+  "lng": 11.121,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "cultural evolution",
+   "online misinformation",
+   "agent-based models"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Christine Caldwell"
+  ],
+  "coauthor_papers": {
+   "Christine Caldwell": [
+    {
+     "t": "Beyond social learning",
+     "v": "Phil Trans R Soc B",
+     "y": 2021,
+     "u": "https://maximederex.github.io/publications/"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Christine Caldwell",
+  "affiliation": "University of Stirling (Psychology), Stirling",
+  "country": "United Kingdom",
+  "topics": [
+   "evolution & culture",
+   "learning"
+  ],
+  "bio": "Christine Caldwell works on social learning and cumulative culture at the University of Stirling.",
+  "known_for": "",
+  "website": "https://www.stir.ac.uk/people/256092",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Stirling",
+  "city": "Stirling",
+  "lat": 56.146,
+  "lng": -3.92,
+  "methods": [],
+  "keywords": [
+   "cumulative culture",
+   "social learning"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Marco Baroni",
+  "affiliation": "ICREA & Universitat Pompeu Fabra, Barcelona",
+  "country": "Spain",
+  "topics": [
+   "AI & LLMs",
+   "language"
+  ],
+  "bio": "Marco Baroni works on language in neural networks at ICREA and Universitat Pompeu Fabra.",
+  "known_for": "",
+  "website": "https://www.icrea.cat/community/icreas/23751/marco-baroni/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Universitat Pompeu Fabra / ICREA",
+  "city": "Barcelona",
+  "lat": 41.387,
+  "lng": 2.17,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "distributional semantics",
+   "language models",
+   "emergent communication"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Gemma Boleda"
+  ],
+  "coauthor_papers": {
+   "Gemma Boleda": [
+    {
+     "t": "The LAMBADA dataset: Word prediction requiring a broad discourse context",
+     "v": "ACL",
+     "y": 2016,
+     "u": "https://aclanthology.org/P16-1144/"
+    },
+    {
+     "t": "Communication breakdown: On the low mutual intelligibility between human and neural captioning",
+     "v": "EMNLP",
+     "y": 2022,
+     "u": "https://aclanthology.org/search/?q=Communication+breakdown+low+mutual+intelligibility"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Celeste Kidd",
+  "affiliation": "University of California, Berkeley (Psychology), Berkeley CA",
+  "country": "United States",
+  "topics": [
+   "learning",
+   "cognitive development"
+  ],
+  "bio": "Celeste Kidd works on curiosity and how people form beliefs at UC Berkeley.",
+  "known_for": "",
+  "website": "https://psychology.berkeley.edu/user/630",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "UC Berkeley",
+  "city": "Berkeley",
+  "lat": 37.872,
+  "lng": -122.273,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "curiosity",
+   "belief formation"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Andrew Perfors",
+   "Steven T. Piantadosi"
+  ],
+  "coauthor_papers": {
+   "Andrew Perfors": [
+    {
+     "t": "Trans-inclusive gender categories are cognitively natural",
+     "v": "Nat Hum Behav",
+     "y": 2023,
+     "u": "https://perfors.net/publication/"
+    }
+   ],
+   "Steven T. Piantadosi": [
+    {
+     "t": "Trans-inclusive gender categories are cognitively natural",
+     "v": "Nat Hum Behav",
+     "y": 2023,
+     "u": "https://perfors.net/publication/"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Uri Hasson",
+  "affiliation": "Princeton University (Psychology & Neuroscience Institute), Princeton NJ",
+  "country": "United States",
+  "topics": [
+   "language",
+   "communication & pragmatics"
+  ],
+  "bio": "Uri Hasson works on how brains process language and communication in natural settings at Princeton University.",
+  "known_for": "",
+  "website": "https://hassonlab.princeton.edu/people/uri-hasson",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Princeton University",
+  "city": "Princeton",
+  "lat": 40.349,
+  "lng": -74.659,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "naturalistic neuroimaging",
+   "brain-to-brain coupling",
+   "language models"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Adele Goldberg",
+   "Jeffrey M. Zacks"
+  ],
+  "coauthor_papers": {
+   "Adele Goldberg": [
+    {
+     "t": "Unifying the structures of language",
+     "v": "Neuron",
+     "y": 2026,
+     "u": "https://adele.scholar.princeton.edu/publications"
+    }
+   ],
+   "Jeffrey M. Zacks": [
+    {
+     "t": "Reconciling shared versus context-specific information in a neural network model of latent causes",
+     "v": "Sci Rep",
+     "y": 2024,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Reconciling%20shared%20versus%20context-specific%20information%20in%20a%20neural%20network%20model%20of%20latent%20causes"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Charan Ranganath",
+  "affiliation": "University of California, Davis (Psychology & Center for Neuroscience), Davis",
+  "country": "United States",
+  "topics": [
+   "memory"
+  ],
+  "bio": "Charan Ranganath works on the brain basis of episodic memory at UC Davis.",
+  "known_for": "",
+  "website": "https://psychology.ucdavis.edu/people/charan",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "UC Davis",
+  "city": "Davis",
+  "lat": 38.545,
+  "lng": -121.741,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "episodic memory",
+   "hippocampus"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Jeffrey M. Zacks",
+   "Samuel J. Gershman"
+  ],
+  "coauthor_papers": {
+   "Jeffrey M. Zacks": [
+    {
+     "t": "The hippocampus constructs narrative memories across distant events",
+     "v": "Curr Biol",
+     "y": 2021,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=The%20hippocampus%20constructs%20narrative%20memories%20across%20distant%20events"
+    }
+   ],
+   "Samuel J. Gershman": [
+    {
+     "t": "Structured event memory: A neuro-symbolic model of event cognition",
+     "v": "Psychol Rev",
+     "y": 2020,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=Structured%20event%20memory%3A%20A%20neuro-symbolic%20model%20of%20event%20cognition"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Richard Ivry",
+  "affiliation": "University of California, Berkeley (Psychology), Berkeley CA",
+  "country": "United States",
+  "topics": [
+   "motor control",
+   "learning"
+  ],
+  "bio": "Richard Ivry works on motor learning and the cerebellum at UC Berkeley.",
+  "known_for": "",
+  "website": "https://ivrylab.berkeley.edu/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "UC Berkeley",
+  "city": "Berkeley",
+  "lat": 37.872,
+  "lng": -122.273,
+  "methods": [
+   "cognitive neuroscience"
+  ],
+  "keywords": [
+   "cerebellum",
+   "motor adaptation"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Jonathan S. Tsay",
+   "John W. Krakauer",
+   "Anne G. E. Collins"
+  ],
+  "coauthor_papers": {
+   "Jonathan S. Tsay": [
+    {
+     "t": "Fundamental processes in sensorimotor learning",
+     "v": "eLife",
+     "y": 2024,
+     "u": "https://www.tsaylab.com/publications"
+    }
+   ],
+   "John W. Krakauer": [
+    {
+     "t": "Fundamental processes in sensorimotor learning",
+     "v": "eLife",
+     "y": 2024,
+     "u": "https://www.tsaylab.com/publications"
+    }
+   ],
+   "Anne G. E. Collins": [
+    {
+     "t": "Fundamental processes in sensorimotor learning",
+     "v": "eLife",
+     "y": 2024,
+     "u": "https://www.tsaylab.com/publications"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Winrich Freiwald",
+  "affiliation": "The Rockefeller University (Laboratory of Neural Systems), New York NY",
+  "country": "United States",
+  "topics": [
+   "perception",
+   "social cognition"
+  ],
+  "bio": "Winrich Freiwald works on face recognition and social cognition in the primate brain at Rockefeller University.",
+  "known_for": "",
+  "website": "https://www.rockefeller.edu/research/2259-freiwald-laboratory/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Rockefeller University",
+  "city": "New York",
+  "lat": 40.763,
+  "lng": -73.956,
+  "methods": [
+   "neural circuits & recordings"
+  ],
+  "keywords": [
+   "face perception",
+   "primate social cognition"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Julia Sliwa"
+  ],
+  "coauthor_papers": {
+   "Julia Sliwa": [
+    {
+     "t": "A dedicated network for social interaction processing in the primate brain",
+     "v": "Science",
+     "y": 2017,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/?term=A%20dedicated%20network%20for%20social%20interaction%20processing%20in%20the%20primate%20brain"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Caroline Rowland",
+  "affiliation": "Max Planck Institute for Psycholinguistics, Nijmegen",
+  "country": "Netherlands",
+  "topics": [
+   "language",
+   "cognitive development"
+  ],
+  "bio": "Caroline Rowland works on how children learn language at the MPI for Psycholinguistics.",
+  "known_for": "",
+  "website": "https://www.mpi.nl/people/rowland-caroline",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Radboud / MPI Psycholinguistics",
+  "city": "Nijmegen",
+  "lat": 51.823,
+  "lng": 5.868,
+  "methods": [],
+  "keywords": [
+   "language acquisition",
+   "individual differences"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Franklin Chang",
+   "Evan Kidd"
+  ],
+  "coauthor_papers": {
+   "Franklin Chang": [
+    {
+     "t": "Donnelly et al.",
+     "v": "Cogn Sci",
+     "y": 2024,
+     "u": "https://www.mpi.nl/people/rowland-caroline"
+    }
+   ],
+   "Evan Kidd": [
+    {
+     "t": "Donnelly et al.",
+     "v": "Cogn Sci",
+     "y": 2024,
+     "u": "https://www.mpi.nl/people/rowland-caroline"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Gary Dell",
+  "affiliation": "University of Illinois Urbana-Champaign (Psychology, Emeritus), Urbana, IL",
+  "country": "United States",
+  "topics": [
+   "language"
+  ],
+  "bio": "Gary Dell works on models of language production and speech errors at the University of Illinois.",
+  "known_for": "",
+  "website": "https://psychology.illinois.edu/directory/profile/gdell",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "UIUC",
+  "city": "Urbana",
+  "lat": 40.11,
+  "lng": -88.228,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "language production",
+   "speech errors",
+   "aphasia"
+  ],
+  "via": "websearch",
+  "coauthors": []
+ },
+ {
+  "name": "Penny Pexman",
+  "affiliation": "Western University (Psychology), London ON",
+  "country": "Canada",
+  "topics": [
+   "language",
+   "concepts & categories"
+  ],
+  "bio": "Penny Pexman works on word meaning and semantic processing at Western University.",
+  "known_for": "",
+  "website": "https://psychology.uwo.ca/people/faculty/Pexman.html",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Western University",
+  "city": "London",
+  "lat": 42.983,
+  "lng": -81.25,
+  "methods": [],
+  "keywords": [
+   "semantic processing",
+   "abstract words",
+   "sound symbolism"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "David M. Sidhu"
+  ],
+  "coauthor_papers": {
+   "David M. Sidhu": [
+    {
+     "t": "Implications of the \"language as situated\" view for written iconicity",
+     "v": "J Cogn",
+     "y": 2021,
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8396135"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Gabriella Vigliocco",
+  "affiliation": "University College London (Experimental Psychology), London",
+  "country": "United Kingdom",
+  "topics": [
+   "language",
+   "embodied cognition"
+  ],
+  "bio": "Gabriella Vigliocco works on language in its multimodal, face-to-face context at UCL.",
+  "known_for": "",
+  "website": "https://www.ucl.ac.uk/brain-sciences/pals/language-and-cognition-lab",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University College London",
+  "city": "London",
+  "lat": 51.507,
+  "lng": -0.128,
+  "methods": [],
+  "keywords": [
+   "iconicity",
+   "multimodal language",
+   "abstract concepts"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "David M. Sidhu",
+   "Penny Pexman"
+  ],
+  "coauthor_papers": {
+   "David M. Sidhu": [
+    {
+     "t": "Higher order factors of sound symbolism",
+     "v": "J Mem Lang",
+     "y": 2022,
+     "u": "https://discovery.ucl.ac.uk/10147434/1/Vigliocco_Higher%20order%20factors%20of%20sound%20symbolism_AAM.pdf"
+    }
+   ],
+   "Penny Pexman": [
+    {
+     "t": "Higher order factors of sound symbolism",
+     "v": "J Mem Lang",
+     "y": 2022,
+     "u": "https://discovery.ucl.ac.uk/10147434/1/Vigliocco_Higher%20order%20factors%20of%20sound%20symbolism_AAM.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Marjorie Rhodes",
+  "affiliation": "New York University (Psychology), New York NY",
+  "country": "United States",
+  "topics": [
+   "cognitive development",
+   "social cognition",
+   "concepts & categories"
+  ],
+  "bio": "Marjorie Rhodes works on how children think about social groups at New York University.",
+  "known_for": "",
+  "website": "https://psych.nyu.edu/rhodes",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "New York University",
+  "city": "New York",
+  "lat": 40.713,
+  "lng": -74.006,
+  "methods": [],
+  "keywords": [
+   "social essentialism",
+   "social categories"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Andrei Cimpian"
+  ],
+  "coauthor_papers": {
+   "Andrei Cimpian": [
+    {
+     "t": "How does social essentialism affect the development of inter-group relations?",
+     "v": "Dev Sci",
+     "y": 2017,
+     "u": "https://swh.princeton.edu/~sjleslie/Rhodes_et_al-2017-Developmental_Science%20How%20does%20social%20essentialism%20affect%20the%20development%20of%20inter-group%20relations.pdf"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Andrei Cimpian",
+  "affiliation": "New York University (Psychology), New York NY",
+  "country": "United States",
+  "topics": [
+   "cognitive development",
+   "social cognition",
+   "concepts & categories"
+  ],
+  "bio": "Andrei Cimpian works on generic language, explanation and stereotypes at New York University.",
+  "known_for": "",
+  "website": "https://www.psych.nyu.edu/cimpian/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "New York University",
+  "city": "New York",
+  "lat": 40.713,
+  "lng": -74.006,
+  "methods": [],
+  "keywords": [
+   "generic language",
+   "explanation",
+   "stereotypes"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Susan Gelman"
+  ],
+  "coauthor_papers": {
+   "Susan Gelman": [
+    {
+     "t": "Generic statements require little evidence for acceptance but have powerful implications",
+     "v": "Cogn Sci",
+     "y": 2010,
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2992340"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Kristina Olson",
+  "affiliation": "Princeton University (Psychology), Princeton NJ",
+  "country": "United States",
+  "topics": [
+   "cognitive development",
+   "social cognition"
+  ],
+  "bio": "Kristina Olson works on gender development and children's social cognition at Princeton University.",
+  "known_for": "",
+  "website": "https://collaborate.princeton.edu/en/persons/kristina-reiss-olson/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Princeton University",
+  "city": "Princeton",
+  "lat": 40.349,
+  "lng": -74.659,
+  "methods": [],
+  "keywords": [
+   "gender development",
+   "social groups"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Susan Gelman"
+  ],
+  "coauthor_papers": {
+   "Susan Gelman": [
+    {
+     "t": "Gender essentialism in transgender and cisgender children",
+     "v": "PLOS ONE",
+     "y": 2019,
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6853285"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Andrew Shtulman",
+  "affiliation": "Occidental College (Psychology), Los Angeles",
+  "country": "United States",
+  "topics": [
+   "cognitive development",
+   "reasoning",
+   "creativity & imagination"
+  ],
+  "bio": "Andrew Shtulman works on intuitive theories and reasoning about possibility at Occidental College.",
+  "known_for": "",
+  "website": "https://oxy.edu/faculty/andrew-shtulman",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Occidental College",
+  "city": "Los Angeles",
+  "lat": 34.127,
+  "lng": -118.211,
+  "methods": [],
+  "keywords": [
+   "intuitive theories",
+   "possibility judgments",
+   "conceptual change"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Ori Friedman"
+  ],
+  "coauthor_papers": {
+   "Ori Friedman": [
+    {
+     "t": "Improbable but possible: Training children to accept the possibility of unusual events",
+     "v": "Dev Psychol",
+     "y": 2024,
+     "u": "https://sites.oxy.edu/shtulman/vitae.html"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Yoshua Bengio",
+  "affiliation": "Université de Montréal & Mila, Montreal",
+  "country": "Canada",
+  "topics": [
+   "AI & LLMs",
+   "learning"
+  ],
+  "bio": "Yoshua Bengio works on deep learning and AI safety at Mila and Université de Montréal, and founded LawZero.",
+  "known_for": "",
+  "website": "https://yoshuabengio.org",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Université de Montréal",
+  "city": "Montreal",
+  "lat": 45.504,
+  "lng": -73.577,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "deep learning",
+   "AI safety"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Yann LeCun"
+  ],
+  "coauthor_papers": {
+   "Yann LeCun": [
+    {
+     "t": "Deep learning",
+     "v": "Nature",
+     "y": 2015,
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26017442/"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Yann LeCun",
+  "affiliation": "AMI Labs",
+  "country": "France",
+  "topics": [
+   "AI & LLMs",
+   "learning"
+  ],
+  "bio": "Yann LeCun works on deep learning and world models; he left Meta to found AMI Labs.",
+  "known_for": "",
+  "website": "https://en.wikipedia.org/wiki/Yann_LeCun",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "AMI Labs",
+  "city": "Paris",
+  "lat": 48.857,
+  "lng": 2.352,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "deep learning",
+   "world models",
+   "self-supervised learning"
+  ],
+  "via": "websearch",
+  "coauthors": [],
+  "check": "Left Meta in late 2025 to found AMI Labs; check the lab's location and whether he keeps his NYU chair."
+ },
+ {
+  "name": "C. R. Gallistel",
+  "affiliation": "Rutgers University (Psychology & Center for Cognitive Science, Emeritus), New Brunswick",
+  "country": "United States",
+  "topics": [
+   "learning",
+   "memory",
+   "numerical cognition",
+   "animal cognition"
+  ],
+  "bio": "C. R. Gallistel works on the computational foundations of learning and memory at Rutgers University.",
+  "known_for": "",
+  "website": "https://psych.rutgers.edu/people/faculty-emeriti/96-gallistel-charles-randy",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "Rutgers University",
+  "city": "New Brunswick",
+  "lat": 40.5,
+  "lng": -74.447,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "information-theoretic learning",
+   "memory mechanisms",
+   "number"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Alan M. Leslie",
+   "Rochel Gelman"
+  ],
+  "coauthor_papers": {
+   "Alan M. Leslie": [
+    {
+     "t": "The generative basis of natural number concepts",
+     "v": "Trends Cogn Sci",
+     "y": 2008,
+     "u": "https://philpapers.org/rec/LESTGB-2"
+    }
+   ],
+   "Rochel Gelman": [
+    {
+     "t": "The generative basis of natural number concepts",
+     "v": "Trends Cogn Sci",
+     "y": 2008,
+     "u": "https://philpapers.org/rec/LESTGB-2"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Jonathan Birch",
+  "affiliation": "London School of Economics (Philosophy, Logic and Scientific Method), London",
+  "country": "United Kingdom",
+  "topics": [
+   "consciousness",
+   "animal cognition",
+   "philosophy of mind"
+  ],
+  "bio": "Jonathan Birch works on sentience in animals and AI at the London School of Economics.",
+  "known_for": "",
+  "website": "https://www.lse.ac.uk/people/jonathan-birch",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "London School of Economics",
+  "city": "London",
+  "lat": 51.514,
+  "lng": -0.117,
+  "methods": [],
+  "keywords": [
+   "animal sentience",
+   "AI sentience"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Patrick Butlin",
+   "Robert Long"
+  ],
+  "coauthor_papers": {
+   "Patrick Butlin": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ],
+   "Robert Long": [
+    {
+     "t": "Identifying indicators of consciousness in AI systems",
+     "v": "Trends Cogn Sci",
+     "y": 2025,
+     "u": "https://philpapers.org/rec/BUTIIO"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Robert C. Berwick",
+  "affiliation": "MIT (EECS & Brain and Cognitive Sciences), Cambridge MA",
+  "country": "United States",
+  "topics": [
+   "language",
+   "evolution & culture"
+  ],
+  "bio": "Robert C. Berwick works on computational linguistics and language evolution at MIT.",
+  "known_for": "",
+  "website": "https://www.eecs.mit.edu/people/robert-berwick/",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "MIT",
+  "city": "Cambridge",
+  "lat": 42.36,
+  "lng": -71.094,
+  "methods": [
+   "computational modeling"
+  ],
+  "keywords": [
+   "computational linguistics",
+   "language evolution",
+   "parsing"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Charles Yang",
+   "Noam Chomsky"
+  ],
+  "coauthor_papers": {
+   "Charles Yang": [
+    {
+     "t": "The growth of language: Universal Grammar, experience, and principles of computation",
+     "v": "Neurosci Biobehav Rev",
+     "y": 2017,
+     "u": "https://experts.arizona.edu/en/publications/the-growth-of-language-universal-grammar-experience-and-principle/"
+    }
+   ],
+   "Noam Chomsky": [
+    {
+     "t": "The growth of language: Universal Grammar, experience, and principles of computation",
+     "v": "Neurosci Biobehav Rev",
+     "y": 2017,
+     "u": "https://experts.arizona.edu/en/publications/the-growth-of-language-universal-grammar-experience-and-principle/"
+    }
+   ]
+  }
+ },
+ {
+  "name": "W. Tecumseh Fitch",
+  "affiliation": "University of Vienna (Cognitive Biology), Vienna",
+  "country": "Austria",
+  "topics": [
+   "language",
+   "evolution & culture",
+   "animal cognition"
+  ],
+  "bio": "W. Tecumseh Fitch works on the biology and evolution of language at the University of Vienna.",
+  "known_for": "",
+  "website": "https://en.wikipedia.org/wiki/W._Tecumseh_Fitch",
+  "scholar": null,
+  "deceased": false,
+  "source": "pending",
+  "institute": "University of Vienna",
+  "city": "Vienna",
+  "lat": 48.213,
+  "lng": 16.36,
+  "methods": [],
+  "keywords": [
+   "language evolution",
+   "vocal production",
+   "comparative cognition"
+  ],
+  "via": "websearch",
+  "coauthors": [
+   "Noam Chomsky"
+  ],
+  "check": "Website is Wikipedia; no current university page found in this search.",
+  "coauthor_papers": {
+   "Noam Chomsky": [
+    {
+     "t": "The evolution of the language faculty: clarifications and implications",
+     "v": "Cognition",
+     "y": 2005,
+     "u": "https://dash.harvard.edu/handle/1/3117935"
+    }
+   ]
+  }
  }
 ]
