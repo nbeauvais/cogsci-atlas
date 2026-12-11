@@ -333,6 +333,8 @@ button.lk{cursor:pointer;font:inherit;font-size:13px}
 .np-all{margin:0;line-height:1.75}
 .np-venn{display:flex;height:14px;border-radius:4px;overflow:hidden;margin:10px 0 6px}
 .np-venn i{display:block}
+.psrc{font-size:11.5px;color:var(--ink-3);text-decoration:none;text-align:right;max-width:55%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+a.psrc:hover{color:var(--accent);text-decoration:underline}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--ink-3);font-size:12.5px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
 footer button{border:1px solid var(--line);background:var(--surface);border-radius:var(--r);padding:6px 12px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -474,6 +476,11 @@ function start(DATA, GEO){
   DATA.forEach(r=>{ r.advisors=(r.advisors||[]).map(a=>typeof a==='string'?{name:a}:a); r.students=[]; });
   DATA.forEach((r,i)=>r.advisors.forEach(a=>{ const j=byName[a.name]; a.id = j; if(j!==undefined && j!==i) DATA[j].students.push(i); }));
   DATA.forEach((r,i)=>{ r.coauthors=[...sets[i]]; r.source=(r.source||'verified')==='verified'?'verified':'coauthor'; r.city=r.city||''; r.institute=r.institute||''; r.keywords=r.keywords||[]; }); }
+// Shared papers behind co-author links: coauthor_papers = { "Other name": [{t:title, v:venue, y:year, u:url}] } on either side
+const PAPERS = {};
+{ const byName = {}; DATA.forEach((r,i)=>byName[r.name]=i);
+  DATA.forEach((r,i)=>Object.entries(r.coauthor_papers||{}).forEach(([n,ps])=>{ const j=byName[n]; if(j===undefined||j===i) return; const k=i<j?i+'|'+j:j+'|'+i; (PAPERS[k]=PAPERS[k]||[]).push(...ps); })); }
+const papersOf = (i,j) => PAPERS[i<j?i+'|'+j:j+'|'+i] || [];
 const UPDATED = "December 2026";
 
 const FAMILIES = [
@@ -1038,12 +1045,19 @@ function openProfile(id){
     ${r.known_for?`<div class="sec"><h4>Known for</h4><p>${esc(r.known_for)}</p></div>`:''}
     ${r.advisors.length?`<div class="sec"><h4>PhD advisor${r.advisors.length>1?'s':''}</h4><ul class="near">${r.advisors.map(a=>`<li>${a.id!==undefined?`<button data-open="${a.id}">${esc(a.name)}</button>`:`<span>${esc(a.name)}</span>`}<small>${a.id!==undefined?'in the atlas':'not in the atlas'}${a.source?' · '+esc(a.source):''}</small></li>`).join('')}</ul></div>`:''}
     ${r.students.length?`<div class="sec"><h4>PhD students in the atlas</h4><ul class="near">${r.students.map(i=>DATA[i]).sort((a,b)=>a.name.localeCompare(b.name)).map(o=>`<li><button data-open="${o.id}">${esc(o.name)}</button><small>${esc(o.institute||o.city)}</small></li>`).join('')}</ul></div>`:''}
-    ${cos.length?`<div class="sec"><h4>Co-authors in the atlas</h4><ul class="near">${cos.map(o=>`<li><button data-open="${o.id}">${esc(o.name)}</button><small>${esc(o.city)}</small></li>`).join('')}</ul></div>`:''}
+    ${cos.length?`<div class="sec"><h4>Co-authors in the atlas</h4>${cos.some(o=>papersOf(r.id,o.id).length)?`<p class="src" style="margin:0 0 4px">Where shown, the venue links to a paper they wrote together; hover it for the title.</p>`:''}<ul class="near">${cos.map(o=>`<li><button data-open="${o.id}">${esc(o.name)}</button>${paperTag(r.id,o)}</li>`).join('')}</ul></div>`:''}
     ${near.length?`<div class="sec"><h4>Closest by shared topics</h4><ul class="near">${near.map(x=>`<li><button data-open="${x.o.id}">${esc(x.o.name)}</button><small>${x.shared.map(esc).join(', ')}</small></li>`).join('')}</ul></div>`:''}`;
   $('#sheet').insertAdjacentHTML('beforeend', `<div class="sec">${r.via==='parisneuro'?`<p class="src">Listed in the <a href="https://parisneuro.fr/" target="_blank" rel="noopener">ParisNeuro</a> directory; keywords and lab link from there.</p>`:''}${r.via!=='wikipedia'&&r.wikipedia?`<p class="src"><a href="${esc(r.wikipedia)}" target="_blank" rel="noopener">Wikipedia article</a></p>`:''}${r.via==='wikipedia'&&r.wikipedia?`<p class="src">From Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_cognitive_scientists" target="_blank" rel="noopener">list of cognitive scientists</a>. <a href="${esc(r.wikipedia)}" target="_blank" rel="noopener">Read the Wikipedia article</a>.</p>`:''}<button class="ghost" data-suggest="${r.id}">Suggest a correction</button></div>`);
   $('#sheet').hidden=false; $('#scrim').hidden=false; $('#sheet').scrollTop=0;
   $('#closeSheet').focus({preventScroll:true});
   styleMap();
+}
+function paperTag(i,o){
+  const ps = papersOf(i,o.id);
+  if(!ps.length) return `<small>${esc(o.city)}</small>`;
+  const p = ps[0], lbl = esc([p.v,p.y].filter(Boolean).join(' ') || 'shared paper') + (ps.length>1?` +${ps.length-1}`:'');
+  const tip = esc(ps.map(q=>`${q.t}${q.v||q.y?` (${[q.v,q.y].filter(Boolean).join(', ')})`:''}`).join('\n'));
+  return p.u ? `<a class="psrc" href="${esc(p.u)}" target="_blank" rel="noopener" title="${tip}">${lbl}</a>` : `<small class="psrc" title="${tip}">${lbl}</small>`;
 }
 function closeProfile(){ $('#sheet').hidden=true; $('#scrim').hidden=true; state.open=null; styleMap(); }
 
