@@ -57,6 +57,7 @@ Every researcher is one object in `data/researchers.json`:
 
 - `topics` must come from the fixed list in `index.html` (the `FAMILIES` constant). A topic that isn't on that list is ignored. To add a topic, add it to a family there.
 - `methods` lists how the person works, separately from what they study. It must come from the `METHODS` list in `index.html`: "cognitive neuroscience", "neural circuits & recordings", "computational modeling" or "Bayesian models".
+- `coauthor_papers` is optional: `{"Other name": [{"t": "Title", "v": "Journal", "y": 2020, "u": "https://pubmed.ncbi.nlm.nih.gov/…"}]}`. It records the shared paper behind a co-author link; the profile shows the journal and year next to that co-author, linked to the paper, with the title on hover.
 - `coauthors` lists research co-authors (shared journal or conference papers only), with names exactly as they appear in other entries. Listing a link on one side is enough; the page adds the reverse link itself.
 - `lat`/`lng` place the city dot on the world map. Researchers who share a city should use the same coordinates.
 - `source` is `"verified"` once the website and Scholar links have been checked. Any other value (`"coauthor"`, `"wikipedia"`) means the links are still pending; those entries show "pending" instead of "No website".
